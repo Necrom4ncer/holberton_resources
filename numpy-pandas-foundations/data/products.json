@@ -1,0 +1,98 @@
+[
+  {
+    "product":"Headphones",
+    "category":"Electronics",
+    "base_price":89,
+    "in_stock":false
+  },
+  {
+    "product":"Keyboard",
+    "category":"Electronics",
+    "base_price":65,
+    "in_stock":true
+  },
+  {
+    "product":"Mouse",
+    "category":"Electronics",
+    "base_price":35,
+    "in_stock":true
+  },
+  {
+    "product":"Monitor",
+    "category":"Electronics",
+    "base_price":420,
+    "in_stock":true
+  },
+  {
+    "product":"USB Cable",
+    "category":"Electronics",
+    "base_price":12,
+    "in_stock":true
+  },
+  {
+    "product":"Python Basics",
+    "category":"Books",
+    "base_price":38,
+    "in_stock":true
+  },
+  {
+    "product":"Statistics 101",
+    "category":"Books",
+    "base_price":45,
+    "in_stock":true
+  },
+  {
+    "product":"ML Handbook",
+    "category":"Books",
+    "base_price":72,
+    "in_stock":true
+  },
+  {
+    "product":"Notebook",
+    "category":"Books",
+    "base_price":6,
+    "in_stock":true
+  },
+  {
+    "product":"Desk Lamp",
+    "category":"Home",
+    "base_price":48,
+    "in_stock":true
+  },
+  {
+    "product":"Office Chair",
+    "category":"Home",
+    "base_price":260,
+    "in_stock":false
+  },
+  {
+    "product":"Coffee Mug",
+    "category":"Home",
+    "base_price":14,
+    "in_stock":true
+  },
+  {
+    "product":"Backpack",
+    "category":"Home",
+    "base_price":79,
+    "in_stock":true
+  },
+  {
+    "product":"Tea Pack",
+    "category":"Food",
+    "base_price":9,
+    "in_stock":true
+  },
+  {
+    "product":"Coffee Beans",
+    "category":"Food",
+    "base_price":27,
+    "in_stock":true
+  },
+  {
+    "product":"Chocolate Box",
+    "category":"Food",
+    "base_price":18,
+    "in_stock":true
+  }
+]

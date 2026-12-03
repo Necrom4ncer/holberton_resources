@@ -1,0 +1,3026 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,discount,payment_method
+50001,2025-02-27,1147,Baku,Home,Office Chair,1,255.32,0.0,Card
+50002,2025-08-23,1292,Shaki,Food,Coffee Beans,4,26.52,0.1,Online
+50003,2025-12-29,1289,Sumgait,Electronics,Mouse,5,34.78,0.0,Card
+50004,2025-06-19,1095,Sumgait,Electronics,Mouse,2,37.85,0.05,Card
+50005,2025-02-13,1101,Baku,Electronics,USB Cable,1,11.76,0.2,Card
+50006,2025-05-26,1102,Baku,Home,Coffee Mug,1,14.39,0.05,Card
+50007,2025-08-13,1337,Sumgait,Food,Chocolate Box,1,16.38,0.0,Online
+50008,2025-08-14,1213,Baku,Electronics,Headphones,4,94.0,0.0,Online
+50009,2025-01-21,1347,Baku,Books,Notebook,5,6.38,0.15,Online
+50010,2025-02-13,9005,Baku,Electronics,Mouse,2,35.04,0.05,Card
+50011,2025-12-17,1361,Baku,Home,Coffee Mug,4,14.5,0.15,Cash
+50012,2025-10-18,1180,Sumgait,Electronics,Keyboard,5,70.43,0.0,Card
+50013,2025-08-29,1188,Shaki,Home,Backpack,2,77.62,0.0,Online
+50014,2025-10-15,1238,Shaki,Electronics,Mouse,2,37.68,0.15,Online
+50015,2025-03-27,1240,Ganja,Electronics,Keyboard,5,58.82,0.15,Card
+50016,2025-07-25,1240,Baku,Home,Office Chair,3,252.11,0.15,Card
+50017,2025-06-01,1374,Baku,Books,Notebook,2,5.71,0.15,Online
+50018,2025-11-20,1118,Baku,Home,Coffee Mug,2,14.78,0.15,Card
+50019,2025-05-05,1379,Sumgait,Electronics,Keyboard,1,68.17,0.1,Cash
+50020,2025-06-14,1025,Baku,Books,Python Basics,4,40.95,0.15,Card
+50021,2025-02-16,1056,Shaki,Books,Notebook,1,6.51,0.2,Card
+50022,2025-03-19,1053,Baku,Electronics,Keyboard,1,59.43,0.0,Card
+50023,2025-07-12,1327,Ganja,Electronics,USB Cable,1,12.31,0.15,Online
+50024,2025-07-10,1371,Baku,Home,Office Chair,4,252.0,0.0,Card
+50025,2025-10-13,1103,Baku,Home,Office Chair,4,277.79,0.0,Card
+50026,2025-11-09,1349,Sumgait,Home,Coffee Mug,1,13.46,0.15,Cash
+50027,2025-02-10,1117,Ganja,Food,Tea Pack,2,9.1,0.0,Cash
+50028,2025-08-16,1366, Ganja,Home,Desk Lamp,1,49.68,0.05,Card
+50029,2025-01-19,1162,Baku,Books,ML Handbook,5,71.15,0.0,Online
+50030,2025-10-30,1184,Sumgait,Electronics,USB Cable,3,11.93,0.05,Cash
+50031,2025-12-06,1195,Baku,Food,Coffee Beans,4,28.28,0.1,Card
+50032,2025-06-25,1204,Baku,Books,ML Handbook,5,71.54,0.2,Card
+50033,2025-06-05,1086,Baku,Electronics,USB Cable,3,11.84,0.0,Online
+50034,2025-01-12,1086,Baku,Home,Coffee Mug,3,15.24,0.2,Cash
+50035,2025-05-25,1254,Baku,Electronics,Headphones,2,84.21,0.15,Online
+50036,2025-10-03,1195,Shaki,Books,Python Basics,5,35.9,0.15,Card
+50037,2025-08-22,1231,Shaki,Electronics,Keyboard,1,65.35,0.2,Cash
+50038,2025-12-07,1128,Baku,Food,Coffee Beans,2,28.8,0.0,Card
+50039,2025-06-13,9005,Lankaran,Food,Tea Pack,3,8.58,0.15,Card
+50040,2025-07-24,1069,Ganja,Books,Python Basics,3,37.3,0.1,Card
+50041,2025-07-12,1051,Baku,Electronics,Monitor,3,415.49,0.15,Card
+50042,2025-07-22,1070,Baku,Home,Backpack,1,73.9,0.0,Card
+50043,2025-01-04,1022,Ganja,Electronics,Monitor,5,449.3,0.0,Card
+50044,2025-06-12,1267,Baku,Home,Desk Lamp,3,50.91,0.1,Card
+50045,2025-08-05,1358,Baku,Electronics,USB Cable,4,11.29,0.0,Cash
+50045,2025-08-05,1358,Baku,Electronics,USB Cable,4,11.29,0.0,Cash
+50046,2025-08-07,1380,Baku,Home,Desk Lamp,5,46.08,0.2,Card
+50047,2025-09-25,1019,Baku,Electronics,Mouse,3,31.63,0.1,Card
+50048,2025-08-11,1250,Sumgait,Home,Desk Lamp,4,50.03,0.0,Card
+50049,2025-09-11,1097,Baku,Home,Desk Lamp,5,47.57,0.0,Card
+50050,2025-10-28,1225,Baku,Electronics,Headphones,5,96.65,0.05,Online
+50051,2025-07-05,1005,Sumgait,Food,Tea Pack,4,9.73,0.2,Online
+50052,2025-01-29,1027,Ganja,Books,Notebook,5,6.14,0.05,Cash
+50053,2025-08-30,1293,Baku,Electronics,Mouse,4,37.44,0.15,Card
+50053,2025-08-30,1293,Baku,Electronics,Mouse,4,37.44,0.15,Card
+50054,2025-04-24,1367,Sumgait,Books,ML Handbook,5,70.11,0.2,Card
+50055,2025-08-05,1373,Sumgait,Books,Python Basics,1,40.73,0.0,Card
+50056,2025-03-30,1233,Lankaran,Food,Chocolate Box,4,17.13,0.0,Online
+50057,2025-06-14,1035,Ganja,Electronics,Monitor,5,383.98,0.0,Card
+50058,2025-04-15,1203,Sumgait,Home,Desk Lamp,2,48.19,0.0,Card
+50059,2025-04-02,1258,Baku,Food,Chocolate Box,2,17.96,0.2,Card
+50060,2025-09-08,1053,Baku,Electronics,Headphones,1,82.59,0.0,Card
+50061,2025-04-09,1111,Baku,Books,Statistics 101,4,43.86,0.1,Cash
+50062,2025-01-06,1179,Baku,Electronics,Mouse,2,34.26,0.15,Card
+50063,2025-03-16,1235, Baku,Books,Notebook,4,5.81,0.05,Card
+50064,2025-10-13,1330,Baku,Electronics,Headphones,5,90.8,0.0,Card
+50065,2025-07-03,1250,Lankaran,Home,Backpack,5,71.77,0.2,Card
+50066,2025-02-23,1314,Shaki,Books,ML Handbook,2,65.03,0.0,Online
+50067,2025-01-02,1190,Shaki,Electronics,Mouse,2,32.42,0.05,Card
+50068,2025-04-08,1312,Baku,Food,Chocolate Box,3,17.73,0.0,Cash
+50069,2025-12-22,1103,Baku,Food,Chocolate Box,4,17.81,0.2,Card
+50070,2025-05-23,1131,Shaki,Food,Chocolate Box,3,16.87,0.1,Card
+50071,2025-07-25,1080,Ganja,Books,Statistics 101,3,46.57,0.0,Card
+50072,2025-05-08,1120,Baku,Books,Statistics 101,4,43.75,0.0,Cash
+50073,2025-01-16,1356,Baku,Electronics,USB Cable,4,11.99,0.0,Card
+50074,2025-09-30,1136,Sumgait,Electronics,Monitor,1,456.7,0.0,Online
+50075,2025-09-08,9008,Baku,Home,Coffee Mug,3,14.05,0.0,Cash
+50076,2025-08-12,1138,LANKARAN ,Electronics,Mouse,1,33.35,0.0,Card
+50077,2025-05-03,1109,Baku,Electronics,Headphones,2,83.53,0.0,Card
+50078,2025-05-04,1135,Baku,Books,Notebook,2,5.43,0.0,Online
+50079,2025-05-09,1367,Baku,Food,Tea Pack,4,8.67,0.05,Online
+50080,2025-11-05,1190,Baku,Home,Coffee Mug,5,14.75,0.1,Card
+50081,2025-06-29,1038,Shaki,Food,Chocolate Box,3,16.54,0.15,Cash
+50082,2025-10-09,1292,Ganja,Electronics,Monitor,4,449.98,0.0,Card
+50083,2025-11-07,1017,Baku,Books,Python Basics,3,37.18,0.0,Card
+50084,2025-04-09,1341,Baku,Food,Tea Pack,5,8.69,0.15,Card
+50085,2025-05-17,1199,Baku,Electronics,Mouse,4,35.46,0.0,Card
+50086,2025-04-04,1265,Sumgait,Home,Backpack,5,86.39,0.1,Card
+50087,2025-07-23,1068,Sumgait,Books,Notebook,2,5.72,0.1,Online
+50088,2025-07-25,1152,Baku,Electronics,Keyboard,4,,0.0,Card
+50089,2025-04-18,1103,Ganja,Books,Notebook,2,6.52,0.0,Online
+50090,2025-04-28,1048,Sumgait,Electronics,Keyboard,3,64.25,0.05,Card
+50091,2025-10-06,1180,Lankaran,Food,Tea Pack,2,9.76,0.05,Card
+50092,2025-12-06,1259,Baku,Electronics,Mouse,5,33.99,0.1,Card
+50093,2025-07-21,1355,Baku,Electronics,Mouse,3,31.97,0.1,Card
+50094,2025-05-04,1233,Baku,Home,Desk Lamp,4,52.32,0.2,
+50095,2025-11-07,1127,Baku,Electronics,Monitor,5,402.94,0.05,Card
+50096,2025-04-03,1263,Baku,Books,ML Handbook,2,68.57,0.0,Card
+50097,2025-09-10,1211,Sumgait,Electronics,Monitor,-1,427.35,0.0,Online
+50098,2025-11-29,1361,Baku,Books,Python Basics,4,37.46,0.2,Online
+50099,2025-01-07,1037,Ganja,Books,ML Handbook,1,75.62,0.0,Cash
+50100,2025-11-14,1237,Ganja,Home,Backpack,4,83.02,0.1,Online
+50101,2025-02-06,1220,Baku,Electronics,USB Cable,1,12.36,0.2,Card
+50102,2025-05-04,1279,Baku,Electronics,USB Cable,4,11.02,0.05,Online
+50103,2025-04-11,1116,Shaki,Electronics,USB Cable,1,12.27,0.1,Card
+50104,2025-01-15,1029,Baku,Electronics,Monitor,4,378.41,0.2,Online
+50105,2025-03-18,1187,Baku,Home,Coffee Mug,5,13.51,0.05,Cash
+50106,2025-08-07,1251,Shaki,Books,Statistics 101,5,41.21,0.0,Card
+50107,2025-02-23,1114,Baku,Books,Statistics 101,1,44.97,0.15,Online
+50108,2025-01-25,1011, Baku,Electronics,USB Cable,3,11.43,0.0,Card
+50109,2025-02-18,1227,Baku,Electronics,USB Cable,5,11.7,0.1,Online
+50110,2025-06-06,1038,Lankaran,Electronics,Monitor,4,409.04,0.05,Card
+50111,2025-09-12,1028,Sumgait,Electronics,Mouse,5,36.57,0.0,Card
+50112,2025-11-01,1030,Baku,Food,Chocolate Box,1,16.4,0.05,Card
+50113,2025-10-08,1169,Sumgait,Books,Notebook,5,6.0,0.05,Online
+50114,2025-10-31,1374,Baku,Electronics,Mouse,1,37.7,0.0,Cash
+50115,2025-10-30,1166, Baku,Electronics,Monitor,2,416.83,0.05,Card
+50116,2025-04-02,1342,Baku,Electronics,Monitor,2,451.26,0.0,Card
+50117,2025-12-20,1335,Baku,Home,Coffee Mug,3,12.62,0.0,Card
+50118,2025-12-27,1107,Sumgait,Home,Desk Lamp,1,43.89,0.15,Online
+50119,2025-07-24,1005,Ganja,Books,ML Handbook,1,68.51,0.2,Card
+50120,2025-07-22,1242,Sumgait,Electronics,Keyboard,3,68.29,0.05,Online
+50121,2025-07-12,1220,Baku,Electronics,USB Cable,5,13.04,0.0,Cash
+50122,2025-06-02,1078,Baku,Food,Coffee Beans,3,24.88,0.0,Cash
+50123,2025-11-07,1368,Baku,Electronics,Keyboard,1,68.45,0.0,Card
+50124,2025-09-22,1042,Ganja,Food,Chocolate Box,1,18.47,0.0,Online
+50125,2025-11-17,1232,Baku,Home,Backpack,5,86.22,0.1,Cash
+50126,2025-06-09,1266,Shaki,Home,Office Chair,4,242.34,0.0,Cash
+50127,2025-11-02,1226,Baku,Books,Python Basics,3,38.63,0.0,Cash
+50128,2025-09-20,1075,Sumgait,Home,Coffee Mug,4,14.35,0.2,Cash
+50129,2025-02-08,1108,Baku,Electronics,Mouse,5,36.25,0.2,Card
+50130,2025-03-22,1006,Sumgait,Books,Python Basics,4,38.71,0.2,Card
+50131,2025-11-02,1342,SUMGAIT ,Books,ML Handbook,2,70.1,0.05,Card
+50132,2025-03-12,1064,Shaki,Electronics,Keyboard,2,65.07,0.2,Card
+50133,2025-01-14,1323,Baku,Electronics,Keyboard,5,68.94,0.15,Card
+50134,2025-12-17,1074,Baku,Home,Backpack,3,85.69,0.2,Cash
+50135,2025-08-23,1084,Sumgait,Books,Notebook,4,5.44,0.05,Cash
+50136,2025-10-30,1283,Baku,Food,Coffee Beans,2,29.38,0.1,Cash
+50137,2025-11-18,1183,Baku,Home,Backpack,5,72.63,0.0,Card
+50138,2025-02-23,1009,Baku,Home,Office Chair,2,245.19,0.0,Cash
+50139,2025-10-09,1248,Lankaran,Books,Python Basics,3,41.14,0.0,Online
+50140,2025-08-19,1213,Ganja,Home,Office Chair,4,269.91,0.05,Online
+50141,2025-03-05,1309,Baku,Books,Python Basics,2,38.07,0.0,Cash
+50142,2025-05-04,1329,Baku,Books,ML Handbook,2,70.2,0.0,Card
+50143,2025-12-09,1117,Baku,Electronics,USB Cable,2,12.34,0.05,Online
+50144,2025-09-10,9008,Baku,Electronics,Mouse,1,34.75,0.2,Cash
+50145,2025-02-12,1295,Baku,Home,Desk Lamp,4,47.0,0.1,Card
+50146,2025-08-28,1032,Baku,Electronics,Mouse,5,35.4,0.1,Online
+50147,2025-02-27,1245,Ganja,Books,Notebook,5,5.55,0.2,Online
+50148,2025-11-02,1141,Baku,Electronics,Keyboard,1,58.55,0.1,Card
+50149,2025-03-15,1179,Baku,Electronics,Mouse,5,37.75,0.15,Cash
+50150,2025-04-18,1290,Baku,Electronics,USB Cable,5,11.78,0.2,Online
+50151,2025-11-02,1264,Baku,Books,Notebook,4,5.44,0.15,Card
+50152,2025-03-26,1311,Baku,Home,Backpack,4,85.11,0.2,Card
+50153,2025-02-01,1108,Baku,Home,Backpack,2,84.7,0.0,Online
+50154,2025-11-17,1360,Baku,Food,Coffee Beans,5,29.33,0.2,Card
+50155,2025-05-07,1136,Baku,Books,ML Handbook,4,65.99,0.0,Card
+50156,2025-08-19,1277,Baku,Food,Coffee Beans,3,26.81,0.1,Online
+50157,2025-09-18,1284,Sumgait,Electronics,Keyboard,5,69.72,0.1,Card
+50158,2025-09-24,1365,Ganja,Food,Coffee Beans,4,28.87,0.0,Card
+50159,2025-05-24,1295,Baku,Home,Backpack,5,77.33,0.2,Cash
+50160,2025-03-24,1125,Baku,Electronics,Monitor,5,411.1,0.05,Card
+50161,2025-05-23,1354,Baku,Home,Desk Lamp,4,47.69,0.1,Cash
+50162,2025-05-26,1197,Ganja,Books,Statistics 101,3,45.01,0.0,Online
+50163,2025-01-25,1135,Sumgait,Home,Office Chair,3,241.98,0.15,Cash
+50164,2025-09-27,1143,Ganja,Electronics,Monitor,2,399.43,0.05,Online
+50165,2025-01-23,1346,Shaki,Books,ML Handbook,3,67.19,0.2,Online
+50166,2025-05-24,1370,Ganja,Electronics,USB Cable,5,12.08,0.0,Online
+50167,2025-01-08,1186,Lankaran,Home,Office Chair,2,242.86,0.0,Cash
+50168,2025-04-01,1119,Baku,Food,Tea Pack,2,9.65,0.2,Cash
+50169,2025-05-28,1005,Ganja,Food,Tea Pack,3,9.55,0.05,Card
+50170,2025-03-03,1101,Sumgait,Books,Statistics 101,4,41.73,0.0,Online
+50171,2025-09-16,1119,Ganja,Electronics,Keyboard,1,62.04,0.0,Card
+50172,2025-07-13,1102,Ganja,Electronics,Headphones,4,81.76,0.0,Card
+50173,2025-11-11,1143,Sumgait,Home,Backpack,1,74.05,0.0,Card
+50174,2025-03-24,1014,Sumgait,Electronics,USB Cable,4,10.99,0.05,Online
+50175,2025-07-05,1276,Ganja,Food,Chocolate Box,3,18.55,0.05,Online
+50176,2025-04-26,1011,Shaki,Electronics,Mouse,1,34.62,0.0,Online
+50177,2025-04-14,1064,Sumgait,Food,Chocolate Box,2,16.38,0.2,Online
+50178,2025-08-25,1220,Baku,Books,ML Handbook,3,66.75,0.05,Card
+50179,2025-03-22,1139,Baku,Home,Desk Lamp,4,49.79,0.1,Cash
+50180,2025-05-21,1213,Baku,Food,Coffee Beans,5,28.3,0.0,Online
+50181,2025-07-12,1248,Baku,Books,Notebook,3,6.32,0.1,Online
+50182,2025-01-23,1179,Baku,Books,ML Handbook,3,68.32,0.1,Online
+50183,2025-11-26,1066,Baku,Electronics,Keyboard,2,67.52,0.2,Card
+50184,2025-07-23,1206,Ganja,Electronics,Mouse,2,34.54,0.0,Card
+50185,2025-08-11,1022,Shaki,Home,Backpack,5,82.78,0.2,Card
+50186,2025-10-24,1207,Baku,Electronics,USB Cable,4,11.88,0.05,Online
+50187,2025-05-09,1255,Ganja,Home,Office Chair,3,253.33,0.0,Card
+50188,2025-06-08,1215,Baku,Home,Office Chair,3,244.89,0.0,Card
+50189,2025-01-28,1304,Baku,Electronics,Mouse,4,34.52,0.0,Online
+50190,2025-10-04,1109,Ganja,Electronics,Mouse,5,34.52,0.0,Card
+50191,2025-09-07,1208,Baku,Books,ML Handbook,3,70.77,0.0,Card
+50192,2025-07-23,1119,Baku,Books,ML Handbook,5,73.75,0.2,Card
+50193,2025-12-03,1047,Baku,Electronics,Mouse,1,34.31,0.0,Cash
+50194,2025-03-01,1077,Baku,Electronics,Headphones,1,85.96,0.05,Card
+50195,2025-06-29,1372,Baku,Electronics,Mouse,4,32.53,0.0,Online
+50196,2025-08-11,1215,Baku,Home,Coffee Mug,5,15.33,0.0,Cash
+50197,2025-02-15,1152,Shaki,Books,Python Basics,2,41.78,0.0,Card
+50198,2025-12-20,1235,Lankaran,Home,Office Chair,1,263.53,0.1,Card
+50199,2025-02-25,1267,Baku,Books,ML Handbook,2,68.32,0.0,Online
+50200,2025-09-16,1308,Baku,Electronics,Keyboard,5,60.59,0.0,Card
+50201,2025-04-04,1271,Ganja,Books,ML Handbook,3,74.84,0.0,Cash
+50202,2025-07-25,1284,Ganja,Electronics,USB Cable,5,11.93,0.15,Card
+50203,2025-08-28,1005,Shaki,Electronics,Keyboard,5,69.09,0.0,Card
+50204,2025-06-02,1050,Sumgait,Electronics,Monitor,2,458.45,0.1,Card
+50205,2025-03-10,1059,Lankaran,Home,Backpack,4,76.41,0.05,
+50206,2025-04-01,1270,Sumgait,Electronics,Keyboard,5,71.11,0.2,Cash
+50207,2025-12-05,1215,Baku,Electronics,Headphones,5,90.31,0.0,Card
+50208,2025-08-26,1101,Shaki,Books,Python Basics,1,38.04,0.0,Cash
+50209,2025-03-21,1283,Lankaran,Home,Backpack,1,75.5,0.1,Card
+50210,2025-01-25,1295,Baku,Home,Desk Lamp,2,48.47,0.2,Cash
+50211,2025-12-05,1325,Baku,Home,Desk Lamp,5,48.6,0.05,Card
+50212,2025-03-18,1338,Baku,Home,Desk Lamp,5,51.16,0.1,Card
+50213,2025-01-26,1034,Sumgait,Home,Coffee Mug,4,12.91,0.1,Card
+50214,2025-04-17,1126,Sumgait,Home,Office Chair,5,270.31,0.05,Online
+50215,2025-04-01,1037,Baku,Food,Tea Pack,3,8.81,0.0,Online
+50216,2025-07-28,1070,Baku,Books,Python Basics,2,36.23,0.15,Cash
+50217,2025-06-21,1313,Baku,Books,Notebook,2,5.68,0.0,Online
+50218,2025-08-14,1361,Baku,Home,Coffee Mug,1,14.38,0.2,Online
+50219,2025-06-12,1177,Sumgait,Home,Office Chair,2,257.97,0.2,Cash
+50220,2025-04-01,1082,Baku,Food,Chocolate Box,5,18.53,0.0,Cash
+50221,2025-06-18,1244, Baku,Books,Notebook,5,5.72,0.0,Cash
+50222,2025-03-31,1066,Baku,Books,Python Basics,5,37.59,0.2,Card
+50223,2025-01-24,1178,Baku,Home,Office Chair,3,276.42,0.2,Online
+50224,2025-11-27,1260,Ganja,Food,Tea Pack,2,9.2,0.15,Card
+50225,2025-04-02,1261,Sumgait,Electronics,Keyboard,5,62.61,0.15,Card
+50226,2025-07-19,1316,Lankaran,Books,ML Handbook,5,77.99,0.0,Online
+50227,2025-11-26,1019,Baku,Books,Notebook,2,5.71,0.0,Card
+50228,2025-03-13,1022,Sumgait,Food,Tea Pack,5,9.25,0.0,Card
+50229,2025-06-10,1074,Shaki,Home,Coffee Mug,2,13.31,0.0,Online
+50230,2025-06-14,1188,Baku,Home,Desk Lamp,4,49.66,0.15,Card
+50231,2025-12-02,1132,Baku,Electronics,Keyboard,4,60.98,0.05,Card
+50232,2025-02-17,1247,Shaki,Books,Statistics 101,4,44.34,0.0,Card
+50233,2025-04-11,1285,Sumgait,Electronics,USB Cable,3,10.94,0.15,Online
+50234,2025-04-21,1236,Shaki,Books,Python Basics,1,34.68,0.0,Cash
+50235,2025-01-25,1282,Lankaran,Home,Backpack,2,71.11,0.0,Cash
+50236,2025-02-15,1157,Baku,Books,Notebook,1,5.48,0.15,Online
+50237,2025-10-11,9003,Shaki,Electronics,Headphones,5,92.83,0.0,Cash
+50238,2025-02-05,1027,Baku,Home,Desk Lamp,1,49.0,0.0,Cash
+50239,2025-07-24,9004,Ganja,Home,Backpack,2,84.8,0.0,Card
+50240,2025-07-05,1247,Baku,Electronics,Headphones,5,88.85,0.15,Card
+50241,2025-12-09,1288,Lankaran,Electronics,Headphones,1,85.23,0.0,Card
+50242,2025-07-22,1193,Ganja,Electronics,Keyboard,4,63.54,0.0,Card
+50243,2025-07-27,1369,Sumgait,Electronics,Mouse,2,37.92,0.2,Cash
+50244,2025-06-02,1034,Baku,Food,Chocolate Box,1,16.59,0.2,Card
+50245,2025-12-21,1313,Ganja,Home,Desk Lamp,4,50.38,0.0,Card
+50246,2025-04-13,1030,Baku,Electronics,USB Cable,2,12.75,0.0,Cash
+50247,2025-10-15,1320,ganja,Electronics,Monitor,3,432.44,0.0,Card
+50248,2025-02-10,1053,Baku,Books,Python Basics,3,35.45,0.0,Online
+50249,2025-03-30,1141,Baku,Electronics,Headphones,4,90.12,0.2,Online
+50250,2025-02-11,1349,Baku,Electronics,Headphones,3,94.37,0.1,Card
+50251,2025-07-06,1219,Baku,Food,Chocolate Box,5,16.33,0.05,Online
+50252,2025-04-23,1109,Baku,Electronics,USB Cable,3,10.99,0.0,Card
+50252,2025-04-23,1109,Baku,Electronics,USB Cable,3,10.99,0.0,Card
+50253,2025-11-03,1134,Baku,Books,ML Handbook,3,75.79,0.0,Online
+50254,2025-12-17,1124,Ganja,Electronics,USB Cable,3,12.5,0.05,Online
+50255,2025-06-01,1211,Baku,Books,ML Handbook,5,74.37,0.0,Card
+50256,2025-02-04,1064,Ganja,Electronics,Headphones,1,91.29,0.0,Card
+50257,2025-06-19,1140,Sumgait,Books,Statistics 101,4,44.92,0.1,Card
+50258,2025-10-04,1378,Baku,Food,Coffee Beans,3,24.44,0.0,Card
+50259,2025-11-14,9010,Sumgait,Electronics,USB Cable,2,10.95,0.0,Card
+50260,2025-01-27,1046,Shaki,Books,Statistics 101,5,45.41,0.15,Card
+50261,2025-03-12,1292,Baku,Electronics,Monitor,1,404.14,0.0,Card
+50262,2025-09-16,1057,Ganja,Books,Notebook,5,6.42,0.2,Online
+50263,2025-07-31,1089,Shaki,Books,Statistics 101,3,40.74,0.0,Card
+50264,2025-05-09,1132,Lankaran,Books,Python Basics,3,36.42,0.2,Card
+50265,2025-05-17,1063,Baku,Home,Coffee Mug,4,14.48,0.05,Online
+50266,2025-10-10,1131,Baku,Books,Notebook,2,5.54,0.2,Card
+50267,2025-04-20,1141,Ganja,Books,Python Basics,5,39.35,0.05,Cash
+50268,2025-05-07,1109,GANJA ,Electronics,Headphones,3,85.7,0.1,Cash
+50269,2025-05-26,1054,Baku,Home,Office Chair,1,235.89,0.2,Online
+50270,2025-07-05,1287,Baku,Electronics,Keyboard,3,70.4,0.05,Online
+50271,2025-02-20,1343,Lankaran,Electronics,Mouse,4,32.92,0.05,Cash
+50272,2025-12-11,1207,Baku,Books,Notebook,3,5.57,0.0,Online
+50273,2025-04-01,1293,Lankaran,Electronics,Monitor,5,387.25,0.0,Cash
+50274,2025-01-26,1209,Baku,Home,Backpack,5,85.43,0.0,Online
+50275,2025-05-15,1100,Baku,Books,Notebook,4,6.19,0.0,Card
+50276,2025-01-20,1187,Baku,Books,ML Handbook,2,73.73,0.0,Card
+50277,2025-04-14,1341,Baku,Food,Chocolate Box,2,17.65,0.1,Card
+50278,2025-02-01,1345,Lankaran,Books,ML Handbook,5,76.63,0.15,Cash
+50279,2025-06-13,1098,Baku,Food,Coffee Beans,1,26.08,0.05,Card
+50280,2025-08-06,1125,Baku,Electronics,Mouse,2,31.78,0.2,Online
+50281,2025-01-08,1269,Sumgait,Electronics,Keyboard,2,69.18,0.0,
+50282,2025-01-01,1012,Shaki,Books,ML Handbook,1,76.06,0.0,Online
+50283,2025-01-29,1313,Baku,Electronics,USB Cable,3,10.82,0.15,Card
+50284,2025-10-17,1028,Baku,Home,Desk Lamp,4,46.18,0.15,Card
+50285,2025-10-17,1219,Baku,Books,Notebook,2,5.92,0.05,Online
+50286,2025-12-07,1117,Baku,Food,Tea Pack,3,9.37,0.0,Cash
+50287,2025-03-14,1297,Ganja,Home,Backpack,2,74.4,0.15,Card
+50288,2025-01-01,1378,Ganja,Books,Notebook,5,5.55,0.1,Online
+50289,2025-05-05,1155,Lankaran,Home,Backpack,5,80.11,0.0,Card
+50290,2025-09-20,1012,Baku,Home,Backpack,3,83.9,0.1,Card
+50290,2025-09-20,1012,Baku,Home,Backpack,3,83.9,0.1,Card
+50291,2025-08-08,1280,Shaki,Food,Chocolate Box,2,19.51,0.2,Online
+50292,2025-03-04,1028,Sumgait,Home,Backpack,3,79.33,0.1,Card
+50293,2025-10-19,1200,Baku,Books,Notebook,4,5.58,0.0,Online
+50294,2025-01-18,9002,Baku,Books,Statistics 101,1,41.98,0.1,Online
+50295,2025-09-18,1234,Baku,Electronics,Monitor,2,452.66,0.0,Cash
+50296,2025-03-24,1055,Baku,Food,Coffee Beans,2,26.89,0.2,Card
+50297,2025-06-17,1342,Ganja,Food,Chocolate Box,2,18.07,0.0,Card
+50298,2025-07-01,1212,Ganja,Home,Backpack,5,79.23,0.05,Cash
+50299,2025-11-21,1073,Shaki,Food,Chocolate Box,2,19.3,0.15,Card
+50300,2025-04-22,1072,Baku,Home,Desk Lamp,4,46.15,0.2,Card
+50301,2025-02-21,1324,Baku,Books,Statistics 101,4,41.16,0.15,Online
+50302,2025-05-27,1233,Lankaran,Home,Coffee Mug,4,14.84,0.2,Card
+50303,2025-05-22,1116,Sumgait,Home,Office Chair,1,275.91,0.0,Card
+50304,2025-12-31,1225,Lankaran,Electronics,Mouse,5,38.16,0.0,Card
+50305,2025-01-02,1198,Baku,Electronics,Mouse,3,,0.2,Card
+50306,2025-03-14,1100,Ganja,Electronics,Monitor,2,405.51,0.05,Online
+50307,2025-07-29,1275,Baku,Home,Coffee Mug,2,13.5,0.0,Online
+50308,2025-04-12,1288,Sumgait,Home,Desk Lamp,3,49.62,0.0,Online
+50309,2025-11-30,1254,Baku,Home,Coffee Mug,2,15.3,0.0,Cash
+50310,2025-08-03,1121,Sumgait,Books,Statistics 101,1,42.45,0.0,Cash
+50311,2025-09-18,1012,Sumgait,Electronics,USB Cable,4,10.92,0.0,Online
+50312,2025-05-23,1108,Lankaran,Books,Python Basics,2,36.46,0.2,Card
+50313,2025-10-06,1126,Baku,Electronics,Keyboard,3,63.92,0.0,Online
+50314,2025-03-19,1362,Lankaran,Electronics,Keyboard,5,67.33,0.0,Card
+50315,2025-05-02,1051,Baku,Electronics,Keyboard,1,63.18,0.1,Cash
+50316,2025-05-07,1366,Lankaran,Electronics,Headphones,4,85.83,0.2,Card
+50317,2025-01-23,1292,Baku,Electronics,Mouse,5,34.91,0.0,Card
+50318,2025-05-08,1147,Ganja,Electronics,Mouse,5,34.17,0.1,Cash
+50319,2025-10-15,1215,Sumgait,Electronics,Headphones,5,85.43,0.0,Card
+50320,2025-06-06,1295,Baku,Electronics,Headphones,5,90.32,0.2,Card
+50321,2025-08-30,1131,Ganja,Electronics,Monitor,5,439.67,0.05,Online
+50322,2025-12-29,1229,Lankaran,Home,Backpack,4,84.25,0.0,Online
+50323,2025-08-03,1188,Ganja,Food,Chocolate Box,3,19.26,0.05,Card
+50324,2025-10-19,1338,Baku,Home,Backpack,5,82.31,0.0,Online
+50325,2025-06-13,1227,Ganja,Food,Chocolate Box,5,19.71,0.0,Card
+50326,2025-10-18,1314,Baku,Home,Backpack,3,74.09,0.0,Cash
+50327,2025-02-10,1284,Baku,Electronics,USB Cable,5,11.54,0.2,Card
+50328,2025-07-06,1300,Sumgait,Electronics,Monitor,3,417.03,0.0,Card
+50329,2025-01-05,1367,Baku,Electronics,Keyboard,1,62.75,0.2,Card
+50330,2025-01-22,1169,Baku,Electronics,USB Cable,4,11.61,0.0,Cash
+50331,2025-05-16,1380,Ganja,Food,Coffee Beans,4,28.58,0.15,Card
+50332,2025-01-29,1320,Shaki,Home,Coffee Mug,4,12.84,0.05,Online
+50333,2025-05-11,1208,Lankaran,Electronics,USB Cable,1,11.11,0.2,Card
+50334,2025-03-22,1272,Baku,Home,Desk Lamp,2,44.67,0.0,Cash
+50335,2025-06-29,1308,Baku,Home,Coffee Mug,1,12.64,0.0,Card
+50336,2025-03-07,1108,BAKU ,Electronics,Mouse,1,36.16,0.15,Online
+50337,2025-12-08,1225,Baku,Home,Coffee Mug,5,12.77,0.05,Card
+50338,2025-06-06,1032,Ganja,Books,Notebook,2,6.41,0.1,Cash
+50339,2025-07-23,1013,Sumgait,Books,Notebook,2,5.72,0.05,Card
+50340,2025-08-16,1243,Ganja,Food,Coffee Beans,3,26.53,0.05,Card
+50341,2025-09-18,1271,Baku,Books,Statistics 101,4,43.05,0.15,Cash
+50342,2025-08-27,1028,Shaki,Home,Coffee Mug,4,14.02,0.0,Online
+50343,2025-01-27,1112,Baku,Electronics,Monitor,3,408.81,0.0,Card
+50344,2025-03-22,1150,Baku,Home,Office Chair,5,270.72,0.05,Card
+50345,2025-11-20,1267,Baku,Electronics,Headphones,2,85.87,0.2,Cash
+50346,2025-08-15,1265,Baku,Electronics,Headphones,3,83.73,0.0,Card
+50347,2025-08-23,1163,Baku,Food,Tea Pack,1,8.14,0.2,Card
+50348,2025-11-30,1185,Baku,Home,Coffee Mug,4,15.33,0.0,Online
+50349,2025-10-31,1367,Baku,Home,Desk Lamp,3,49.57,0.0,Cash
+50350,2025-12-04,1376,Baku,Books,Notebook,4,5.88,0.2,Card
+50351,2025-09-26,1321,sumgait,Electronics,Headphones,2,86.76,0.05,Cash
+50352,2025-11-18,1209,Sumgait,Home,Office Chair,3,260.59,0.0,Online
+50353,2025-07-21,1157,Baku,Books,Statistics 101,3,45.4,0.05,Cash
+50354,2025-03-21,1342,Baku,Books,Statistics 101,5,48.81,0.0,Cash
+50355,2025-09-30,1328,Baku,Books,Python Basics,1,38.24,0.2,Cash
+50356,2025-01-14,1240,Baku,Books,ML Handbook,3,69.73,0.0,Card
+50357,2025-05-12,1029,Baku,Electronics,Monitor,5,429.1,0.0,Card
+50358,2025-03-18,1294,Lankaran,Food,Tea Pack,1,8.63,0.0,Online
+50359,2025-10-02,1283,Baku,Food,Coffee Beans,1,29.64,0.1,Online
+50360,2025-05-25,1134,Baku,Electronics,Headphones,2,92.47,0.2,Card
+50361,2025-06-04,1197,Baku,Electronics,Keyboard,1,60.36,0.05,Online
+50362,2025-07-10,1284,Baku,Electronics,USB Cable,1,11.29,0.2,Card
+50363,2025-12-20,1258,Baku,Books,Python Basics,3,38.62,0.05,Card
+50364,2025-01-27,1172,Baku,Books,Python Basics,2,41.73,0.05,Online
+50365,2025-09-20,1032,Baku,Books,Notebook,1,5.42,0.0,Card
+50366,2025-05-04,1053,Sumgait,Books,ML Handbook,1,69.94,0.2,Card
+50367,2025-07-26,1073,Baku,Books,Notebook,4,5.59,0.0,Cash
+50368,2025-03-04,1075,Baku,Electronics,USB Cable,5,12.16,0.0,Card
+50369,2025-12-18,1035,Sumgait,Books,ML Handbook,5,67.58,0.0,Card
+50370,2025-10-18,1101,Ganja,Food,Chocolate Box,5,18.59,0.1,Online
+50371,2025-03-07,1141,Ganja,Books,Statistics 101,2,41.62,0.05,Card
+50372,2025-11-06,1211,Sumgait,Electronics,USB Cable,2,11.86,0.05,Card
+50373,2025-10-02,1190,Baku,Food,Chocolate Box,4,17.15,0.0,Card
+50374,2025-12-13,1072,Baku,Home,Office Chair,4,257.33,0.1,Online
+50375,2025-04-24,1377,Baku,Electronics,USB Cable,3,13.12,0.15,Online
+50376,2025-08-02,1083,Sumgait,Electronics,Mouse,1,33.47,0.15,Online
+50377,2025-10-08,1156,Ganja,Electronics,Monitor,4,392.68,0.0,Card
+50378,2025-08-25,1172,Baku,Books,Statistics 101,3,44.56,0.0,Card
+50379,2025-02-08,1123,Baku,Home,Office Chair,5,262.04,0.2,Cash
+50380,2025-03-07,1189,Sumgait,Electronics,Monitor,1,448.22,0.05,Card
+50381,2025-03-20,1234,Ganja,Electronics,Headphones,2,96.21,0.1,Card
+50382,2025-07-24,1186,Lankaran,Home,Office Chair,2,238.97,0.2,Online
+50383,2025-06-28,1205,Baku,Food,Chocolate Box,4,18.97,0.15,Cash
+50384,2025-04-08,1343,Lankaran,Home,Office Chair,3,250.54,0.05,Online
+50385,2025-08-06,1351,Baku,Home,Office Chair,3,241.93,0.2,Cash
+50386,2025-10-19,1204,Sumgait,Books,ML Handbook,5,73.83,0.0,Cash
+50387,2025-05-06,1009,Baku,Books,Statistics 101,1,46.88,0.15,Online
+50388,2025-07-13,1315,Baku,Books,Python Basics,1,37.81,0.0,Card
+50389,2025-10-14,1172,Baku,Home,Office Chair,5,261.97,0.0,Card
+50390,2025-08-01,1022,Lankaran,Books,ML Handbook,1,65.82,0.1,Card
+50391,2025-08-21,1111,Lankaran,Books,Statistics 101,2,46.25,0.0,Card
+50392,2025-05-28,1158,Baku,Electronics,USB Cable,3,13.11,0.0,Online
+50393,2025-09-18,1312,Ganja,Electronics,Monitor,2,460.81,0.1,Cash
+50394,2025-09-22,1305,Ganja,Food,Tea Pack,1,8.97,0.05,Online
+50395,2025-11-30,1053,Baku,Electronics,USB Cable,5,10.99,0.05,Online
+50396,2025-11-02,1357,Baku,Books,ML Handbook,2,66.49,0.0,Card
+50397,2025-09-07,1081,Sumgait,Electronics,USB Cable,5,12.27,0.0,Online
+50398,2025-03-11,1269,Baku,Home,Desk Lamp,1,45.14,0.15,Card
+50399,2025-04-06,1045,Ganja,Books,ML Handbook,1,74.58,0.0,Card
+50400,2025-09-07,1186,Baku,Food,Tea Pack,1,8.7,0.05,Card
+50401,2025-09-18,1239,Baku,Food,Tea Pack,5,8.56,0.05,Online
+50402,2025-09-25,1157,Baku,Electronics,Mouse,4,32.7,0.05,Online
+50403,2025-08-17,1259,Sumgait,Books,Statistics 101,5,44.79,0.15,Cash
+50404,2025-04-07,1181,Baku,Home,Office Chair,5,244.18,0.1,Card
+50405,2025-02-25,1074,Baku,Electronics,USB Cable,1,10.97,0.15,Card
+50406,2025-12-16,1367,Shaki,Books,ML Handbook,2,77.58,0.05,Online
+50407,2025-09-15,1203,Baku,Home,Office Chair,3,275.24,0.15,Online
+50408,2025-06-24,1051,Lankaran,Food,Coffee Beans,5,25.44,0.2,Card
+50409,2025-11-24,1115,Sumgait,Food,Tea Pack,5,8.74,0.0,Cash
+50409,2025-11-24,1115,Sumgait,Food,Tea Pack,5,8.74,0.0,Cash
+50410,2025-11-24,1369,Lankaran,Electronics,Headphones,1,83.95,0.1,Cash
+50411,2025-04-05,1026,Baku,Electronics,USB Cable,4,12.74,0.1,Card
+50412,2025-08-04,9009,Ganja,Books,Python Basics,3,37.79,0.0,Online
+50413,2025-09-23,1005,Baku,Books,ML Handbook,2,69.76,0.05,Online
+50414,2025-07-09,1348,Baku,Home,Desk Lamp,4,51.07,0.0,Cash
+50415,2025-10-24,1312,Lankaran,Food,Tea Pack,4,9.58,0.0,Cash
+50416,2025-01-22,1323,Ganja,Home,Coffee Mug,2,12.76,0.0,Online
+50417,2025-12-10,1041,Shaki,Food,Chocolate Box,2,17.91,0.0,Online
+50418,2025-01-07,1378,Baku,Electronics,Keyboard,1,69.05,0.2,Card
+50419,2025-01-31,1093,Sumgait,Books,Python Basics,2,40.02,0.2,Online
+50420,2025-10-31,1221,Baku,Books,Statistics 101,1,46.4,0.1,Online
+50421,2025-11-10,1377,Baku,Home,Desk Lamp,4,50.32,0.05,Card
+50422,2025-08-29,1353,Sumgait,Books,Notebook,5,5.54,0.0,Cash
+50423,2025-09-19,1171,Baku,Electronics,Mouse,5,35.08,0.0,Card
+50424,2025-03-03,1169,Baku,Books,Python Basics,4,41.01,0.0,Cash
+50425,2025-04-20,1089,Baku,Electronics,Headphones,1,96.39,0.15,Card
+50426,2025-09-20,1059,Baku,Electronics,USB Cable,3,12.62,0.0,Cash
+50427,2025-07-19,1174,Baku,Books,ML Handbook,3,67.06,0.15,Online
+50428,2025-09-30,1202,Baku,Home,Backpack,1,78.5,0.2,Online
+50429,2025-05-16,1346,Baku,Books,ML Handbook,3,65.55,0.0,Online
+50430,2025-04-04,1372,Baku,Electronics,Monitor,4,379.17,0.0,Cash
+50431,2025-08-23,1072,Ganja,Electronics,Headphones,2,90.64,0.0,Card
+50432,2025-02-20,1057,Baku,Electronics,Mouse,2,33.66,0.15,Online
+50433,2025-09-30,1228,Ganja,Books,Notebook,5,5.68,0.15,Card
+50434,2025-01-15,1109,Lankaran,Electronics,Mouse,2,37.88,0.05,Card
+50435,2025-06-30,1194,Ganja,Books,Python Basics,4,40.6,0.0,Online
+50436,2025-08-30,1131,Baku,Home,Backpack,3,73.45,0.1,Card
+50437,2025-09-24,1167,Baku,Home,Coffee Mug,2,15.31,0.0,Card
+50438,2025-03-02,1143,Shaki,Electronics,Mouse,4,33.15,0.0,Card
+50439,2025-01-28,1016,baku,Home,Backpack,1,79.57,0.1,Card
+50440,2025-12-21,1178,Ganja,Home,Office Chair,3,275.1,0.1,Online
+50441,2025-04-30,1307,Baku,Electronics,Keyboard,4,65.44,0.0,Cash
+50442,2025-12-30,1295,Baku,Food,Tea Pack,1,8.74,0.2,Card
+50443,2025-02-03,1305,Baku,Food,Coffee Beans,4,27.64,0.05,Card
+50444,2025-05-26,1314, Baku,Electronics,Mouse,3,36.79,0.0,Cash
+50445,2025-11-10,1347,Baku,Books,Statistics 101,3,43.2,0.0,Card
+50446,2025-10-06,9003,Baku,Electronics,Monitor,2,412.76,0.2,Online
+50447,2025-01-12,1221,Sumgait,Home,Backpack,5,74.8,0.1,Cash
+50448,2025-04-26,1242,Baku,Home,Coffee Mug,4,14.01,0.0,Cash
+50449,2025-09-14,1056,Baku,Food,Tea Pack,5,8.15,0.0,Online
+50450,2025-05-10,1208,Shaki,Books,Python Basics,2,36.12,0.0,Card
+50451,2025-06-23,1270,Baku,Electronics,Monitor,3,399.03,0.1,Online
+50452,2025-09-22,1157,Sumgait,Home,Coffee Mug,1,15.37,0.2,Card
+50453,2025-02-06,1064,Ganja,Home,Desk Lamp,5,43.56,0.15,Cash
+50454,2025-04-21,1035,Baku,Books,ML Handbook,5,70.04,0.05,Card
+50455,2025-12-01,1032,Baku,Home,Backpack,3,81.81,0.0,Online
+50456,2025-12-25,1267,Sumgait,Home,Coffee Mug,4,14.02,0.0,Cash
+50457,2025-11-07,1094,Baku,Food,Chocolate Box,5,16.93,0.15,Card
+50458,2025-06-08,1085,Baku,Food,Chocolate Box,1,17.63,0.05,Online
+50459,2025-05-14,1258,Ganja,Food,Coffee Beans,4,28.93,0.0,Card
+50460,2025-12-22,1061,Baku,Electronics,Headphones,5,92.12,0.15,Card
+50461,2025-08-01,1054,Baku,Electronics,Mouse,3,35.09,0.05,Card
+50462,2025-08-22,1365,Baku,Food,Chocolate Box,5,18.44,0.0,Card
+50463,2025-03-07,1105,Baku,Electronics,USB Cable,1,11.58,0.05,Card
+50464,2025-01-20,1337,Ganja,Home,Backpack,2,73.88,0.2,Card
+50465,2025-01-06,1188,Baku,Electronics,Keyboard,2,71.43,0.0,Online
+50466,2025-04-24,1336,Sumgait,Electronics,Monitor,3,445.42,0.05,Card
+50467,2025-10-16,1344,Lankaran,Books,Python Basics,1,38.56,0.0,Card
+50468,2025-12-01,1162,Baku,Home,Backpack,3,80.25,0.0,Online
+50469,2025-05-23,1346,Baku,Electronics,Mouse,4,33.65,0.0,Card
+50470,2025-08-29,1268,Baku,Electronics,Headphones,1,82.46,0.1,Online
+50471,2025-12-09,1019,Sumgait,Food,Tea Pack,2,9.89,0.15,Card
+50472,2025-06-15,1167,Sumgait,Electronics,Keyboard,5,64.63,0.15,Online
+50473,2025-06-06,1158,Ganja,Food,Tea Pack,3,8.96,0.0,Cash
+50473,2025-06-06,1158,Ganja,Food,Tea Pack,3,8.96,0.0,Cash
+50474,2025-12-23,9003,Baku,Home,Office Chair,3,253.43,0.0,Card
+50475,2025-07-02,1170,Baku,Electronics,Headphones,1,94.23,0.0,Card
+50476,2025-11-25,1174,Baku,Home,Office Chair,3,251.93,0.0,Cash
+50477,2025-06-02,1177,Baku,Electronics,Mouse,4,35.79,0.0,Card
+50478,2025-10-21,1099,Ganja,Electronics,Monitor,2,412.44,0.0,Online
+50479,2025-08-21,1094,Lankaran,Electronics,Keyboard,2,67.36,0.15,Card
+50480,2025-08-21,1233,Baku,Electronics,Keyboard,2,68.63,0.0,Card
+50481,2025-07-11,1176,Ganja,Electronics,Keyboard,2,59.94,0.2,Card
+50482,2025-05-13,1077,Lankaran,Books,Python Basics,3,38.34,0.05,Online
+50483,2025-12-01,1369,Baku,Electronics,Mouse,5,37.95,0.05,Cash
+50484,2025-04-10,1213,Ganja,Books,ML Handbook,4,67.89,0.05,Cash
+50485,2025-08-25,1002,Baku,Books,ML Handbook,5,65.88,0.0,Card
+50486,2025-04-11,1305,Baku,Electronics,Monitor,4,461.8,0.2,Cash
+50487,2025-12-13,1343,Baku,Food,Chocolate Box,4,16.69,0.15,Cash
+50488,2025-01-07,1299,Shaki,Books,Notebook,2,5.78,0.0,Card
+50489,2025-09-05,1333,Sumgait,Books,Python Basics,3,35.79,0.05,Card
+50490,2025-10-25,1383,Baku,Books,Statistics 101,4,45.85,0.05,Cash
+50491,2025-03-17,1269,Baku,Books,Statistics 101,2,44.35,0.2,Card
+50492,2025-07-02,9010,Ganja,Electronics,Monitor,3,438.02,0.05,Cash
+50493,2025-12-24,1163,Baku,Home,Office Chair,5,255.53,0.0,Online
+50494,2025-08-05,1040,Ganja,Food,Tea Pack,2,9.43,0.0,Online
+50495,2025-05-27,1005,Baku,Electronics,Keyboard,5,69.93,0.0,Card
+50496,2025-06-06,1108,Baku,Electronics,Monitor,2,389.58,0.0,Card
+50497,2025-01-13,1080,Sumgait,Home,Coffee Mug,1,12.95,0.15,Card
+50498,2025-06-19,1272,Baku,Food,Coffee Beans,4,25.81,0.15,Online
+50499,2025-12-08,1307,Ganja,Electronics,Mouse,5,33.55,0.0,Card
+50500,2025-08-20,1138,Baku,Books,Notebook,3,6.24,0.0,Cash
+50501,2025-10-17,1088,Ganja,Books,ML Handbook,2,70.03,0.0,Card
+50502,2025-08-08,1141,Lankaran,Books,Notebook,2,6.41,0.15,Cash
+50503,2025-08-22,9010,Baku,Books,Python Basics,5,37.56,0.0,Card
+50504,2025-06-25,1023,Baku,Home,Desk Lamp,2,51.73,0.1,Card
+50505,2025-11-22,1072,Lankaran,Electronics,Monitor,1,426.06,0.1,Online
+50506,2025-09-07,1180,Baku,Electronics,Keyboard,2,64.55,0.0,Online
+50507,2025-01-24,1322,Sumgait,Electronics,Keyboard,1,70.47,0.1,Card
+50508,2025-02-28,1288,Lankaran,Books,ML Handbook,2,71.63,0.0,Card
+50509,2025-04-28,1284,Baku,Books,Statistics 101,3,46.17,0.15,Online
+50510,2025-08-19,1256,Baku,Electronics,Mouse,1,36.57,0.2,Card
+50511,2025-05-20,1022,Ganja,Food,Coffee Beans,4,27.17,0.2,Online
+50512,2025-10-13,1317,Ganja,Books,Statistics 101,4,42.55,0.0,Card
+50513,2025-08-17,1090,Baku,Food,Chocolate Box,3,17.07,0.2,Card
+50514,2025-02-27,1278,Baku,Home,Desk Lamp,1,45.54,0.0,Card
+50515,2025-01-08,1126,Baku,Books,Python Basics,4,38.96,0.1,Card
+50516,2025-11-15,1363,Baku,Electronics,Monitor,3,417.07,0.05,Online
+50517,2025-02-09,1360,Baku,Food,Tea Pack,4,8.39,0.0,Card
+50518,2025-08-20,1219,Lankaran,Electronics,Monitor,1,386.66,0.05,Online
+50519,2025-06-28,1141,Ganja,Home,Desk Lamp,2,44.82,0.0,Card
+50520,2025-08-13,1134,Ganja,Books,ML Handbook,2,75.84,0.1,Card
+50521,2025-08-27,1306,Ganja,Books,Python Basics,5,37.26,0.1,Card
+50522,2025-03-16,1383,Baku,Books,Python Basics,4,36.41,0.15,Card
+50523,2025-12-17,1173,Lankaran,Home,Coffee Mug,2,15.06,0.15,Cash
+50524,2025-08-11,1312,Baku,Home,Office Chair,3,264.78,0.05,Card
+50525,2025-01-25,1019,Baku,Food,Tea Pack,2,8.46,0.1,Online
+50526,2025-11-19,1376,Baku,Electronics,Mouse,4,32.56,0.0,Card
+50527,2025-02-25,9010,Baku,Electronics,Keyboard,5,60.57,0.15,Online
+50528,2025-06-03,1194,Baku,Electronics,USB Cable,3,12.76,0.05,Cash
+50529,2025-12-24,1239,Baku,Books,Statistics 101,3,41.95,0.0,Card
+50530,2025-12-03,1113,Ganja,Electronics,Keyboard,3,63.15,0.0,Cash
+50531,2025-05-31,1136,Baku,Electronics,Keyboard,5,71.3,0.05,Card
+50532,2025-02-24,1042,Sumgait,Books,Statistics 101,2,42.07,0.0,Card
+50533,2025-11-09,1369,Baku,Electronics,Mouse,3,34.41,0.15,Online
+50534,2025-05-31,1007,Baku,Electronics,USB Cable,4,11.67,0.0,Cash
+50535,2025-11-25,1255,Sumgait,Home,Backpack,5,80.0,0.2,Card
+50536,2025-08-13,1294,Baku,Electronics,USB Cable,5,11.2,0.15,Cash
+50537,2025-05-08,1068,Ganja,Home,Office Chair,4,282.67,0.15,Card
+50538,2025-08-08,1322,Baku,Food,Tea Pack,4,9.01,0.1,Card
+50539,2025-04-05,1219,Ganja,Books,ML Handbook,3,71.13,0.0,Card
+50540,2025-12-23,1072,Baku,Food,Coffee Beans,2,25.49,0.0,Online
+50541,2025-07-11,1022,Baku,Books,Statistics 101,5,48.08,0.0,Cash
+50542,2025-04-27,1295,Baku,Books,ML Handbook,5,76.82,0.0,Card
+50543,2025-10-08,1110,Ganja,Food,Chocolate Box,1,17.91,0.0,Card
+50544,2025-01-02,1166,Ganja,Electronics,Keyboard,2,64.42,0.0,Online
+50545,2025-07-02,1050,Baku,Food,Tea Pack,4,9.42,0.1,Card
+50546,2025-02-15,1349,Sumgait,Home,Desk Lamp,2,49.21,0.1,Card
+50547,2025-11-22,1020,Baku,Electronics,USB Cable,4,12.01,0.0,Cash
+50548,2025-05-21,1233,Ganja,Home,Coffee Mug,1,12.75,0.0,Card
+50549,2025-06-14,1354,Ganja,Books,Notebook,4,6.22,0.1,Card
+50550,2025-11-18,1044,Baku,Home,Desk Lamp,5,46.51,0.15,Cash
+50551,2025-09-11,1069,Baku,Electronics,Monitor,2,392.29,0.05,Card
+50552,2025-12-06,1062,Baku,Electronics,Keyboard,1,64.37,0.2,Online
+50553,2025-04-27,1160,Baku,Food,Tea Pack,2,,0.0,Card
+50554,2025-02-07,1137,Baku,Electronics,Mouse,3,32.22,0.05,Card
+50555,2025-01-20,1002,Baku,Electronics,Mouse,1,37.1,0.0,Online
+50556,2025-05-28,1301,Ganja,Books,Statistics 101,4,42.16,0.0,Card
+50557,2025-04-10,1055,Baku,Books,Python Basics,1,36.19,0.0,Card
+50558,2025-07-05,1165,Baku,Home,Desk Lamp,2,51.09,0.0,Card
+50559,2025-01-15,1318,Sumgait,Electronics,Mouse,3,35.71,0.2,Card
+50560,2025-03-12,9007,Ganja,Books,ML Handbook,4,67.03,0.2,Card
+50561,2025-09-25,1130,Lankaran,Electronics,USB Cable,1,11.98,0.2,Online
+50562,2025-10-29,1337,Baku,Food,Coffee Beans,5,28.38,0.2,Online
+50563,2025-07-26,1289,Shaki,Electronics,Mouse,2,38.4,0.0,Card
+50564,2025-02-10,1071,Ganja,Electronics,Monitor,4,403.8,0.05,Card
+50565,2025-07-17,1341,Ganja,Books,ML Handbook,5,73.2,0.15,Online
+50566,2025-04-06,1330,Ganja,Electronics,Keyboard,1,66.47,0.15,Card
+50567,2025-05-12,1250,Shaki,Electronics,Monitor,3,393.45,0.0,Card
+50568,2025-04-02,1385,Ganja,Books,Notebook,2,5.81,0.0,Card
+50569,2025-01-14,1161,Baku,Food,Coffee Beans,3,27.72,0.0,Online
+50570,2025-02-23,1211,Ganja,Electronics,Keyboard,1,70.48,0.15,Card
+50571,2025-04-06,1294,Baku,Home,Office Chair,3,252.61,0.0,Online
+50572,2025-09-01,1107,Baku,Home,Coffee Mug,5,13.55,0.1,Online
+50573,2025-11-06,1118,Baku,Books,Python Basics,4,39.89,0.15,Cash
+50574,2025-11-30,1164,Ganja,Electronics,Mouse,4,36.06,0.15,Online
+50575,2025-04-30,1165,Baku,Books,Notebook,2,6.17,0.15,Card
+50576,2025-11-25,1191,Shaki,Electronics,Monitor,5,413.94,0.0,Online
+50577,2025-08-06,1058,Shaki,Electronics,Monitor,5,428.18,0.0,Cash
+50578,2025-04-04,1291,Baku,Home,Office Chair,4,277.11,0.0,Cash
+50579,2025-12-14,1075,Baku,Home,Desk Lamp,1,44.03,0.15,Card
+50580,2025-12-06,1085,Baku,Books,Statistics 101,3,49.31,0.0,Card
+50581,2025-04-23,1124,Baku,Books,Statistics 101,2,40.87,0.1,Cash
+50582,2025-05-21,1291,Ganja,Electronics,Monitor,1,439.27,0.05,Card
+50583,2025-07-03,1324,Baku,Electronics,Keyboard,1,62.81,0.15,Card
+50584,2025-06-21,1132,Shaki,Home,Office Chair,1,241.68,0.0,Card
+50585,2025-10-06,1311,Baku,Books,Statistics 101,5,46.31,0.2,Online
+50586,2025-12-05,1058,Baku,Home,Coffee Mug,4,13.84,0.15,Card
+50587,2025-04-08,1037,Sumgait,Home,Coffee Mug,3,15.24,0.0,Card
+50588,2025-10-24,1064,Sumgait,Electronics,Keyboard,5,70.99,0.05,Online
+50589,2025-09-26,1213,Baku,Books,Statistics 101,1,45.67,0.0,Online
+50590,2025-12-07,1244,Baku,Electronics,USB Cable,3,12.35,0.05,Card
+50591,2025-08-19,1044,Baku,Home,Desk Lamp,4,43.73,0.15,Online
+50592,2025-02-21,1369,Baku,Home,Office Chair,3,266.89,0.1,Online
+50593,2025-11-30,1270,Baku,Electronics,Headphones,5,88.13,0.0,Cash
+50594,2025-01-10,1035,Baku,Food,Chocolate Box,1,17.52,0.0,Online
+50595,2025-10-27,1057,Baku,Food,Chocolate Box,4,17.33,0.15,Cash
+50596,2025-04-29,1182,Baku,Electronics,USB Cable,5,13.11,0.0,Card
+50597,2025-11-06,1068,Baku,Electronics,Keyboard,4,66.64,0.0,Online
+50598,2025-03-03,1189,Sumgait,Books,Python Basics,3,38.7,0.05,Cash
+50599,2025-09-25,1130,Baku,Books,Python Basics,2,35.54,0.2,Card
+50600,2025-07-28,1251,Baku,Electronics,Monitor,3,414.07,0.05,Card
+50601,2025-12-06,1122,Baku,Food,Chocolate Box,1,19.12,0.2,Card
+50602,2025-07-09,1331,Sumgait,Home,Backpack,2,82.98,0.05,Cash
+50603,2025-09-29,1001,Shaki,Books,Statistics 101,4,45.89,0.05,Cash
+50604,2025-04-16,1022,Ganja,Books,ML Handbook,5,74.46,0.0,Card
+50605,2025-05-01,1139,Baku,Electronics,Mouse,2,37.65,0.1,Card
+50606,2025-09-02,1116,Lankaran,Electronics,Keyboard,1,63.23,0.1,Card
+50607,2025-10-03,1098,Ganja,Food,Tea Pack,5,8.45,0.0,Online
+50608,2025-01-07,1271,Lankaran,Electronics,USB Cable,3,11.58,0.0,Online
+50609,2025-03-26,1337,Sumgait,Home,Desk Lamp,3,46.89,0.1,Card
+50610,2025-09-19,1178,Ganja,Home,Coffee Mug,5,13.42,0.1,Cash
+50611,2025-08-12,1313,Ganja,Books,Statistics 101,3,45.63,0.0,Cash
+50612,2025-06-01,1072,Baku,Food,Tea Pack,3,9.06,0.0,Online
+50613,2025-07-14,1217,Ganja,Food,Tea Pack,1,9.18,0.0,Card
+50614,2025-01-18,1179,Baku,Home,Coffee Mug,4,14.42,0.05,Card
+50615,2025-01-31,1331,Ganja,Books,ML Handbook,5,71.18,0.0,Card
+50616,2025-08-13,1366,Ganja,Home,Desk Lamp,1,50.25,0.1,Card
+50617,2025-03-28,1167,Baku,Electronics,Monitor,5,383.97,0.0,Card
+50618,2025-04-06,1043,Baku,Home,Coffee Mug,4,14.18,0.0,Online
+50619,2025-01-20,1149,Ganja,Home,Office Chair,5,264.18,0.0,Card
+50620,2025-03-08,9005,Baku,Books,Statistics 101,5,45.82,0.0,Card
+50621,2025-09-15,1361,Sumgait,Electronics,Keyboard,1,68.21,0.0,Card
+50622,2025-07-12,1050,Baku,Electronics,Keyboard,1,67.55,0.2,Online
+50623,2025-09-10,1329,Ganja,Home,Office Chair,3,252.81,0.2,Cash
+50624,2025-11-26,1230,Ganja,Books,ML Handbook,1,75.66,0.0,Online
+50625,2025-11-12,1069,Ganja,Books,Statistics 101,5,40.64,0.0,Card
+50626,2025-10-08,1042,Baku,Electronics,USB Cable,5,11.05,0.0,Online
+50627,2025-01-03,1115,Baku,Home,Coffee Mug,3,14.99,0.2,Card
+50628,2025-02-05,1330,Sumgait,Home,Desk Lamp,1,48.35,0.0,Online
+50629,2025-10-11,1023,Ganja,Home,Office Chair,3,262.63,0.15,Online
+50630,2025-02-08,1159,Sumgait,Home,Coffee Mug,1,15.39,0.0,Card
+50631,2025-05-01,1026,Baku,Home,Desk Lamp,4,50.88,0.2,Online
+50632,2025-04-28,1164,Baku,Home,Backpack,5,75.45,0.1,Cash
+50633,2025-10-01,1062,Shaki,Food,Chocolate Box,5,18.6,0.1,Online
+50634,2025-09-20,1012,Sumgait,Books,Python Basics,4,41.02,0.0,Card
+50635,2025-12-08,1377,Shaki,Electronics,Monitor,1,381.09,0.2,Card
+50636,2025-10-02,1078,Ganja,Home,Office Chair,1,241.43,0.15,Card
+50637,2025-09-06,1032,Lankaran,Electronics,Mouse,2,38.02,0.15,Card
+50638,2025-05-11,1331,Baku,Books,Notebook,4,6.3,0.15,Online
+50639,2025-12-25,1209,Baku,Electronics,USB Cable,2,12.5,0.0,Cash
+50640,2025-02-01,1152,Shaki,Home,Backpack,5,78.45,0.0,Card
+50641,2025-10-24,1348,Sumgait,Home,Backpack,4,78.42,0.15,Online
+50642,2025-02-18,1068,Sumgait,Home,Office Chair,1,266.52,0.1,Online
+50643,2025-07-28,1157,Baku,Home,Coffee Mug,4,14.73,0.1,Cash
+50644,2025-09-23,1348,Sumgait,Books,Statistics 101,4,41.06,0.0,Cash
+50645,2025-08-24,1269,Sumgait,Electronics,Monitor,3,444.68,0.05,Card
+50645,2025-08-24,1269,Sumgait,Electronics,Monitor,3,444.68,0.05,Card
+50646,2025-05-09,1125,Ganja,Electronics,Keyboard,3,69.49,0.05,Card
+50647,2025-07-01,1063,Ganja,Books,ML Handbook,4,72.37,0.0,Online
+50648,2025-04-19,1326,Ganja,Home,Backpack,2,79.78,0.0,Online
+50649,2025-11-19,1187,Baku,Books,Python Basics,2,36.73,0.0,Card
+50650,2025-06-18,1042,Shaki,Books,Python Basics,5,35.87,0.1,Online
+50651,2025-11-06,1342,Baku,Food,Tea Pack,5,8.18,0.0,Online
+50652,2025-07-07,1177,Baku,Books,ML Handbook,3,73.46,0.05,Cash
+50653,2025-12-28,1266,Baku,Home,Desk Lamp,2,50.07,0.15,Card
+50654,2025-08-21,1221,Baku,Electronics,Monitor,2,391.02,0.0,Card
+50655,2025-06-10,1070,Sumgait,Home,Desk Lamp,5,46.19,0.0,Card
+50656,2025-12-17,1142,Baku,Home,Coffee Mug,3,13.33,0.05,Online
+50657,2025-02-12,1382,Ganja,Electronics,Headphones,2,95.18,0.05,Card
+50658,2025-02-12,1057,Baku,Home,Office Chair,5,237.18,0.0,Card
+50659,2025-10-13,1316,Baku,Electronics,USB Cable,2,12.33,0.2,Cash
+50660,2025-02-18,1285,Baku,Electronics,Monitor,5,422.44,0.05,Card
+50661,2025-08-24,1316,Sumgait,Books,Statistics 101,4,43.14,0.2,Card
+50662,2025-09-30,1325,Ganja,Electronics,Headphones,2,83.11,0.05,Online
+50663,2025-04-02,1019,Shaki,Food,Chocolate Box,4,17.31,0.0,Card
+50664,2025-07-21,1009,Baku,Electronics,Keyboard,2,67.02,0.2,Cash
+50665,2025-10-19,1059,Sumgait,Books,Notebook,5,5.72,0.0,Card
+50666,2025-05-15,1305,Baku,Home,Coffee Mug,4,13.88,0.05,Card
+50667,2025-03-18,1254,Baku,Books,Statistics 101,1,46.51,0.0,Card
+50668,2025-02-26,9004,Baku,Electronics,Headphones,250,92.46,0.0,Online
+50669,2025-05-08,1246,Sumgait,Electronics,Keyboard,2,59.11,0.0,Cash
+50670,2025-12-20,1269,Sumgait,Food,Tea Pack,2,8.72,0.15,Cash
+50671,2025-02-19,1213,Sumgait,Books,Python Basics,4,39.27,0.0,Card
+50672,2025-05-18,1212,Baku,Electronics,Mouse,5,32.26,0.05,Online
+50673,2025-12-24,1226,Baku,Food,Chocolate Box,4,19.14,0.1,Online
+50674,2025-06-16,1029,Ganja,Home,Coffee Mug,1,13.04,0.05,Card
+50675,2025-12-25,1338,Sumgait,Home,Desk Lamp,1,50.5,0.2,Online
+50676,2025-08-17,1214,Baku,Electronics,Headphones,1,82.88,0.05,Online
+50677,2025-06-19,9002,Lankaran,Food,Chocolate Box,4,19.36,0.0,Online
+50678,2025-02-25,1287,Lankaran,Food,Chocolate Box,1,16.83,0.0,Card
+50679,2025-04-11,1009,Shaki,Electronics,Keyboard,2,70.36,0.2,Card
+50680,2025-06-05,1160,Baku,Electronics,USB Cable,3,12.67,0.15,Cash
+50681,2025-10-29,1156,Baku,Books,Notebook,2,6.0,0.0,Card
+50682,2025-11-06,1305,Baku,Books,Python Basics,2,34.49,0.2,
+50683,2025-02-09,1351,Ganja,Home,Desk Lamp,5,44.68,0.0,Card
+50684,2025-11-14,1122,Baku,Electronics,USB Cable,3,11.49,0.1,Online
+50685,2025-06-04,1006,Baku,Electronics,Headphones,1,89.42,0.15,Cash
+50686,2025-01-26,1043,Baku,Books,Notebook,5,5.44,0.0,Card
+50687,2025-09-08,1317,Baku,Electronics,Mouse,1,33.94,0.0,Online
+50688,2025-02-12,1021,Ganja,Electronics,Headphones,4,97.41,0.15,Card
+50689,2025-01-09,1253,Baku,Books,Statistics 101,3,,0.05,Online
+50690,2025-06-06,1349,Shaki,Home,Coffee Mug,5,12.96,0.0,
+50691,2025-07-08,1152,Baku,Electronics,Keyboard,2,63.85,0.2,Online
+50692,2025-02-18,1211,Baku,Books,ML Handbook,5,65.61,0.05,Cash
+50693,2025-12-27,1027,Baku,Electronics,Keyboard,3,58.57,0.0,Cash
+50694,2025-04-15,1132,Sumgait,Electronics,Headphones,4,84.79,0.0,Card
+50695,2025-08-27,1076,Baku,Food,Tea Pack,1,8.44,0.05,
+50696,2025-08-22,1105,Ganja,Electronics,Mouse,4,36.91,0.15,Online
+50697,2025-10-07,1318,Sumgait,Home,Office Chair,1,248.72,0.0,Card
+50698,2025-06-14,1202,baku,Electronics,Mouse,1,38.02,0.0,Cash
+50699,2025-03-13,1226,Lankaran,Electronics,Monitor,5,428.61,0.1,Card
+50700,2025-09-12,1262,Baku,Electronics,Headphones,5,87.08,0.15,Card
+50701,2025-07-12,1280,Baku,Food,Coffee Beans,5,26.63,0.0,Card
+50702,2025-10-24,1244,Baku,Books,Statistics 101,4,47.05,0.0,Card
+50703,2025-10-13,1242,Sumgait,Home,Coffee Mug,2,13.15,0.0,Card
+50704,2025-06-01,1187,Baku,Electronics,Headphones,4,88.29,0.2,Cash
+50705,2025-04-24,1221,Baku,Books,Notebook,2,6.21,0.0,Card
+50706,2025-01-12,1058,Baku,Electronics,USB Cable,5,12.6,0.0,Cash
+50707,2025-04-11,1062,Baku,Electronics,Keyboard,2,61.04,0.1,Card
+50708,2025-03-20,1109,Baku,Books,Notebook,3,6.01,0.1,Card
+50709,2025-03-25,1179,Baku,Electronics,Headphones,3,88.82,0.2,Online
+50710,2025-05-09,1039,Baku,Electronics,Mouse,1,36.18,0.0,Cash
+50711,2025-01-09,1071,Baku,Home,Backpack,1,73.74,0.15,Card
+50712,2025-12-18,1140,Baku,Food,Coffee Beans,4,28.8,0.0,Card
+50713,2025-04-18,1361,Lankaran,Books,Python Basics,5,35.04,0.1,Card
+50714,2025-11-19,1178,Baku,Electronics,Headphones,1,92.64,0.15,Online
+50715,2025-02-27,1317, Baku,Electronics,Mouse,1,34.73,0.0,Card
+50716,2025-01-10,1028,Sumgait,Books,Notebook,1,5.65,0.1,Online
+50717,2025-05-23,1305,Baku,Electronics,Monitor,4,385.28,0.0,Online
+50718,2025-07-04,1084,Baku,Books,Notebook,5,6.47,0.05,Online
+50719,2025-12-13,9007,Baku,Food,Chocolate Box,1,19.1,0.15,Cash
+50720,2025-12-19,1323,Baku,Electronics,Mouse,2,35.15,0.1,Online
+50721,2025-01-29,1274,Sumgait,Electronics,Headphones,1,92.73,0.0,Card
+50722,2025-12-14,1351,Ganja,Home,Desk Lamp,1,48.06,0.0,Online
+50723,2025-08-23,1238,Baku,Books,ML Handbook,2,77.26,0.0,Card
+50724,2025-03-09,1336,Ganja,Books,Statistics 101,5,44.13,0.0,Card
+50725,2025-04-08,1202,Baku,Food,Tea Pack,5,8.78,0.15,Card
+50726,2025-02-25,1231,Lankaran,Electronics,Mouse,4,37.84,0.0,Card
+50727,2025-11-17,1252,Shaki,Electronics,USB Cable,3,11.99,0.15,Cash
+50728,2025-12-02,1041,Baku,Home,Coffee Mug,4,13.37,0.2,Card
+50729,2025-02-07,1201,Baku,Food,Coffee Beans,3,27.75,0.0,Cash
+50730,2025-11-14,1357,Baku,Electronics,USB Cable,2,11.29,0.0,Online
+50731,2025-04-12,1021,Shaki,Food,Coffee Beans,2,25.84,0.1,Card
+50732,2025-11-16,1100,Baku,Electronics,Monitor,2,437.28,0.0,Cash
+50733,2025-08-12,1069,Lankaran,Home,Backpack,3,73.13,0.0,Online
+50734,2025-02-19,1218,Baku,Electronics,Mouse,4,32.43,0.0,Online
+50735,2025-06-19,1062,Ganja,Home,Coffee Mug,3,13.05,0.15,Card
+50736,2025-07-11,1060,Sumgait,Electronics,Headphones,1,97.23,0.0,Cash
+50737,2025-06-03,1008,Sumgait,Electronics,Keyboard,3,,0.05,Cash
+50738,2025-06-14,1126,Lankaran,Electronics,Headphones,2,92.4,0.0,Cash
+50739,2025-05-31,1310,Baku,Home,Office Chair,5,239.95,0.0,Card
+50740,2025-02-19,1367,Baku,Books,Notebook,3,5.53,0.1,Cash
+50741,2025-02-14,1201,Baku,Books,Notebook,5,6.09,0.15,Card
+50742,2025-11-02,1317,Baku,Food,Coffee Beans,5,25.13,0.0,Card
+50743,2025-05-13,1301,Baku,Home,Coffee Mug,1,13.97,0.0,Card
+50744,2025-09-30,1292,Sumgait,Home,Backpack,3,79.16,0.0,Card
+50745,2025-05-02,1283,Baku,Home,Coffee Mug,1,14.99,0.05,Card
+50746,2025-12-15,1310,Baku,Home,Coffee Mug,5,14.3,0.15,Cash
+50747,2025-01-03,1018,Sumgait,Electronics,USB Cable,2,11.39,0.0,Card
+50748,2025-06-19,9007,Sumgait,Home,Desk Lamp,5,52.55,0.15,Card
+50749,2025-06-17,1009,Shaki,Home,Backpack,2,81.6,0.0,Online
+50750,2025-11-06,1036,Baku,Electronics,Keyboard,1,64.64,0.0,Cash
+50751,2025-01-25,1130,Ganja,Food,Coffee Beans,3,28.47,0.2,Card
+50752,2025-01-18,1269,Ganja,Food,Tea Pack,3,9.52,0.0,Card
+50753,2025-03-16,1060,Baku,Home,Desk Lamp,4,49.45,0.15,Card
+50754,2025-12-20,1096,Baku,Electronics,Headphones,3,84.01,0.0,Online
+50755,2025-04-09,1011,Baku,Electronics,Keyboard,2,62.06,0.0,Online
+50756,2025-01-19,1199,Baku,Home,Backpack,3,73.04,0.2,Cash
+50757,2025-04-10,1353,Baku,Home,Coffee Mug,1,14.05,0.2,Card
+50758,2025-01-13,1021,Sumgait,Home,Backpack,3,75.52,0.0,Card
+50759,2025-12-04,1032,Baku,Home,Backpack,1,84.59,0.0,Card
+50760,2025-03-25,1051,Baku,Food,Coffee Beans,3,24.94,0.05,Card
+50761,2025-09-20,1228,Baku,Home,Backpack,4,85.29,0.1,Cash
+50762,2025-08-24,1106,Baku,Books,Notebook,4,6.15,0.0,Online
+50763,2025-01-06,1380,Sumgait,Food,Coffee Beans,5,28.35,0.1,Card
+50764,2025-04-04,1224,Shaki,Books,ML Handbook,1,77.24,0.0,Card
+50765,2025-05-29,1172,Sumgait,Home,Coffee Mug,5,13.58,0.2,Card
+50766,2025-02-04,1033,Baku,Electronics,Mouse,2,32.3,0.2,Card
+50767,2025-01-29,1042,Lankaran,Home,Office Chair,1,239.65,0.0,Card
+50768,2025-04-04,1168,Baku,Home,Office Chair,3,285.24,0.15,Card
+50769,2025-12-10,1097,Baku,Food,Tea Pack,3,8.59,0.15,Card
+50770,2025-01-05,1080,Ganja,Books,ML Handbook,5,73.2,0.0,Cash
+50771,2025-08-11,1024,Lankaran,Home,Desk Lamp,4,50.81,0.1,Card
+50772,2025-09-14,1129,Baku,Electronics,USB Cable,4,10.86,0.1,Card
+50773,2025-09-26,1249,Baku,Electronics,USB Cable,1,10.86,0.0,Online
+50774,2025-08-30,1230,Ganja,Electronics,Monitor,5,422.11,0.0,Card
+50775,2025-10-14,1379,Sumgait,Books,ML Handbook,2,69.59,0.0,Online
+50776,2025-11-07,1370,Sumgait,Electronics,USB Cable,2,12.73,0.2,Card
+50777,2025-01-05,1146,Baku,Home,Office Chair,4,256.62,0.05,Cash
+50778,2025-06-09,9009,Baku,Electronics,Keyboard,5,64.45,0.1,Online
+50779,2025-01-15,1326,Baku,Books,ML Handbook,2,78.37,0.0,Online
+50780,2025-06-23,1233,Baku,Books,Statistics 101,3,48.53,0.2,Card
+50781,2025-09-23,1136,Baku,Electronics,USB Cable,3,12.14,0.15,Card
+50782,2025-12-24,1024,Baku,Home,Office Chair,1,259.7,0.05,Cash
+50783,2025-06-06,1063,Baku,Home,Desk Lamp,4,46.19,0.15,Cash
+50784,2025-11-03,1248,Sumgait,Home,Office Chair,4,266.51,0.0,Card
+50785,2025-05-24,1166,Baku,Books,Statistics 101,2,44.01,0.0,Card
+50786,2025-10-02,1029,Sumgait,Electronics,Headphones,3,89.76,0.15,Online
+50787,2025-08-12,9001,Baku,Electronics,USB Cable,5,12.7,0.1,Card
+50788,2025-05-13,1121,Baku,Books,Python Basics,1,34.92,0.0,Cash
+50789,2025-10-09,1180,Ganja,Books,Python Basics,1,36.26,0.0,Online
+50790,2025-06-09,1333,Sumgait,Food,Coffee Beans,1,29.08,0.0,Card
+50791,2025-04-08,1234,Lankaran,Electronics,Mouse,5,33.72,0.1,Cash
+50792,2025-06-23,1193,Baku,Home,Office Chair,5,252.12,0.0,Card
+50793,2025-01-20,1204,Baku,Food,Coffee Beans,5,27.26,0.0,Card
+50794,2025-05-19,1027,Ganja,Home,Office Chair,2,237.16,0.1,Cash
+50795,2025-08-22,1285,Sumgait,Books,ML Handbook,2,70.2,0.15,Card
+50796,2025-08-01,1057,Ganja,Home,Coffee Mug,4,14.76,0.2,Cash
+50797,2025-06-27,1161,Ganja,Electronics,Headphones,2,86.86,0.05,Online
+50798,2025-07-12,1035,Baku,Home,Backpack,5,83.55,0.15,Card
+50799,2025-02-07,1042,Baku,Electronics,Headphones,2,91.39,0.0,Card
+50800,2025-12-20,1146,Shaki,Electronics,Headphones,4,88.82,0.05,Cash
+50801,2025-09-26,1006,Lankaran,Books,Python Basics,4,39.86,0.1,Card
+50802,2025-04-04,1313,Baku,Home,Desk Lamp,5,44.76,0.0,Cash
+50803,2025-11-22,1354,Sumgait,Food,Tea Pack,3,9.4,0.2,Card
+50804,2025-01-30,1238,Baku,Home,Backpack,2,74.29,0.0,Online
+50805,2025-07-30,1281,Baku,Books,Notebook,2,5.8,0.0,Card
+50806,2025-03-20,1088,Baku,Electronics,Mouse,1,37.84,0.0,Card
+50807,2025-04-22,1141,Baku,Books,Python Basics,4,39.13,0.0,Cash
+50808,2025-07-27,1127,Baku,Home,Office Chair,3,245.77,0.0,Card
+50809,2025-09-22,1268,Baku,Electronics,Mouse,5,36.07,0.0,Card
+50810,2025-12-09,1289,Baku,Home,Coffee Mug,5,13.34,0.15,Cash
+50811,2025-06-23,1128,Baku,Home,Coffee Mug,4,13.03,0.0,Card
+50812,2025-01-06,1342,Shaki,Food,Coffee Beans,4,26.24,0.15,Cash
+50813,2025-01-27,1189,Sumgait,Electronics,Mouse,2,37.16,0.15,Online
+50814,2025-09-30,1094,Ganja,Books,Statistics 101,4,47.16,0.0,Online
+50815,2025-01-17,1259,Baku,Electronics,Monitor,4,441.1,0.1,Online
+50816,2025-07-05,1218,Baku,Books,Statistics 101,2,42.84,0.05,Card
+50817,2025-09-13,1096,Sumgait,Food,Chocolate Box,5,18.71,0.1,Cash
+50818,2025-11-27,1349,Baku,Home,Desk Lamp,3,45.8,0.0,Card
+50819,2025-04-17,1236,Baku,Books,ML Handbook,4,75.22,0.15,Online
+50820,2025-11-21,9004,Shaki,Home,Backpack,3,72.98,0.2,Online
+50821,2025-04-07,1114,GANJA ,Books,ML Handbook,1,77.89,0.0,Card
+50822,2025-07-30,1173,Baku,Electronics,Monitor,2,425.45,0.0,Card
+50823,2025-10-23,1225,Sumgait,Books,ML Handbook,5,68.38,0.0,Online
+50824,2025-01-10,1279,Baku,Books,Notebook,5,6.34,0.0,Online
+50825,2025-07-28,1109,Sumgait,Food,Chocolate Box,5,18.47,0.0,Cash
+50826,2025-01-02,1226,Baku,Electronics,Headphones,1,84.69,0.15,Cash
+50827,2025-02-25,1332,Sumgait,Home,Backpack,3,84.75,0.0,Online
+50828,2025-11-26,1204,Baku,Home,Desk Lamp,3,51.75,0.15,Online
+50829,2025-04-03,1001,Baku,Electronics,Mouse,3,38.34,0.0,Card
+50830,2025-03-30,1325,Baku,Home,Coffee Mug,5,12.68,0.05,Cash
+50831,2025-07-05,9003,Baku,Food,Tea Pack,5,8.28,0.05,Cash
+50832,2025-04-02,1263,Lankaran,Books,Python Basics,4,34.21,0.1,Card
+50833,2025-07-14,1066,Ganja,Electronics,Keyboard,1,68.1,0.0,Online
+50834,2025-08-29,1008,Baku,Food,Tea Pack,1,8.52,0.0,Online
+50835,2025-04-30,1129,Baku,Books,Notebook,3,6.58,0.0,Card
+50836,2025-06-06,1016,Baku,Books,Notebook,1,6.43,0.2,Cash
+50837,2025-06-11,1068,Baku,Books,Python Basics,1,34.67,0.0,Card
+50838,2025-09-20,1207,Baku,Home,Backpack,5,82.28,0.0,Card
+50839,2025-05-26,1210,Sumgait,Electronics,Monitor,2,397.13,0.05,Online
+50840,2025-12-15,1300,Sumgait,Electronics,Keyboard,5,68.83,0.2,Cash
+50841,2025-03-03,1295,Baku,Home,Desk Lamp,1,46.35,0.0,Card
+50842,2025-11-02,1196,Ganja,Books,ML Handbook,4,68.59,0.1,Card
+50843,2025-10-13,1005,Baku,Electronics,Mouse,5,35.5,0.0,Card
+50844,2025-01-17,1377,Ganja,Electronics,Keyboard,4,62.89,0.05,Online
+50845,2025-09-14,1269,Baku,Books,Python Basics,4,41.01,0.15,Card
+50846,2025-03-25,1116,Baku,Home,Backpack,4,71.21,0.0,Online
+50847,2025-12-22,9010,Baku,Electronics,USB Cable,5,12.84,0.05,Card
+50848,2025-08-31,1370,Baku,Books,Statistics 101,1,43.28,0.05,Card
+50849,2025-04-09,1281,Baku,Electronics,Monitor,4,437.88,0.0,Online
+50850,2025-11-07,1223,Baku,Electronics,Monitor,4,442.16,0.0,Cash
+50851,2025-01-30,1291,Shaki,Books,ML Handbook,5,76.45,0.1,Online
+50852,2025-12-15,1179,Baku,Food,Chocolate Box,1,18.31,0.0,Cash
+50853,2025-01-08,1369,Baku,Home,Office Chair,2,244.23,0.15,Cash
+50854,2025-07-03,1103,Sumgait,Electronics,Headphones,3,91.66,0.15,Card
+50855,2025-11-18,1385,Lankaran,Electronics,Keyboard,3,61.87,0.0,Card
+50856,2025-05-11,1090,Baku,Home,Office Chair,1,247.55,0.1,Card
+50857,2025-05-08,1209,Baku,Home,Office Chair,4,259.62,0.05,Online
+50858,2025-02-17,1160,Sumgait,Food,Coffee Beans,5,28.04,0.0,Card
+50859,2025-07-16,9003,Ganja,Electronics,Keyboard,5,65.57,0.0,Card
+50860,2025-08-16,1228,Sumgait,Electronics,Keyboard,3,67.06,0.2,Online
+50861,2025-11-29,1273,Sumgait,Electronics,Monitor,5,394.43,0.0,Card
+50862,2025-07-11,1314,Ganja,Electronics,Headphones,1,81.97,0.15,Card
+50863,2025-10-13,9006,Baku,Electronics,Headphones,1,83.6,0.0,Card
+50864,2025-10-13,1378,Ganja,Home,Coffee Mug,2,13.95,0.0,Cash
+50865,2025-06-18,1278,Sumgait,Electronics,USB Cable,1,13.17,0.05,Online
+50866,2025-10-15,1385,Baku,Electronics,USB Cable,4,12.03,0.0,Cash
+50867,2025-08-12,1020,Baku,Books,Notebook,2,6.25,0.2,Card
+50868,2025-10-29,1368,Baku,Food,Coffee Beans,3,27.34,0.0,Card
+50869,2025-05-14,1361,Baku,Home,Desk Lamp,2,52.02,0.2,Card
+50870,2025-09-17,1092,Baku,Electronics,USB Cable,4,12.38,0.05,Online
+50871,2025-01-19,1034,Baku,Home,Coffee Mug,4,15.21,0.0,Online
+50872,2025-02-12,1131,Baku,Home,Backpack,3,76.92,0.0,Online
+50873,2025-07-15,1256,Shaki,Electronics,Keyboard,4,59.53,0.1,Online
+50874,2025-06-16,1297,Lankaran,Home,Desk Lamp,4,47.78,0.0,Card
+50875,2025-10-24,1311,Baku,Electronics,Mouse,1,34.21,0.0,Card
+50876,2025-08-14,1127,Baku,Books,ML Handbook,2,77.32,0.0,Card
+50877,2025-03-16,1019,Baku,Electronics,USB Cable,3,13.03,0.0,Online
+50878,2025-12-20,1153,Baku,Electronics,Headphones,3,87.69,0.1,Online
+50879,2025-04-15,1260,Baku,Books,Python Basics,5,39.08,0.2,Card
+50880,2025-11-26,1051,Baku,Electronics,Monitor,3,451.75,0.0,Card
+50881,2025-01-07,1135,Baku,Books,Python Basics,3,35.19,0.0,Card
+50882,2025-12-14,1276,Baku,Electronics,Mouse,3,34.19,0.15,Card
+50883,2025-05-02,1260,Baku,Electronics,Monitor,4,453.36,0.15,Online
+50884,2025-02-03,1378,Sumgait,Electronics,Headphones,1,96.37,0.2,Card
+50885,2025-11-15,1212,Sumgait,Home,Backpack,2,73.41,0.05,Card
+50886,2025-06-05,1161,Baku,Food,Coffee Beans,2,26.35,0.1,Card
+50887,2025-03-26,1312,Baku,Electronics,USB Cable,4,10.88,0.0,Card
+50888,2025-01-06,1053,Sumgait,Electronics,Keyboard,2,69.62,0.2,Card
+50889,2025-08-09,9010,Sumgait,Electronics,USB Cable,5,11.41,0.05,Card
+50890,2025-07-17,1320,Shaki,Books,Python Basics,1,38.57,0.2,Card
+50891,2025-04-18,1292,Baku,Home,Coffee Mug,1,14.44,0.1,Online
+50892,2025-11-17,1280,Baku,Electronics,Headphones,3,81.98,0.05,Card
+50893,2025-02-26,1296,Baku,Books,Python Basics,4,35.43,0.2,Cash
+50894,2025-10-31,1228,Sumgait,Food,Chocolate Box,4,16.68,0.2,Card
+50895,2025-06-23,1142,Baku,Electronics,Headphones,3,95.76,0.2,Online
+50896,2025-02-26,1284,Ganja,Home,Coffee Mug,1,14.4,0.0,Card
+50897,2025-07-15,1095,Baku,Books,Statistics 101,2,45.93,0.0,Online
+50898,2025-09-24,1247,Baku,Books,ML Handbook,5,74.2,0.05,Cash
+50899,2025-08-04,1358,Shaki,Electronics,Mouse,2,32.99,0.0,Card
+50900,2025-08-07,1135,Sumgait,Home,Office Chair,1,252.38,0.15,Card
+50901,2025-01-15,1190,Baku,Books,Statistics 101,2,48.68,0.0,Cash
+50901,2025-01-15,1190,Baku,Books,Statistics 101,2,48.68,0.0,Cash
+50902,2025-07-20,1067,Baku,Food,Tea Pack,4,9.52,0.0,Card
+50903,2025-02-16,1009,Shaki,Electronics,Keyboard,3,68.41,0.2,Card
+50904,2025-09-29,1367,Baku,Food,Chocolate Box,2,18.58,0.05,Cash
+50905,2025-07-28,1075,Baku,Home,Desk Lamp,5,50.26,0.05,Online
+50906,2025-08-15,1013,Ganja,Home,Coffee Mug,3,14.13,0.0,Cash
+50907,2025-10-12,1203,Lankaran,Home,Desk Lamp,3,46.68,0.1,Card
+50908,2025-05-09,1015,Baku,Electronics,Mouse,3,32.83,0.0,Online
+50909,2025-09-19,1152,Baku,Home,Desk Lamp,4,44.04,0.0,Card
+50910,2025-05-02,1289,Baku,Electronics,Keyboard,5,69.19,0.0,Card
+50911,2025-08-26,1152,Ganja,Food,Tea Pack,2,9.09,0.2,Card
+50912,2025-01-20,1113,Baku,Books,Statistics 101,1,48.46,0.05,Card
+50913,2025-08-20,1270,Lankaran,Electronics,Monitor,1,405.01,0.0,Online
+50913,2025-08-20,1270,Lankaran,Electronics,Monitor,1,405.01,0.0,Online
+50914,2025-11-30,1030,Baku,Food,Chocolate Box,2,17.78,0.0,Online
+50915,2025-08-30,1251,Lankaran,Electronics,Keyboard,3,66.95,0.2,Online
+50916,2025-05-12,1006,Shaki,Electronics,Keyboard,1,70.24,0.1,Card
+50917,2025-02-21,1103,Sumgait,Books,Python Basics,3,40.21,0.0,Cash
+50918,2025-02-23,1238,Ganja,Books,Python Basics,5,37.54,0.0,Online
+50919,2025-01-08,1321,Ganja,Home,Office Chair,5,249.56,0.2,Online
+50920,2025-08-07,1015,Shaki,Books,Statistics 101,5,45.11,0.0,Online
+50921,2025-09-09,1308,Baku,Food,Coffee Beans,2,29.14,0.0,Online
+50922,2025-09-01,1151,Baku,Home,Desk Lamp,3,50.97,0.0,Cash
+50923,2025-12-13,1334,Baku,Home,Office Chair,2,239.54,0.15,Card
+50924,2025-01-21,1067,Lankaran,Books,Statistics 101,5,40.94,0.0,Cash
+50925,2025-12-09,1351,Ganja,Home,Backpack,2,71.14,0.0,Card
+50926,2025-07-29,1193,Baku,Food,Coffee Beans,2,29.24,0.0,Online
+50927,2025-01-31,1101,Baku,Home,Office Chair,2,250.49,0.0,Online
+50928,2025-03-23,1167,Baku,Home,Backpack,3,74.49,0.0,Online
+50929,2025-03-04,1057,Ganja,Home,Backpack,4,86.77,0.0,Cash
+50930,2025-02-23,1240,Sumgait,Food,Coffee Beans,3,26.29,0.0,Cash
+50931,2025-04-03,1069,Shaki,Food,Coffee Beans,4,26.83,0.0,Cash
+50932,2025-12-18,1082,Shaki,Electronics,Mouse,5,38.48,0.1,Card
+50933,2025-10-17,1010,Sumgait,Food,Chocolate Box,4,18.62,0.05,Card
+50934,2025-01-12,1033,Baku,Books,Python Basics,3,35.91,0.0,Cash
+50935,2025-09-02,1328,Baku,Electronics,Keyboard,2,60.58,0.1,Cash
+50936,2025-08-23,1013,Baku,Books,Notebook,3,5.62,0.1,Card
+50937,2025-01-03,1172,Sumgait,Home,Office Chair,4,246.26,0.0,Card
+50938,2025-07-17,1089,Sumgait,Electronics,Headphones,5,87.89,0.0,Online
+50939,2025-07-26,1158,Lankaran,Electronics,Headphones,5,82.2,0.0,Card
+50940,2025-02-25,1310,Baku,Home,Office Chair,4,251.39,0.1,Online
+50941,2025-07-21,1292,Baku,Books,Python Basics,2,37.55,0.0,Cash
+50942,2025-10-25,1260,Sumgait,Books,ML Handbook,5,73.19,0.0,Cash
+50943,2025-07-27,1321,Lankaran,Electronics,Mouse,4,37.82,0.0,Online
+50944,2025-11-28,1231,Baku,Books,Python Basics,1,36.84,0.05,Card
+50945,2025-10-01,1101,Baku,Food,Coffee Beans,3,24.32,0.1,Online
+50946,2025-12-23,1373,Baku,Books,Statistics 101,4,41.33,0.15,Online
+50947,2025-11-17,1169,Baku,Home,Desk Lamp,3,45.13,0.2,Online
+50948,2025-04-18,1165,Baku,Home,Desk Lamp,3,46.84,0.2,Cash
+50949,2025-09-06,1214,Baku,Home,Backpack,2,79.01,0.1,Card
+50950,2025-08-20,1063,BAKU ,Books,Notebook,4,6.45,0.0,Card
+50951,2025-08-23,1318,Baku,Electronics,Keyboard,4,61.4,0.05,Cash
+50952,2025-05-04,1117,Baku,Home,Coffee Mug,5,12.97,0.2,Online
+50953,2025-10-22,1219,Baku,Electronics,Mouse,1,36.12,0.05,Online
+50954,2025-08-25,1246,Baku,Books,ML Handbook,3,,0.05,Card
+50955,2025-06-10,1058,Sumgait,Home,Backpack,3,86.38,0.0,Cash
+50956,2025-09-11,1132,Baku,Electronics,Mouse,4,33.33,0.0,Online
+50957,2025-12-04,1347,Baku,Electronics,Monitor,4,428.39,0.0,Card
+50958,2025-07-05,1364,Baku,Electronics,Headphones,2,92.62,0.0,Online
+50959,2025-11-29,1191,Baku,Books,ML Handbook,4,67.63,0.15,Card
+50960,2025-09-28,1298,Baku,Home,Desk Lamp,4,44.42,0.2,Online
+50961,2025-04-24,1007,Baku,Books,Statistics 101,5,46.75,0.1,Card
+50962,2025-04-06,1335,Baku,Electronics,USB Cable,1,11.1,0.0,Online
+50963,2025-07-14,1375,Baku,Food,Coffee Beans,3,,0.0,Online
+50964,2025-05-12,1313,Baku,Electronics,Monitor,2,437.31,0.05,Cash
+50965,2025-06-04,1041,Baku,Food,Coffee Beans,5,27.84,0.0,Cash
+50966,2025-12-16,1341,Baku,Electronics,Monitor,2,430.38,0.15,Cash
+50967,2025-05-10,1075,Ganja,Food,Chocolate Box,-1,18.03,0.15,Card
+50968,2025-02-21,1276,Lankaran,Food,Tea Pack,3,9.72,0.15,Online
+50969,2025-10-26,1368,Baku,Electronics,USB Cable,3,11.75,0.1,Online
+50970,2025-11-05,1032,Baku,Books,Python Basics,1,37.55,0.0,Cash
+50971,2025-01-27,1221,Baku,Electronics,Headphones,4,91.19,0.0,Card
+50972,2025-03-25,1018,Ganja,Electronics,Monitor,2,392.09,0.15,Cash
+50973,2025-07-05,1236,Baku,Books,Statistics 101,4,44.22,0.2,Card
+50974,2025-08-28,1275,Lankaran,Food,Chocolate Box,4,16.41,0.1,Cash
+50975,2025-06-05,1102,Baku,Books,Notebook,2,5.57,0.2,Card
+50976,2025-09-17,1193,Sumgait,Home,Backpack,1,79.16,0.1,Card
+50977,2025-05-21,1252,Baku,Electronics,USB Cable,3,10.83,0.05,Online
+50978,2025-11-03,1202,Lankaran,Food,Chocolate Box,5,17.8,0.1,Online
+50979,2025-05-26,1385,Sumgait,Food,Coffee Beans,4,29.4,0.0,Online
+50980,2025-11-09,1074,Shaki,Home,Office Chair,250,238.88,0.0,Card
+50981,2025-05-06,1054,Baku,Electronics,USB Cable,1,13.08,0.0,Cash
+50982,2025-04-12,1159,Sumgait,Food,Chocolate Box,1,18.73,0.0,Online
+50983,2025-02-24,1233,Shaki,Home,Coffee Mug,3,14.5,0.15,Card
+50984,2025-03-29,1203,Sumgait,Electronics,Mouse,4,33.82,0.1,Card
+50985,2025-04-12,1375,Baku,Electronics,Monitor,3,418.92,0.0,Card
+50986,2025-12-18,1342,Ganja,Home,Office Chair,3,252.97,0.0,Card
+50987,2025-09-14,1343,Baku,Electronics,Mouse,1,32.08,0.05,Online
+50988,2025-05-30,1235,Baku,Electronics,Headphones,5,,0.15,Online
+50989,2025-04-19,1218,Ganja,Food,Tea Pack,5,9.45,0.0,Online
+50990,2025-12-08,1005,Ganja,Home,Backpack,3,75.91,0.2,Online
+50991,2025-02-27,1093,Baku,Home,Coffee Mug,4,15.23,0.15,Card
+50992,2025-05-31,1338,Shaki,Electronics,Mouse,1,34.47,0.0,Card
+50993,2025-10-19,9004,Baku,Books,ML Handbook,4,68.29,0.0,Online
+50994,2025-03-18,1274,Baku,Food,Coffee Beans,4,27.42,0.15,Online
+50995,2025-03-19,1069,Baku,Food,Tea Pack,2,8.71,0.0,Card
+50996,2025-12-28,1174,Lankaran,Electronics,USB Cable,1,10.99,0.15,Card
+50997,2025-10-15,1079,Baku,Food,Coffee Beans,3,28.22,0.15,Cash
+50998,2025-04-05,1377,Ganja,Electronics,Monitor,5,428.58,0.05,Card
+50999,2025-03-02,1288,Baku,Food,Tea Pack,4,9.15,0.2,Card
+51000,2025-09-22,1147,Ganja,Books,Statistics 101,2,46.89,0.2,Online
+51001,2025-05-31,1166,Ganja,Books,Python Basics,2,37.54,0.1,Cash
+51002,2025-10-20,1075,Baku,Food,Tea Pack,5,8.85,0.0,Card
+51003,2025-04-25,1128,Baku,Home,Coffee Mug,2,13.39,0.0,Card
+51004,2025-08-02,1365,Baku,Home,Coffee Mug,2,14.91,0.2,Cash
+51005,2025-09-08,1227,Lankaran,Books,Python Basics,2,41.6,0.1,Online
+51006,2025-03-30,1104,Baku,Electronics,Monitor,2,424.45,0.0,Card
+51007,2025-05-28,1266,Ganja,Books,Python Basics,3,35.74,0.2,Card
+51008,2025-09-09,1093,Baku,Food,Chocolate Box,3,16.47,0.2,Cash
+51009,2025-10-01,1214,baku,Books,Notebook,5,6.31,0.0,Cash
+51010,2025-05-26,1045,Baku,Electronics,Mouse,5,34.39,0.05,Online
+51011,2025-12-25,1336,Baku,Home,Coffee Mug,4,15.13,0.2,Cash
+51012,2025-03-19,1181,Baku,Home,Backpack,3,71.45,0.0,Card
+51013,2025-11-27,1119,Baku,Books,Notebook,4,5.8,0.0,Cash
+51014,2025-06-06,1054,Ganja,Food,Chocolate Box,5,18.39,0.0,Card
+51015,2025-03-01,1227,Baku,Food,Tea Pack,4,8.66,0.15,Online
+51016,2025-12-03,1081,Baku,Electronics,Headphones,2,92.53,0.0,Online
+51017,2025-02-24,1092,Baku,Home,Desk Lamp,4,49.04,0.2,Online
+51018,2025-12-04,1128,Ganja,Electronics,USB Cable,3,11.69,0.2,Online
+51019,2025-04-15,1144,Shaki,Food,Tea Pack,2,8.38,0.0,Card
+51020,2025-01-20,1205,Baku,Books,Python Basics,2,39.75,0.1,Cash
+51021,2025-07-15,1303,Baku,Electronics,USB Cable,4,12.16,0.15,Card
+51022,2025-10-30,1166,Ganja,Electronics,Monitor,5,459.02,0.1,Card
+51023,2025-10-27,1138,Baku,Home,Backpack,2,86.5,0.0,Online
+51024,2025-05-16,1335,Sumgait,Electronics,Monitor,3,455.76,0.15,Card
+51025,2025-06-09,1156,Baku,Books,Statistics 101,3,42.01,0.0,Card
+51026,2025-05-08,1291,Sumgait,Food,Tea Pack,2,9.81,0.0,Card
+51027,2025-10-17,1164,Ganja,Home,Office Chair,1,234.13,0.0,Card
+51028,2025-05-24,1372,Baku,Home,Desk Lamp,2,50.42,0.15,Cash
+51029,2025-08-21,1147,Shaki,Home,Desk Lamp,5,46.24,0.2,Card
+51030,2025-03-16,1201,Lankaran,Electronics,USB Cable,3,12.89,0.15,Card
+51031,2025-01-11,1215,Baku,Electronics,Keyboard,4,69.77,0.2,Card
+51032,2025-07-27,1259,Baku,Home,Desk Lamp,5,45.04,0.0,Card
+51033,2025-03-04,1085,Ganja,Books,ML Handbook,2,66.38,0.15,Card
+51034,2025-03-01,1085,Ganja,Home,Office Chair,3,252.45,0.05,Cash
+51035,2025-09-29,1056,Baku,Home,Backpack,1,85.38,0.0,Online
+51036,2025-03-14,1207,Sumgait,Home,Coffee Mug,3,14.49,0.15,Online
+51037,2025-10-21,1068,Lankaran,Electronics,Headphones,3,86.74,0.05,Cash
+51038,2025-02-13,1122,Baku,Food,Chocolate Box,4,16.62,0.0,Cash
+51039,2025-11-20,1161,Ganja,Electronics,Mouse,3,36.56,0.1,Online
+51040,2025-06-04,1263,Ganja,Books,Statistics 101,3,41.47,0.15,Card
+51041,2025-02-18,1385,Ganja,Books,Statistics 101,3,45.59,0.05,Cash
+51042,2025-06-13,1029,Baku,Books,Statistics 101,4,45.36,0.1,Online
+51043,2025-11-19,1315,Baku,Food,Coffee Beans,4,27.48,0.0,Online
+51044,2025-10-29,1118,Sumgait,Food,Chocolate Box,1,19.37,0.1,Cash
+51045,2025-05-11,1252,Baku,Books,ML Handbook,2,76.72,0.0,Online
+51046,2025-05-02,1023,Baku,Food,Tea Pack,1,9.62,0.05,Online
+51047,2025-04-23,1218,Sumgait,Electronics,Monitor,3,458.98,0.0,Cash
+51048,2025-01-10,1179,Ganja,Electronics,Keyboard,5,68.42,0.1,Card
+51049,2025-05-30,1371,Baku,Home,Backpack,4,75.96,0.15,Card
+51050,2025-11-12,1307,Baku,Books,Notebook,1,6.22,0.0,Online
+51051,2025-08-05,1036,Baku,Food,Tea Pack,2,8.46,0.2,Card
+51052,2025-11-22,1215,Ganja,Food,Tea Pack,4,9.75,0.05,Cash
+51053,2025-03-23,1259,Baku,Home,Coffee Mug,1,14.01,0.0,Cash
+51054,2025-06-13,1091,Baku,Books,Statistics 101,5,40.73,0.0,Card
+51055,2025-06-16,1178,Baku,Home,Office Chair,5,235.0,0.15,Card
+51056,2025-07-20,1149,Sumgait,Home,Backpack,4,85.98,0.15,Online
+51057,2025-05-05,1082,Shaki,Home,Desk Lamp,5,51.72,0.0,Cash
+51058,2025-02-28,1057,Ganja,Books,Python Basics,5,34.25,0.2,Online
+51059,2025-11-18,1237,Ganja,Electronics,Headphones,2,90.23,0.0,Card
+51060,2025-11-10,1131,Baku,Food,Coffee Beans,2,27.0,0.0,Card
+51061,2025-08-15,1367,Baku,Books,Notebook,5,5.53,0.05,Cash
+51062,2025-12-20,1194,Baku,Books,ML Handbook,3,76.81,0.0,Cash
+51063,2025-09-24,1105,Ganja,Home,Backpack,3,74.21,0.0,Online
+51064,2025-03-26,1322, Shaki,Home,Coffee Mug,1,12.91,0.0,Card
+51065,2025-04-15,1125,Shaki,Electronics,Keyboard,5,65.06,0.0,Online
+51066,2025-09-29,1292,Ganja,Books,Notebook,4,6.18,0.0,Online
+51067,2025-10-20,1058,Ganja,Home,Backpack,5,75.84,0.15,Online
+51068,2025-03-30,1378,Baku,Electronics,Mouse,5,34.41,0.05,Online
+51069,2025-10-30,1275,Sumgait,Books,Statistics 101,2,48.99,0.1,Online
+51070,2025-12-14,1081,Baku,Books,Statistics 101,3,42.84,0.0,Card
+51071,2025-02-09,1143,Baku,Books,ML Handbook,2,77.02,0.0,Card
+51072,2025-06-09,1234,Ganja,Electronics,Keyboard,3,65.32,0.1,Online
+51073,2025-03-22,1031,Sumgait,Books,Python Basics,5,39.14,0.1,Card
+51074,2025-07-15,1301,Baku,Books,Notebook,1,6.59,0.05,Card
+51074,2025-07-15,1301,Baku,Books,Notebook,1,6.59,0.05,Card
+51075,2025-01-13,1295,Baku,Electronics,Monitor,5,390.98,0.0,Online
+51076,2025-01-26,1246,Ganja,Home,Backpack,1,,0.0,Card
+51077,2025-02-01,1370,Ganja,Home,Coffee Mug,1,14.5,0.0,Card
+51078,2025-04-21,1246,Baku,Electronics,USB Cable,5,12.88,0.0,Cash
+51079,2025-12-04,1252,Baku,Electronics,Mouse,1,33.32,0.05,Card
+51080,2025-01-06,1052,Shaki,Books,Python Basics,2,34.64,0.0,Card
+51081,2025-08-20,1271,Baku,Books,Statistics 101,3,46.3,0.05,Card
+51082,2025-12-24,1164,Baku,Food,Chocolate Box,1,16.95,0.0,Card
+51083,2025-11-04,1169,Baku,Books,Python Basics,2,41.74,0.0,Online
+51084,2025-08-28,1167,Ganja,Electronics,Mouse,3,35.68,0.0,Card
+51085,2025-08-10,9005,Baku,Electronics,USB Cable,2,12.55,0.0,Online
+51086,2025-10-11,1265,Baku,Home,Backpack,4,80.71,0.1,Online
+51087,2025-09-26,1051,Sumgait,Electronics,Monitor,4,380.68,0.0,Online
+51088,2025-04-30,1076,Baku,Books,ML Handbook,1,76.21,0.1,Card
+51089,2025-07-14,1066,Baku,Books,Statistics 101,3,45.45,0.0,Card
+51090,2025-06-24,1055,Baku,Electronics,Keyboard,3,59.01,0.1,Card
+51091,2025-06-21,1052,Sumgait,Home,Desk Lamp,1,43.24,0.15,Card
+51092,2025-01-21,1036,Baku,Electronics,Mouse,3,37.12,0.0,Online
+51093,2025-09-04,1201,Lankaran,Home,Office Chair,5,252.68,0.2,Card
+51094,2025-03-23,1009,Baku,Books,Python Basics,3,37.85,0.2,Card
+51095,2025-10-02,1133,Sumgait,Books,Notebook,4,5.41,0.1,Cash
+51096,2025-09-22,1339,Baku,Electronics,Monitor,3,436.3,0.15,Online
+51097,2025-07-09,1286,Baku,Books,Notebook,5,6.39,0.15,Card
+51098,2025-04-09,1195, Baku,Electronics,Keyboard,1,61.01,0.2,Card
+51099,2025-02-25,1263,Baku,Electronics,Mouse,4,37.09,0.0,Online
+51100,2025-01-29,1376,Shaki,Books,ML Handbook,1,74.58,0.05,Cash
+51101,2025-07-04,1178,Sumgait,Electronics,Monitor,2,397.94,0.2,Cash
+51102,2025-12-16,1053,Sumgait,Electronics,Mouse,2,33.12,0.0,Cash
+51103,2025-11-11,1324,Lankaran,Electronics,Monitor,2,405.79,0.15,Online
+51104,2025-08-05,1188,Ganja,Books,Statistics 101,3,41.72,0.0,Card
+51105,2025-09-27,1051,Baku,Electronics,Mouse,2,35.35,0.15,Card
+51106,2025-11-28,1367,Sumgait,Home,Office Chair,5,285.6,0.0,Online
+51107,2025-05-09,1124,Lankaran,Food,Coffee Beans,3,28.49,0.15,Online
+51108,2025-05-27,1300,Sumgait,Books,Python Basics,4,40.89,0.1,Online
+51109,2025-07-03,1071,Shaki,Food,Chocolate Box,1,18.2,0.0,Card
+51110,2025-05-23,1138,Ganja,Books,Notebook,1,6.28,0.2,Cash
+51111,2025-05-25,1055,Baku,Electronics,Headphones,5,93.96,0.1,Cash
+51112,2025-08-04,1304,Shaki,Home,Desk Lamp,4,46.95,0.0,Card
+51113,2025-05-23,1217,Baku,Books,Python Basics,2,41.47,0.2,Card
+51114,2025-03-20,1313,Lankaran,Electronics,Mouse,2,35.67,0.0,Card
+51115,2025-11-03,1161,Baku,Electronics,Headphones,3,89.88,0.1,Online
+51116,2025-10-10,1153,Baku,Electronics,Headphones,1,95.76,0.0,Card
+51117,2025-02-23,1286,Shaki,Books,ML Handbook,5,65.16,0.1,Card
+51118,2025-01-18,1105,Sumgait,Electronics,Monitor,3,381.03,0.0,Online
+51118,2025-01-18,1105,Sumgait,Electronics,Monitor,3,381.03,0.0,Online
+51119,2025-03-21,1097,Baku,Home,Backpack,3,74.87,0.0,Card
+51120,2025-03-05,1034,Lankaran,Electronics,USB Cable,1,12.68,0.1,Online
+51121,2025-11-29,1161,Sumgait,Electronics,Keyboard,5,61.55,0.05,Card
+51122,2025-08-15,1296,Baku,Books,Statistics 101,3,42.88,0.1,Card
+51123,2025-11-25,1296,Baku,Food,Coffee Beans,4,24.34,0.15,Card
+51124,2025-06-21,1100,Shaki,Books,ML Handbook,4,70.27,0.1,Cash
+51125,2025-01-06,1056,Shaki,Electronics,Keyboard,4,70.96,0.15,Card
+51126,2025-06-09,1120,Baku,Electronics,Mouse,5,32.32,0.0,Online
+51127,2025-07-01,1275,Baku,Home,Desk Lamp,5,47.51,0.15,Card
+51128,2025-07-02,1189,Shaki,Electronics,Headphones,2,88.55,0.15,Cash
+51129,2025-07-26,1001,Ganja,Home,Office Chair,3,253.51,0.0,Online
+51130,2025-05-15,1061,Baku,Books,ML Handbook,1,69.4,0.15,Cash
+51131,2025-11-09,1155,Sumgait,Food,Chocolate Box,5,17.27,0.0,Card
+51132,2025-12-02,1285,Ganja,Electronics,Headphones,4,89.58,0.15,Cash
+51133,2025-07-01,1236,Sumgait,Home,Coffee Mug,3,15.33,0.0,Card
+51134,2025-11-18,1362,Baku,Books,Python Basics,1,36.98,0.0,Online
+51135,2025-04-18,1184,Shaki,Home,Office Chair,4,279.43,0.1,Card
+51136,2025-01-11,1262,Sumgait,Books,Statistics 101,1,41.56,0.2,Cash
+51137,2025-09-10,1178,Ganja,Electronics,Mouse,1,33.59,0.2,Online
+51138,2025-08-26,1036,Sumgait,Home,Desk Lamp,2,51.04,0.05,Online
+51139,2025-06-08,1192,Sumgait,Food,Tea Pack,2,9.47,0.05,Online
+51140,2025-01-29,1143,Lankaran,Electronics,Monitor,2,411.45,0.0,Card
+51141,2025-07-21,1356,Ganja,Electronics,USB Cable,5,10.91,0.0,Card
+51142,2025-05-14,1279,Baku,Electronics,Monitor,4,383.5,0.05,Card
+51143,2025-08-30,1156,Baku,Food,Tea Pack,2,9.76,0.1,Online
+51144,2025-12-05,1207,Shaki,Home,Office Chair,4,235.73,0.05,Online
+51145,2025-06-29,1189,Sumgait,Food,Chocolate Box,2,18.37,0.0,Card
+51146,2025-09-04,1056,Baku,Books,ML Handbook,2,69.43,0.1,Cash
+51147,2025-07-26,1050,Sumgait,Home,Coffee Mug,3,12.69,0.1,Card
+51148,2025-05-12,1338,Baku,Books,ML Handbook,1,65.15,0.0,Card
+51149,2025-01-10,1209,Baku,Home,Desk Lamp,5,48.4,0.1,Card
+51150,2025-03-23,1326,Baku,Electronics,Headphones,3,87.0,0.0,Online
+51151,2025-12-26,1206,Baku,Electronics,Mouse,2,36.61,0.15,Online
+51152,2025-06-13,1124,Baku,Electronics,Mouse,5,38.39,0.0,Card
+51153,2025-01-24,1172,Sumgait,Books,Statistics 101,1,45.61,0.0,Cash
+51154,2025-08-11,1097,Lankaran,Food,Coffee Beans,5,26.18,0.0,Online
+51155,2025-05-10,1242,Baku,Electronics,USB Cable,2,11.02,0.1,Online
+51156,2025-08-03,1014,Ganja,Books,Python Basics,1,37.97,0.15,Card
+51157,2025-08-09,1172,Shaki,Electronics,Monitor,4,434.77,0.0,Card
+51158,2025-03-29,1108,Baku,Home,Office Chair,3,239.87,0.0,Card
+51159,2025-03-12,1385,Baku,Books,Statistics 101,1,44.65,0.2,Card
+51160,2025-05-29,1019,Lankaran,Electronics,Keyboard,2,67.32,0.2,Card
+51161,2025-12-08,1242,Baku,Books,ML Handbook,5,69.16,0.0,Card
+51162,2025-01-10,1105,Lankaran,Home,Office Chair,1,285.87,0.0,Card
+51163,2025-05-03,1015,Baku,Home,Office Chair,4,254.85,0.0,Online
+51164,2025-12-26,1190,Ganja,Home,Desk Lamp,4,50.44,0.05,Card
+51165,2025-12-09,1206,Baku,Electronics,Monitor,4,390.28,0.05,Cash
+51166,2025-04-18,1292,Baku,Electronics,Keyboard,3,71.01,0.15,Card
+51167,2025-10-11,1334,Ganja,Electronics,Mouse,5,33.22,0.0,Online
+51168,2025-05-19,1278,Baku,Food,Chocolate Box,1,16.22,0.15,Online
+51169,2025-01-06,1310,Baku,Food,Chocolate Box,1,17.38,0.2,Card
+51170,2025-01-18,9002,Shaki,Home,Office Chair,5,274.3,0.15,Card
+51171,2025-08-22,1314,Ganja,Electronics,Monitor,4,387.74,0.2,Card
+51172,2025-09-07,1044,Shaki,Books,Python Basics,4,36.45,0.2,Card
+51173,2025-12-18,1148,Ganja,Electronics,Mouse,3,34.05,0.05,Cash
+51174,2025-03-30,1005,Sumgait,Home,Desk Lamp,2,50.67,0.0,Card
+51175,2025-03-16,1356,Baku,Books,Notebook,4,6.58,0.05,Card
+51176,2025-11-07,1155,Sumgait,Home,Desk Lamp,1,47.71,0.15,Online
+51177,2025-04-02,1026,Sumgait,Food,Chocolate Box,5,18.44,0.2,Cash
+51178,2025-11-09,1071,Baku,Electronics,Monitor,1,455.77,0.05,Online
+51179,2025-01-19,1071,Baku,Books,Notebook,1,6.45,0.0,Cash
+51180,2025-01-30,1370,Lankaran,Books,Python Basics,3,39.55,0.0,Card
+51181,2025-10-07,1041,Shaki,Books,Python Basics,1,34.92,0.1,Online
+51182,2025-03-31,1334,Baku,Books,Python Basics,3,37.74,0.05,Online
+51183,2025-12-03,1254,Baku,Electronics,USB Cable,4,11.41,0.05,Cash
+51184,2025-12-10,1166,Baku,Electronics,Keyboard,5,68.6,0.0,Online
+51185,2025-06-08,1054,Ganja,Electronics,Headphones,5,89.54,0.05,Cash
+51186,2025-01-19,1346,Ganja,Electronics,Mouse,4,31.83,0.2,Cash
+51187,2025-03-01,1328,Baku,Home,Office Chair,5,264.09,0.05,Card
+51188,2025-01-02,1231,Baku,Electronics,USB Cable,5,,0.0,Card
+51189,2025-12-23,1276,Baku,Home,Coffee Mug,1,14.02,0.15,Card
+51190,2025-09-08,1067,Shaki,Home,Desk Lamp,2,49.43,0.05,Card
+51191,2025-02-26,1177,Ganja,Electronics,Monitor,3,442.09,0.05,Card
+51191,2025-02-26,1177,Ganja,Electronics,Monitor,3,442.09,0.05,Card
+51192,2025-10-26,1370,Sumgait,Home,Office Chair,4,280.2,0.2,Cash
+51193,2025-07-17,1227,Baku,Food,Tea Pack,3,8.41,0.2,Card
+51194,2025-06-19,1142,Baku,Electronics,USB Cable,3,13.03,0.0,Cash
+51195,2025-05-03,1324,Baku,Food,Coffee Beans,5,27.7,0.0,Online
+51196,2025-03-19,1069,Ganja,Books,Python Basics,4,38.49,0.2,Online
+51197,2025-03-10,1263,Ganja,Home,Backpack,3,78.43,0.05,Online
+51198,2025-06-28,1283,Sumgait,Home,Backpack,1,81.31,0.1,Card
+51199,2025-08-12,1380,Lankaran,Electronics,Keyboard,4,63.72,0.05,Online
+51200,2025-12-23,1026,Baku,Books,Statistics 101,1,45.62,0.0,Cash
+51201,2025-07-19,1055,Baku,Home,Desk Lamp,2,51.21,0.1,Card
+51202,2025-08-02,1256,Sumgait,Electronics,Monitor,3,424.67,0.2,Online
+51203,2025-07-21,1071,Ganja,Books,Statistics 101,1,46.85,0.2,Card
+51204,2025-04-14,1057,Baku,Home,Office Chair,3,246.86,0.0,Online
+51205,2025-08-10,1317,Ganja,Electronics,Keyboard,1,60.29,0.05,Card
+51206,2025-08-03,1151,Lankaran,Electronics,Monitor,5,380.12,0.0,Card
+51207,2025-03-15,1094,Baku,Food,Tea Pack,5,9.1,0.1,Card
+51208,2025-02-05,1062,Baku,Home,Backpack,1,76.86,0.0,Cash
+51209,2025-08-21,1127,Sumgait,Home,Backpack,5,76.75,0.2,Online
+51210,2025-10-01,9001,Ganja,Home,Coffee Mug,2,14.03,0.0,
+51211,2025-06-06,1375, Lankaran,Books,Notebook,3,5.5,0.1,Card
+51212,2025-02-09,1304, Baku,Electronics,Monitor,5,436.03,0.15,Cash
+51213,2025-12-06,1229,Ganja,Electronics,Monitor,3,393.64,0.05,Online
+51214,2025-08-04,1095,Baku,Electronics,Headphones,3,94.47,0.05,Online
+51215,2025-05-29,1143,Baku,Food,Tea Pack,5,9.75,0.0,Cash
+51216,2025-07-06,1379,Ganja,Electronics,USB Cable,1,12.02,0.0,Online
+51217,2025-05-23,1214,Ganja,Electronics,Headphones,3,88.89,0.2,Online
+51218,2025-11-09,1117,Sumgait,Books,Statistics 101,2,41.3,0.0,Online
+51219,2025-06-29,1207,Ganja,Books,Notebook,1,6.21,0.0,Cash
+51220,2025-02-23,1379,Baku,Books,ML Handbook,5,73.86,0.0,Card
+51221,2025-09-15,1144,Ganja,Electronics,Headphones,1,92.11,0.05,Cash
+51222,2025-01-21,1180,Ganja,Electronics,Mouse,4,35.4,0.05,Online
+51223,2025-01-04,1250,Baku,Electronics,Keyboard,1,63.93,0.1,Online
+51224,2025-07-22,1239,Ganja,Electronics,Headphones,1,82.24,0.1,Online
+51225,2025-12-17,1089,Sumgait,Electronics,Headphones,5,95.3,0.15,Card
+51226,2025-10-10,9010,Sumgait,Books,Notebook,1,5.52,0.0,Cash
+51227,2025-03-18,1192,Baku,Books,Notebook,5,6.27,0.0,Cash
+51228,2025-03-13,1092,Baku,Books,Notebook,4,5.62,0.05,Cash
+51229,2025-08-02,9003,Baku,Books,Notebook,4,6.23,0.2,
+51230,2025-01-19,1061,Baku,Electronics,Keyboard,3,59.42,0.0,Online
+51231,2025-09-28,1290,Shaki,Electronics,Mouse,5,36.99,0.15,Online
+51232,2025-05-12,1107,Ganja,Electronics,Headphones,5,94.14,0.15,Card
+51233,2025-05-01,1255,Baku,Electronics,USB Cable,5,12.74,0.05,Cash
+51234,2025-09-22,1072,Lankaran,Electronics,USB Cable,1,11.04,0.2,Card
+51235,2025-01-11,1198,Baku,Books,Notebook,1,6.42,0.05,Online
+51236,2025-09-03,1009,Sumgait,Electronics,Mouse,5,34.48,0.05,Online
+51237,2025-08-21,1143,Sumgait,Books,Python Basics,3,40.54,0.0,Card
+51238,2025-12-19,1376,Lankaran,Home,Office Chair,5,279.28,0.05,Online
+51239,2025-07-22,1212,Baku,Food,Tea Pack,3,9.16,0.0,Online
+51240,2025-05-29,1215,Baku,Books,Python Basics,3,41.48,0.2,Card
+51241,2025-06-21,1339,Lankaran,Electronics,Keyboard,3,60.48,0.0,Card
+51242,2025-09-26,1267,Baku,Electronics,Mouse,1,34.18,0.15,Card
+51243,2025-04-25,1088,Baku,Electronics,Mouse,4,38.35,0.0,Card
+51244,2025-02-16,1168,Lankaran,Electronics,Keyboard,4,68.77,0.05,Online
+51245,2025-01-26,1340,Sumgait,Books,ML Handbook,4,71.82,0.0,Card
+51246,2025-11-05,1035,Sumgait,Electronics,Monitor,1,461.01,0.0,Card
+51247,2025-11-28,1318,Baku,Home,Office Chair,2,265.57,0.0,Online
+51248,2025-05-18,1316,Baku,Electronics,Headphones,5,81.47,0.1,Card
+51249,2025-05-03,1246,Ganja,Electronics,Mouse,2,34.19,0.05,Cash
+51250,2025-10-21,1016,Ganja,Home,Coffee Mug,4,15.1,0.0,Card
+51251,2025-12-01,1353,Baku,Food,Chocolate Box,5,18.37,0.0,Card
+51252,2025-07-11,1340,Baku,Home,Desk Lamp,1,51.67,0.05,Online
+51253,2025-12-08,1179,Baku,Electronics,Headphones,5,91.7,0.0,Cash
+51254,2025-05-17,1224,Sumgait,Electronics,USB Cable,4,12.11,0.05,Card
+51255,2025-03-30,1260,Ganja,Electronics,Monitor,2,393.21,0.15,Cash
+51256,2025-03-23,1047,Ganja,Home,Coffee Mug,3,13.2,0.1,Card
+51257,2025-08-14,1094,Baku,Food,Coffee Beans,2,24.54,0.0,Card
+51258,2025-01-07,1063,Baku,Home,Backpack,2,77.48,0.0,Cash
+51259,2025-01-21,1289,Baku,Home,Desk Lamp,1,49.83,0.2,Card
+51260,2025-10-08,1312,Baku,Books,Statistics 101,2,46.17,0.1,Online
+51261,2025-03-14,1011,Baku,Electronics,Headphones,3,95.84,0.0,Online
+51262,2025-07-14,1276,Baku,Food,Chocolate Box,3,16.37,0.15,Card
+51263,2025-09-09,1204,Sumgait,Books,Notebook,1,6.25,0.0,Online
+51264,2025-01-04,1229,Baku,Home,Office Chair,1,278.23,0.05,Cash
+51265,2025-11-28,1073,GANJA ,Electronics,USB Cable,3,12.13,0.0,Online
+51266,2025-05-19,1006,Baku,Books,Statistics 101,1,46.78,0.1,Card
+51267,2025-07-14,1038,Ganja,Electronics,Keyboard,2,65.24,0.1,Cash
+51268,2025-07-02,1116,Lankaran,Electronics,Mouse,1,31.91,0.2,Card
+51269,2025-05-01,1066,Lankaran,Home,Office Chair,5,276.68,0.0,Cash
+51270,2025-03-15,1141,Sumgait,Electronics,Monitor,2,450.4,0.05,Card
+51271,2025-09-10,1049,Ganja,Electronics,Headphones,3,84.11,0.0,Online
+51272,2025-10-10,1305,Lankaran,Home,Coffee Mug,1,14.21,0.15,Card
+51273,2025-05-06,1215, Sumgait,Food,Coffee Beans,3,28.6,0.1,Cash
+51274,2025-03-24,1137,Sumgait,Food,Tea Pack,2,9.0,0.1,Online
+51275,2025-12-31,1312,Baku,Books,ML Handbook,5,66.35,0.2,Cash
+51276,2025-04-03,9009,Baku,Food,Tea Pack,2,9.12,0.0,Card
+51277,2025-06-29,1081,Baku,Food,Coffee Beans,3,24.52,0.1,Card
+51278,2025-08-31,1277,Sumgait,Food,Chocolate Box,1,18.03,0.15,Cash
+51279,2025-01-28,1081,Lankaran,Books,Python Basics,1,36.36,0.0,Card
+51280,2025-09-15,1245,Baku,Home,Office Chair,5,274.89,0.0,Card
+51281,2025-10-01,1324,Baku,Electronics,Mouse,1,35.34,0.1,Card
+51282,2025-10-25,1328,Ganja,Food,Coffee Beans,3,26.87,0.0,Card
+51283,2025-02-13,1133,Baku,Books,ML Handbook,4,66.86,0.05,Online
+51284,2025-01-04,1031,Ganja,Electronics,Mouse,2,32.76,0.0,Online
+51285,2025-11-17,9004,Baku,Electronics,Mouse,4,32.28,0.1,Online
+51286,2025-02-08,1313,Baku,Home,Desk Lamp,1,43.31,0.0,Cash
+51287,2025-10-03,1379,Sumgait,Home,Backpack,3,76.46,0.15,Card
+51288,2025-05-07,1248,Baku,Electronics,Mouse,2,33.99,0.2,Card
+51289,2025-03-01,1148,Baku,Electronics,Mouse,1,36.48,0.15,Card
+51290,2025-04-21,1152,Baku,Electronics,Monitor,1,460.27,0.0,Card
+51291,2025-01-29,1202,Baku,Home,Desk Lamp,1,52.18,0.0,Card
+51292,2025-10-17,1192,Sumgait,Home,Coffee Mug,2,13.08,0.2,Card
+51293,2025-08-03,1085,Baku,Food,Tea Pack,1,8.39,0.2,Online
+51294,2025-07-30,1123,Sumgait,Home,Coffee Mug,4,12.91,0.1,Online
+51295,2025-12-09,1246,Baku,Food,Chocolate Box,2,16.25,0.05,Card
+51296,2025-08-29,1042,Baku,Home,Office Chair,2,267.09,0.0,Online
+51297,2025-06-29,1001,Baku,Home,Office Chair,2,255.46,0.1,Online
+51298,2025-01-06,1353,Sumgait,Electronics,Monitor,2,,0.15,Card
+51299,2025-06-15,1028,Ganja,Home,Backpack,4,77.36,0.2,Online
+51300,2025-02-08,1255,Lankaran,Electronics,Keyboard,3,62.55,0.0,Card
+51301,2025-04-02,1221,Baku,Home,Backpack,1,82.38,0.15,Cash
+51302,2025-02-18,1026,Ganja,Electronics,Monitor,5,445.98,0.05,Online
+51303,2025-03-03,1197,Ganja,Electronics,Monitor,4,390.6,0.0,Cash
+51304,2025-08-30,1297,Shaki,Food,Tea Pack,1,8.35,0.0,Online
+51305,2025-06-04,1370,Sumgait,Home,Desk Lamp,5,45.93,0.1,Card
+51306,2025-11-11,1113,Baku,Food,Coffee Beans,2,25.91,0.15,Online
+51307,2025-01-01,1173,Shaki,Electronics,Keyboard,1,64.36,0.05,Card
+51308,2025-03-23,1130,Baku,Electronics,Mouse,1,32.64,0.0,Card
+51309,2025-09-01,1049,Baku,Food,Tea Pack,5,8.29,0.2,Card
+51310,2025-07-23,1105,Sumgait,Home,Office Chair,2,269.43,0.1,Card
+51311,2025-05-20,1327,Baku,Electronics,Keyboard,5,65.24,0.0,Online
+51312,2025-01-21,1165,Ganja,Electronics,Headphones,3,88.57,0.15,
+51313,2025-06-11,1139,Baku,Electronics,USB Cable,2,12.7,0.05,Card
+51314,2025-02-23,1001,Baku,Home,Desk Lamp,3,48.38,0.0,Online
+51315,2025-06-19,1327,Lankaran,Food,Tea Pack,1,9.01,0.0,Card
+51316,2025-03-11,1096, Ganja,Food,Chocolate Box,2,16.52,0.05,Card
+51317,2025-08-04,1345,Ganja,Home,Coffee Mug,5,12.74,0.0,Card
+51318,2025-07-31,9006,Baku,Electronics,Monitor,2,396.42,0.0,Card
+51319,2025-03-07,1187,Baku,Electronics,USB Cable,2,11.04,0.2,Cash
+51320,2025-10-23,1309,Sumgait,Home,Desk Lamp,4,47.24,0.05,Online
+51321,2025-01-15,1203,Baku,Books,Statistics 101,5,43.73,0.0,Card
+51322,2025-01-02,1007,Sumgait,Books,Notebook,3,6.07,0.0,Card
+51323,2025-01-17,1276,Sumgait,Electronics,Monitor,2,433.69,0.15,Online
+51324,2025-09-22,1333,Baku,Home,Office Chair,4,237.29,0.0,Cash
+51325,2025-06-04,1133,Baku,Home,Office Chair,5,246.97,0.15,Online
+51326,2025-05-12,1281,Baku,Electronics,Mouse,3,31.52,0.0,Card
+51327,2025-07-25,1311,Baku,Electronics,Keyboard,5,58.99,0.0,Online
+51328,2025-12-25,1295,Baku,Home,Desk Lamp,5,49.84,0.0,Online
+51329,2025-06-15,1149,Lankaran,Books,Statistics 101,3,49.2,0.15,Card
+51330,2025-04-20,1313,Baku,Electronics,USB Cable,3,11.5,0.05,Card
+51331,2025-03-28,1337,Ganja,Home,Backpack,2,74.07,0.0,Card
+51332,2025-06-21,1170,Shaki,Home,Desk Lamp,1,49.64,0.0,Card
+51333,2025-08-09,1079,Baku,Food,Chocolate Box,2,19.41,0.2,Card
+51334,2025-04-22,1024,Sumgait,Electronics,Headphones,4,86.29,0.15,Cash
+51335,2025-11-10,1168,Ganja,Home,Desk Lamp,5,45.55,0.2,Cash
+51336,2025-07-20,1141,Ganja,Home,Backpack,5,79.12,0.0,Online
+51337,2025-01-22,1011,Baku,Electronics,Headphones,4,97.88,0.1,Online
+51338,2025-05-07,1054,Shaki,Home,Office Chair,3,255.7,0.2,Cash
+51339,2025-10-23,1230,Baku,Electronics,USB Cable,3,11.37,0.0,Card
+51340,2025-11-21,1300,Sumgait,Books,Python Basics,2,38.42,0.1,Card
+51341,2025-07-13,1239,Lankaran,Food,Tea Pack,1,9.39,0.0,Online
+51342,2025-01-07,9006,Baku,Food,Chocolate Box,5,19.22,0.05,Cash
+51343,2025-04-22,1328,Baku,Books,ML Handbook,2,72.87,0.05,Online
+51344,2025-09-06,1299,Ganja,Books,ML Handbook,3,74.51,0.2,Online
+51345,2025-11-08,1077,Ganja,Books,ML Handbook,3,67.95,0.0,Online
+51346,2025-07-01,1023,Baku,Books,Python Basics,5,34.35,0.05,Card
+51347,2025-11-22,1307,Ganja,Home,Desk Lamp,2,48.21,0.0,Card
+51348,2025-08-13,1320,Sumgait,Home,Office Chair,1,273.7,0.0,Cash
+51349,2025-09-17,1057,Baku,Home,Office Chair,3,282.54,0.1,Cash
+51350,2025-08-25,1234,Baku,Books,ML Handbook,3,70.51,0.1,Online
+51351,2025-12-09,1061,Baku,Food,Chocolate Box,5,16.96,0.1,Card
+51352,2025-09-03,9010,Baku,Home,Office Chair,4,260.35,0.15,Card
+51353,2025-04-26,1123,Shaki,Books,Python Basics,5,34.84,0.05,Card
+51354,2025-03-04,1262,Baku,Home,Backpack,1,75.27,0.2,Card
+51355,2025-08-10,1310,Baku,Electronics,Monitor,5,378.33,0.1,Cash
+51356,2025-06-30,1300,Shaki,Electronics,Headphones,2,84.21,0.0,Online
+51357,2025-01-21,1121,Baku,Books,Notebook,1,6.14,0.2,Cash
+51358,2025-11-06,1363,Baku,Electronics,Monitor,1,401.09,0.05,Online
+51359,2025-04-17,1079,Baku,Home,Office Chair,3,261.41,0.15,Card
+51360,2025-08-17,1368,Ganja,Books,Notebook,5,5.42,0.05,Card
+51361,2025-02-04,1152,Baku,Food,Chocolate Box,2,17.12,0.05,Card
+51361,2025-02-04,1152,Baku,Food,Chocolate Box,2,17.12,0.05,Card
+51362,2025-10-08,1265,Baku,Books,Python Basics,5,34.71,0.05,Card
+51363,2025-11-22,1354,Shaki,Electronics,Mouse,2,37.07,0.0,Cash
+51364,2025-08-20,1053,Baku,Electronics,USB Cable,1,13.18,0.0,
+51365,2025-04-15,1376,Baku,Books,ML Handbook,5,77.31,0.2,Card
+51366,2025-08-30,1237,Baku,Home,Backpack,4,71.93,0.2,Cash
+51367,2025-07-08,1299,Ganja,Home,Desk Lamp,5,43.37,0.0,Online
+51368,2025-10-13,1087,Baku,Books,Statistics 101,1,48.77,0.05,Card
+51369,2025-04-03,1235,Shaki,Home,Desk Lamp,2,50.39,0.2,Card
+51370,2025-11-24,1129,Shaki,Books,Statistics 101,3,46.37,0.0,Cash
+51371,2025-12-10,1026,Baku,Home,Desk Lamp,2,44.71,0.15,Card
+51372,2025-10-11,1028,Shaki,Home,Desk Lamp,3,52.08,0.0,Card
+51373,2025-09-05,1097,Sumgait,Home,Office Chair,2,,0.1,Cash
+51374,2025-12-04,1078,Lankaran,Books,ML Handbook,2,65.25,0.0,Online
+51375,2025-07-22,1029,Sumgait,Books,Notebook,1,5.8,0.15,Cash
+51376,2025-03-12,1268,Baku,Home,Coffee Mug,4,13.09,0.15,Card
+51377,2025-06-18,1225,Baku,Food,Chocolate Box,4,17.64,0.0,Online
+51378,2025-10-10,1156,Baku,Home,Office Chair,3,238.52,0.0,Card
+51379,2025-10-09,1186,Baku,Books,Notebook,2,6.13,0.1,Online
+51380,2025-07-29,1240,Sumgait,Electronics,USB Cable,1,12.28,0.2,Online
+51381,2025-11-09,1090,Baku,Books,Statistics 101,1,48.58,0.0,Online
+51382,2025-11-16,1147,Baku,Home,Office Chair,4,240.17,0.05,Online
+51383,2025-12-23,1304,Baku,Food,Coffee Beans,5,29.05,0.0,Card
+51384,2025-05-19,1089,Ganja,Books,Python Basics,2,,0.0,Card
+51385,2025-08-06,1359,Ganja,Books,Notebook,5,6.22,0.05,Card
+51386,2025-11-09,1244,Baku,Electronics,Keyboard,4,,0.15,Cash
+51387,2025-06-10,1029,Shaki,Home,Backpack,1,79.75,0.2,Card
+51388,2025-11-01,1347,Shaki,Home,Coffee Mug,4,14.38,0.0,Card
+51389,2025-04-30,1105,Baku,Home,Office Chair,3,257.11,0.15,Online
+51390,2025-05-03,1342,Ganja,Electronics,Monitor,2,441.78,0.15,Card
+51391,2025-05-05,1278,Shaki,Electronics,Mouse,2,33.06,0.15,Cash
+51392,2025-01-12,1046,Baku,Electronics,USB Cable,1,11.27,0.1,Card
+51393,2025-06-13,1375,Ganja,Home,Backpack,1,82.95,0.05,Card
+51394,2025-07-02,1182,Sumgait,Books,ML Handbook,5,77.02,0.2,Cash
+51395,2025-09-11,1345,Baku,Home,Coffee Mug,2,15.05,0.2,Cash
+51396,2025-03-23,1033,Baku,Electronics,Monitor,4,417.46,0.0,Online
+51397,2025-01-03,1302,Baku,Home,Coffee Mug,2,14.48,0.0,Card
+51398,2025-12-24,1301,Ganja,Books,ML Handbook,3,74.56,0.0,Card
+51399,2025-10-26,1070,Ganja,Books,Notebook,4,6.01,0.0,Online
+51400,2025-07-25,1002,Baku,Electronics,Keyboard,1,58.95,0.2,Online
+51401,2025-01-08,1285,ganja,Food,Tea Pack,2,9.71,0.15,Cash
+51402,2025-09-16,1380,Baku,Electronics,Keyboard,5,64.53,0.0,Card
+51403,2025-08-31,1150,Shaki,Home,Office Chair,5,235.44,0.15,Online
+51404,2025-07-08,1044,Sumgait,Home,Backpack,3,77.81,0.0,Card
+51405,2025-12-31,1270,Baku,Electronics,Headphones,5,88.39,0.1,Online
+51406,2025-12-06,1129,Baku,Books,ML Handbook,5,74.68,0.0,Online
+51407,2025-02-11,1117,Baku,Home,Desk Lamp,3,50.89,0.05,Online
+51408,2025-04-21,1073,Ganja,Electronics,Mouse,3,32.55,0.0,Online
+51409,2025-05-25,1294,Baku,Books,Statistics 101,5,46.1,0.05,Card
+51410,2025-12-28,1202,Sumgait,Electronics,USB Cable,5,11.13,0.0,Card
+51411,2025-04-12,1323,Baku,Food,Tea Pack,5,8.36,0.2,Cash
+51412,2025-04-22,1108,Lankaran,Electronics,Headphones,5,81.91,0.15,Cash
+51412,2025-04-22,1108,Lankaran,Electronics,Headphones,5,81.91,0.15,Cash
+51413,2025-05-29,1218,Ganja,Electronics,Keyboard,1,62.31,0.0,Card
+51414,2025-05-22,1172,Baku,Food,Coffee Beans,3,28.09,0.1,Card
+51415,2025-01-06,1288,Baku,Home,Desk Lamp,4,52.39,0.0,Card
+51416,2025-06-06,1295,Ganja,Electronics,Mouse,2,36.33,0.0,Cash
+51417,2025-01-17,1301,Baku,Books,ML Handbook,1,74.66,0.0,Card
+51418,2025-05-06,1043,Baku,Electronics,USB Cable,4,12.54,0.0,Cash
+51419,2025-10-10,1319,Baku,Electronics,Monitor,4,437.36,0.2,Card
+51420,2025-07-04,1093,Baku,Home,Office Chair,3,265.54,0.0,Online
+51421,2025-03-30,1250,Ganja,Electronics,Monitor,5,419.41,0.1,Card
+51422,2025-04-20,1131,Baku,Home,Backpack,2,75.33,0.0,Card
+51423,2025-10-10,1385,Baku,Home,Desk Lamp,5,51.05,0.0,Card
+51424,2025-07-25,1021,Baku,Food,Tea Pack,2,8.7,0.0,Card
+51425,2025-11-17,1304,Lankaran,Food,Chocolate Box,2,17.03,0.2,Cash
+51426,2025-05-18,1304,Baku,Home,Desk Lamp,1,45.52,0.15,Card
+51427,2025-10-12,1381,Baku,Home,Backpack,2,71.46,0.15,Card
+51428,2025-04-25,1272,Baku,Electronics,Mouse,3,33.22,0.0,Cash
+51429,2025-10-16,1320,Lankaran,Electronics,Headphones,2,90.71,0.1,Cash
+51430,2025-12-07,1047,Baku,Home,Backpack,5,80.85,0.15,Card
+51431,2025-11-06,1258,Sumgait,Books,Notebook,3,5.75,0.0,Card
+51432,2025-12-02,1115,Baku,Books,ML Handbook,5,68.51,0.1,Online
+51433,2025-11-15,1154,Baku,Books,Notebook,5,6.14,0.15,Card
+51434,2025-08-29,1106,Baku,Food,Tea Pack,5,8.92,0.0,Online
+51435,2025-08-12,1324,Baku,Food,Chocolate Box,2,17.58,0.0,Online
+51436,2025-10-04,1001,Shaki,Books,ML Handbook,5,78.45,0.1,Card
+51437,2025-05-04,1087,Baku,Food,Coffee Beans,5,28.02,0.2,Cash
+51438,2025-07-07,1224,Ganja,Electronics,Mouse,5,34.33,0.0,Online
+51439,2025-12-30,1159,Ganja,Food,Coffee Beans,3,26.74,0.0,Card
+51440,2025-07-31,1028,Baku,Books,Notebook,2,5.58,0.15,Online
+51441,2025-05-02,1047,Shaki,Electronics,Headphones,2,96.05,0.0,Cash
+51442,2025-07-24,1211,Sumgait,Home,Coffee Mug,1,14.92,0.05,Online
+51443,2025-03-01,1360,Sumgait,Books,Statistics 101,3,48.41,0.0,Online
+51444,2025-02-13,1170,Ganja,Home,Office Chair,5,251.62,0.0,Cash
+51445,2025-10-08,1265,Baku,Food,Chocolate Box,4,18.26,0.2,Cash
+51446,2025-02-19,1336,Baku,Books,Python Basics,4,41.3,0.1,Online
+51447,2025-08-27,1283,Baku,Electronics,USB Cable,5,11.98,0.15,Online
+51448,2025-04-07,1251,Baku,Books,Statistics 101,5,48.27,0.0,Cash
+51449,2025-03-02,1219,Sumgait,Books,Notebook,3,5.79,0.2,Online
+51450,2025-08-11,1221, Lankaran,Electronics,USB Cable,5,11.88,0.0,Card
+51451,2025-01-23,1145,Lankaran,Electronics,Keyboard,2,62.62,0.0,Online
+51452,2025-04-04,1260,Baku,Electronics,Headphones,5,87.48,0.0,Card
+51453,2025-05-14,1088,Baku,Electronics,Mouse,2,34.52,0.2,Card
+51454,2025-12-18,1160,Lankaran,Books,Notebook,1,5.79,0.1,Card
+51455,2025-11-05,1206,Baku,Electronics,USB Cable,4,12.38,0.15,Cash
+51456,2025-09-16,1044,Shaki,Electronics,Monitor,2,439.47,0.05,Online
+51457,2025-09-02,1219,Baku,Books,ML Handbook,5,70.19,0.1,Card
+51458,2025-01-19,1276,Baku,Home,Office Chair,4,256.49,0.15,Card
+51459,2025-11-23,1242,Lankaran,Home,Backpack,2,83.74,0.0,Card
+51460,2025-05-13,1038,Baku,Books,Python Basics,2,35.01,0.15,Cash
+51461,2025-06-04,1066,Baku,Books,Statistics 101,1,46.52,0.05,Online
+51462,2025-09-04,1337,Shaki,Books,Statistics 101,1,43.34,0.0,Card
+51463,2025-12-20,1313,Baku,Electronics,Keyboard,2,60.86,0.0,Online
+51464,2025-12-06,1275,Lankaran,Home,Desk Lamp,5,47.8,0.0,Card
+51465,2025-05-09,1284,Baku,Electronics,Headphones,4,92.26,0.0,Card
+51466,2025-02-09,1203,Baku,Electronics,Keyboard,4,60.4,0.0,Online
+51467,2025-01-05,1014,Lankaran,Electronics,Keyboard,2,60.9,0.2,Card
+51468,2025-09-20,1120,Shaki,Electronics,Headphones,2,94.83,0.15,Card
+51469,2025-02-21,1288,Sumgait,Food,Coffee Beans,4,28.13,0.0,Online
+51470,2025-07-31,1133,Baku,Food,Chocolate Box,3,18.72,0.0,Cash
+51471,2025-11-03,1007,Ganja,Electronics,USB Cable,2,10.96,0.2,Card
+51472,2025-07-03,1212,Baku,Food,Coffee Beans,2,26.5,0.1,Cash
+51473,2025-04-21,1256,Ganja,Books,Python Basics,1,35.53,0.0,Card
+51474,2025-09-26,1086,Ganja,Electronics,USB Cable,1,11.23,0.0,Card
+51475,2025-12-24,1255,Sumgait,Books,Python Basics,5,38.88,0.0,Online
+51476,2025-01-30,1124,Baku,Electronics,Keyboard,1,70.03,0.2,Cash
+51477,2025-07-11,1147,Ganja,Home,Office Chair,5,259.01,0.0,Card
+51478,2025-04-18,1330,Ganja,Electronics,Headphones,4,93.4,0.0,Online
+51479,2025-12-23,1327,Sumgait,Electronics,Headphones,1,87.91,0.1,Online
+51480,2025-02-20,1046,Baku,Home,Coffee Mug,4,14.0,0.0,Online
+51481,2025-12-08,1094,Baku,Books,ML Handbook,3,72.41,0.0,Card
+51482,2025-03-29,1309,Baku,Home,Office Chair,1,236.63,0.15,Card
+51483,2025-01-20,1107,Ganja,Books,Python Basics,4,38.33,0.2,Card
+51484,2025-02-19,1339,Ganja,Electronics,Keyboard,3,59.15,0.0,Card
+51485,2025-02-25,1379,Baku,Electronics,Headphones,2,86.38,0.0,Card
+51486,2025-05-29,1341,Baku,Electronics,Keyboard,2,66.36,0.05,Card
+51487,2025-10-07,1113,Shaki,Food,Coffee Beans,4,26.64,0.2,Card
+51488,2025-05-12,1337,Ganja,Home,Office Chair,1,259.45,0.05,Online
+51489,2025-12-24,1291,Ganja,Food,Chocolate Box,2,19.76,0.05,Online
+51490,2025-10-10,1100,Baku,Home,Desk Lamp,3,51.6,0.1,Card
+51491,2025-01-18,1232,Ganja,Books,Python Basics,3,35.0,0.0,Card
+51492,2025-01-06,1074,Baku,Electronics,Headphones,4,86.35,0.05,Cash
+51493,2025-08-28,1060,Baku,Food,Coffee Beans,1,24.54,0.1,Online
+51494,2025-08-10,1367,Baku,Food,Chocolate Box,5,17.69,0.0,Card
+51495,2025-07-13,1189,Baku,Electronics,Headphones,5,91.01,0.0,Card
+51496,2025-03-13,1108,Baku,Electronics,Keyboard,4,68.07,0.0,Card
+51497,2025-02-03,1022,Baku,Food,Tea Pack,5,8.36,0.0,Card
+51498,2025-07-09,1190,Baku,Electronics,USB Cable,5,11.06,0.2,Card
+51499,2025-02-18,1121,Ganja,Food,Chocolate Box,4,16.82,0.2,Online
+51500,2025-10-24,1087,Baku,Home,Coffee Mug,1,12.96,0.0,Card
+51501,2025-02-13,1355,Baku,Electronics,USB Cable,1,11.49,0.1,Cash
+51502,2025-06-17,1140,Baku,Electronics,Mouse,3,33.26,0.0,Online
+51503,2025-06-14,1116,Baku,Electronics,Headphones,3,92.61,0.05,Card
+51504,2025-09-06,1360,Sumgait,Food,Coffee Beans,5,25.1,0.0,Online
+51505,2025-10-04,1066,Baku,Books,Notebook,5,5.9,0.1,Cash
+51506,2025-07-07,1030,Baku,Books,Statistics 101,1,41.18,0.0,Cash
+51507,2025-03-29,1297,Sumgait,Food,Chocolate Box,4,19.14,0.05,
+51508,2025-02-08,1214,Baku,Home,Backpack,4,72.32,0.0,Online
+51509,2025-04-05,1030,Lankaran,Electronics,Monitor,4,380.95,0.0,Online
+51510,2025-07-07,1264,Baku,Home,Office Chair,3,246.4,0.0,Online
+51511,2025-01-22,1109,Baku,Electronics,Monitor,4,401.61,0.0,Card
+51512,2025-04-04,1170,Baku,Home,Backpack,4,84.33,0.1,Card
+51513,2025-08-16,1297,Baku,Electronics,USB Cable,5,10.93,0.0,Online
+51514,2025-06-29,1269,Ganja,Electronics,Headphones,3,85.26,0.1,Online
+51515,2025-10-07,1142,SUMGAIT ,Books,Notebook,2,5.88,0.15,Card
+51516,2025-01-30,1102,Baku,Electronics,Headphones,1,82.82,0.2,Online
+51517,2025-07-22,1247,Ganja,Home,Backpack,2,82.14,0.0,Card
+51518,2025-12-15,9007,Baku,Books,Python Basics,5,39.8,0.2,Card
+51519,2025-12-23,1068,Ganja,Electronics,Headphones,5,80.38,0.0,Online
+51520,2025-05-24,1304,Baku,Books,Statistics 101,3,44.73,0.15,Online
+51521,2025-04-21,1193,Baku,Electronics,Monitor,5,403.7,0.2,Card
+51522,2025-08-02,1067,Baku,Food,Chocolate Box,1,17.47,0.05,Card
+51523,2025-07-23,1226,Baku,Electronics,USB Cable,4,12.87,0.0,Card
+51524,2025-10-17,1332,Sumgait,Food,Tea Pack,1,9.49,0.05,Cash
+51525,2025-03-18,1024,Sumgait,Electronics,Monitor,1,398.31,0.0,Card
+51526,2025-10-16,1253,Sumgait,Electronics,Monitor,5,382.16,0.0,Online
+51527,2025-10-15,1275,Ganja,Books,Statistics 101,4,42.99,0.0,Cash
+51528,2025-11-10,1172,Baku,Electronics,Headphones,3,92.62,0.1,Card
+51529,2025-04-11,1285,Ganja,Food,Coffee Beans,2,27.24,0.15,Card
+51530,2025-02-25,1274,Baku,Electronics,Mouse,3,36.63,0.0,Cash
+51531,2025-03-14,9008,Baku,Home,Office Chair,1,275.91,0.2,Card
+51532,2025-03-21,1014,Ganja,Electronics,USB Cable,4,11.99,0.2,Card
+51533,2025-12-08,1342,Shaki,Books,Notebook,4,5.66,0.15,Card
+51534,2025-06-04,1094,Lankaran,Electronics,Monitor,2,434.34,0.1,Card
+51535,2025-05-05,1189,Sumgait,Books,Statistics 101,4,48.14,0.0,Card
+51536,2025-12-29,1252,Baku,Electronics,USB Cable,1,12.33,0.0,Card
+51537,2025-08-29,1032,Baku,Electronics,Keyboard,2,68.61,0.0,Online
+51538,2025-05-04,1129,Baku,Electronics,USB Cable,1,,0.2,Card
+51539,2025-12-10,1267,Sumgait,Books,Notebook,1,5.65,0.0,Online
+51540,2025-09-02,1237,Baku,Electronics,Keyboard,4,61.47,0.15,Card
+51541,2025-02-28,1306,Sumgait,Books,Python Basics,2,41.58,0.2,Online
+51542,2025-05-28,1077,GANJA ,Electronics,Headphones,4,83.33,0.0,Card
+51543,2025-05-28,1330,Baku,Electronics,Mouse,4,35.44,0.05,Cash
+51544,2025-08-07,1350,Ganja,Electronics,Keyboard,2,60.39,0.0,Online
+51545,2025-01-19,1120,Baku,Books,Notebook,1,6.19,0.15,Online
+51546,2025-06-16,1223,Baku,Food,Tea Pack,4,9.25,0.0,Online
+51547,2025-07-04,1086,Baku,Electronics,Mouse,1,35.05,0.2,Card
+51548,2025-06-14,1006,Shaki,Books,Notebook,5,6.41,0.0,Card
+51549,2025-04-22,1236,Ganja,Electronics,USB Cable,4,12.59,0.0,Card
+51550,2025-04-22,1207,sumgait,Electronics,Headphones,5,89.55,0.0,Online
+51551,2025-08-20,1309,Baku,Books,Notebook,5,5.54,0.05,Card
+51552,2025-01-30,1139,Ganja,Books,ML Handbook,3,73.64,0.2,Card
+51553,2025-09-24,1333,Lankaran,Books,Python Basics,5,39.66,0.0,Cash
+51554,2025-02-04,1012,Ganja,Food,Tea Pack,3,8.65,0.0,Card
+51555,2025-12-31,1274,Sumgait,Books,Python Basics,1,40.72,0.0,Card
+51556,2025-02-13,1089,Lankaran,Food,Coffee Beans,5,28.74,0.0,Card
+51557,2025-01-25,1229,Baku,Home,Backpack,5,75.69,0.2,Card
+51558,2025-04-16,1063,Baku,Food,Chocolate Box,1,18.93,0.0,Card
+51559,2025-12-24,1225,Ganja,Home,Backpack,4,86.26,0.1,Card
+51560,2025-08-01,1288,Baku,Electronics,Keyboard,3,59.4,0.2,Online
+51561,2025-06-11,1234,Sumgait,Electronics,Headphones,4,84.06,0.0,Card
+51562,2025-05-05,1347,Baku,Books,Statistics 101,4,40.73,0.2,Card
+51563,2025-01-10,1375,Baku,Books,Python Basics,1,38.59,0.05,Cash
+51564,2025-01-03,1008,Baku,Home,Office Chair,4,274.19,0.0,Online
+51565,2025-12-17,1258,Baku,Home,Desk Lamp,1,50.27,0.1,Card
+51566,2025-03-02,1191,Sumgait,Electronics,Monitor,2,412.39,0.15,Online
+51567,2025-04-26,1267,Ganja,Home,Coffee Mug,1,13.15,0.05,Online
+51568,2025-06-20,1350,Shaki,Food,Chocolate Box,5,17.95,0.2,Cash
+51569,2025-11-29,1019,Baku,Electronics,Monitor,1,405.31,0.15,Online
+51570,2025-09-11,1281,Baku,Home,Desk Lamp,2,44.94,0.2,Card
+51571,2025-12-11,1084, Ganja,Electronics,Keyboard,1,61.97,0.05,Online
+51572,2025-12-03,1035,Baku,Books,Notebook,4,6.5,0.0,Cash
+51573,2025-05-30,1179,Baku,Books,Notebook,5,6.02,0.15,Card
+51574,2025-02-16,1129,Baku,Electronics,USB Cable,2,12.94,0.0,Card
+51575,2025-05-27,1216,Ganja,Electronics,Keyboard,4,70.87,0.05,Online
+51576,2025-10-21,1297,Ganja,Home,Backpack,2,76.65,0.15,Card
+51577,2025-12-09,1016,Ganja,Electronics,Monitor,3,378.28,0.1,Cash
+51578,2025-10-17,1072,Baku,Books,Notebook,1,6.14,0.05,Online
+51579,2025-07-30,1376,Baku,Books,ML Handbook,5,78.88,0.0,Card
+51580,2025-01-05,1102,Baku,Home,Desk Lamp,3,48.95,0.05,Card
+51581,2025-05-12,1136,Baku,Electronics,Monitor,5,457.96,0.0,Card
+51582,2025-06-16,1119,Baku,Books,Statistics 101,2,46.93,0.0,Online
+51583,2025-01-01,1240,Lankaran,Books,ML Handbook,1,78.05,0.15,Card
+51584,2025-10-25,1219,Ganja,Food,Chocolate Box,4,19.74,0.1,Online
+51585,2025-12-15,1290,Sumgait,Home,Office Chair,5,252.15,0.0,Card
+51586,2025-09-19,1032,Sumgait,Home,Coffee Mug,5,14.27,0.1,Cash
+51587,2025-05-21,1255,lankaran,Food,Tea Pack,5,8.75,0.2,Online
+51588,2025-06-16,1147,Baku,Books,ML Handbook,2,67.46,0.0,Card
+51589,2025-08-02,1207,Baku,Books,ML Handbook,4,71.18,0.15,Card
+51590,2025-11-05,1299,Sumgait,Food,Tea Pack,4,8.33,0.0,Card
+51591,2025-05-26,1071,Sumgait,Books,Notebook,4,5.7,0.0,Card
+51592,2025-04-18,1345,Baku,Home,Backpack,3,83.34,0.15,Online
+51593,2025-01-30,1042,Baku,Electronics,Keyboard,1,64.59,0.0,Card
+51594,2025-07-08,1084,Baku,Food,Chocolate Box,2,16.91,0.05,Card
+51595,2025-07-03,1075,Shaki,Electronics,Headphones,5,,0.1,Card
+51596,2025-05-13,1067,Sumgait,Food,Chocolate Box,1,16.41,0.2,Online
+51597,2025-12-03,1205,Baku,Home,Office Chair,5,285.53,0.0,Card
+51598,2025-03-28,1158,Sumgait,Electronics,Mouse,5,34.7,0.1,Card
+51599,2025-07-26,1024,Baku,Food,Chocolate Box,3,19.8,0.0,Online
+51600,2025-03-21,9004,Baku,Books,Notebook,2,5.79,0.15,Cash
+51601,2025-09-30,1358,Baku,Home,Desk Lamp,3,48.11,0.0,Card
+51602,2025-10-09,1055,Baku,Home,Office Chair,1,279.13,0.05,Cash
+51603,2025-12-20,1229,Baku,Home,Coffee Mug,4,15.18,0.15,Card
+51604,2025-09-14,1172,Baku,Electronics,Headphones,4,89.7,0.1,Cash
+51605,2025-03-19,1036,Baku,Electronics,Monitor,5,,0.2,Card
+51606,2025-05-22,1193,Baku,Food,Chocolate Box,3,18.85,0.0,Online
+51607,2025-03-16,1173,Baku,Electronics,Monitor,4,385.23,0.2,Cash
+51608,2025-02-27,1203,Baku,Home,Coffee Mug,2,14.16,0.2,Card
+51609,2025-03-08,1050,Baku,Food,Chocolate Box,3,19.36,0.2,Card
+51610,2025-11-20,1067,Ganja,Home,Backpack,4,73.51,0.0,Cash
+51611,2025-10-18,1095,Baku,Books,Python Basics,2,37.97,0.0,Card
+51612,2025-02-12,1055,Ganja,Books,ML Handbook,5,66.9,0.2,Card
+51613,2025-03-11,1241,Ganja,Home,Office Chair,1,239.37,0.1,Card
+51614,2025-06-15,1079,Sumgait,Electronics,Monitor,3,392.04,0.2,Card
+51615,2025-04-30,1285,Baku,Books,ML Handbook,3,70.44,0.0,Online
+51616,2025-12-12,1176,Sumgait,Electronics,Monitor,5,403.18,0.0,Card
+51617,2025-01-12,1204,Baku,Food,Coffee Beans,3,28.62,0.0,Online
+51618,2025-06-25,1165,Sumgait,Books,ML Handbook,4,75.81,0.0,Cash
+51619,2025-01-20,1060,Baku,Food,Coffee Beans,3,26.51,0.0,Online
+51620,2025-07-17,1217,Lankaran,Electronics,Keyboard,1,69.16,0.05,Online
+51621,2025-04-18,1334,Sumgait,Electronics,Mouse,3,38.36,0.0,Card
+51622,2025-03-04,1315,Baku,Home,Backpack,4,72.38,0.0,Online
+51623,2025-04-30,1242,Baku,Electronics,Mouse,4,33.52,0.15,Cash
+51624,2025-05-02,1161,Lankaran,Food,Chocolate Box,3,17.4,0.05,Card
+51625,2025-08-27,1368,Ganja,Home,Office Chair,3,254.28,0.1,Card
+51626,2025-02-23,1110,Ganja,Electronics,Headphones,1,82.53,0.1,Card
+51627,2025-04-14,1058,Baku,Electronics,Headphones,4,89.66,0.0,Online
+51628,2025-10-02,1136,Lankaran,Food,Tea Pack,4,9.04,0.0,Card
+51629,2025-06-26,1132,Baku,Electronics,Monitor,4,382.65,0.15,Cash
+51630,2025-07-01,1065,Baku,Food,Coffee Beans,1,26.15,0.0,Cash
+51631,2025-05-04,1204,Sumgait,Home,Backpack,1,72.15,0.15,Card
+51632,2025-07-06,1144,Ganja,Electronics,Monitor,5,420.02,0.1,Card
+51633,2025-04-25,1363,Lankaran,Electronics,USB Cable,2,11.39,0.1,Online
+51634,2025-09-03,1219,Baku,Home,Office Chair,2,276.77,0.0,Cash
+51635,2025-07-13,1276,Baku,Books,Notebook,4,5.5,0.0,Card
+51636,2025-01-10,1086,Lankaran,Home,Backpack,1,82.22,0.15,Card
+51637,2025-09-08,1165,Baku,Home,Desk Lamp,4,45.14,0.05,Online
+51638,2025-07-05,1278,Baku,Electronics,Headphones,1,82.65,0.15,Card
+51639,2025-02-26,1055,Sumgait,Electronics,USB Cable,2,13.06,0.05,Cash
+51640,2025-08-28,1322,Shaki,Books,Notebook,1,6.55,0.05,Cash
+51641,2025-04-17,1217,Sumgait,Electronics,Keyboard,1,,0.2,Cash
+51642,2025-03-22,1355,Ganja,Home,Coffee Mug,4,14.74,0.05,Card
+51643,2025-06-14,1058,Baku,Electronics,USB Cable,4,12.91,0.05,Card
+51644,2025-05-18,9007,Sumgait,Home,Desk Lamp,2,49.49,0.1,Online
+51645,2025-04-25,1075,Baku,Books,Statistics 101,3,43.8,0.1,Online
+51646,2025-06-20,1245,Baku,Books,Python Basics,5,37.35,0.0,Card
+51647,2025-12-30,1072,Ganja,Books,Python Basics,5,35.9,0.0,Cash
+51648,2025-08-22,1140,Baku,Electronics,Keyboard,4,59.64,0.0,Card
+51649,2025-09-19,1287,Ganja,Books,Statistics 101,5,49.01,0.05,Card
+51650,2025-10-20,1212,Baku,Food,Coffee Beans,3,25.14,0.1,Card
+51651,2025-11-01,1199,Baku,Food,Chocolate Box,4,16.97,0.1,Card
+51652,2025-03-28,1364,Shaki,Food,Tea Pack,5,8.19,0.0,Card
+51653,2025-08-09,9006,Lankaran,Home,Coffee Mug,2,13.2,0.2,Cash
+51654,2025-11-25,1298,Baku,Electronics,Keyboard,1,58.66,0.1,Card
+51655,2025-07-22,1343,Sumgait,Electronics,Headphones,3,94.04,0.0,Card
+51656,2025-04-28,1124,Baku,Home,Backpack,3,74.07,0.0,Online
+51657,2025-08-05,1141,Baku,Home,Coffee Mug,2,12.75,0.15,Card
+51658,2025-03-23,1216,Baku,Books,Python Basics,2,38.7,0.1,Online
+51659,2025-04-18,1157,Shaki,Home,Coffee Mug,5,14.08,0.15,Card
+51660,2025-08-04,1321,Sumgait,Home,Coffee Mug,4,15.16,0.2,Cash
+51661,2025-07-20,1361,Baku,Food,Chocolate Box,5,16.84,0.1,Card
+51662,2025-06-26,1046,Baku,Electronics,USB Cable,1,10.87,0.2,Online
+51663,2025-08-07,1178,Baku,Food,Coffee Beans,1,24.91,0.15,Online
+51664,2025-07-03,1375,Baku,Home,Desk Lamp,1,48.43,0.2,Online
+51665,2025-06-18,1171,Baku,Home,Office Chair,1,242.48,0.05,Cash
+51666,2025-10-23,1346,Baku,Home,Coffee Mug,3,14.94,0.05,Online
+51667,2025-12-08,1347,Baku,Books,ML Handbook,5,76.27,0.0,Card
+51668,2025-05-09,1341,Baku,Home,Backpack,1,84.42,0.1,Card
+51669,2025-04-12,1098,Baku,Electronics,Monitor,1,396.11,0.15,Card
+51670,2025-08-06,1148,Ganja,Electronics,Mouse,4,35.48,0.15,Card
+51671,2025-12-18,1256,Baku,Food,Chocolate Box,4,18.3,0.15,Cash
+51672,2025-06-09,1343,Baku,Electronics,Monitor,5,378.01,0.2,Card
+51673,2025-10-11,1255,Lankaran,Home,Office Chair,1,254.32,0.05,Card
+51674,2025-09-26,1164,Baku,Electronics,USB Cable,1,12.93,0.0,Card
+51675,2025-12-17,1201,Lankaran,Home,Coffee Mug,2,12.61,0.1,Card
+51676,2025-09-14,1191,Sumgait,Electronics,Headphones,3,89.23,0.0,Card
+51677,2025-12-22,1159,Ganja,Electronics,Keyboard,3,61.62,0.2,Cash
+51678,2025-09-18,1175,Ganja,Electronics,Headphones,1,83.01,0.2,Cash
+51679,2025-01-20,1187,Baku,Books,Python Basics,3,36.41,0.2,Cash
+51680,2025-08-31,1075,Ganja,Food,Tea Pack,2,8.25,0.05,Card
+51681,2025-06-12,1335,Baku,Home,Coffee Mug,3,13.69,0.0,Cash
+51682,2025-08-18,1227,Shaki,Books,Notebook,3,5.89,0.2,Card
+51683,2025-06-22,1102,Baku,Home,Desk Lamp,3,50.36,0.0,Online
+51684,2025-03-13,1019,Baku,Books,ML Handbook,3,79.06,0.2,Cash
+51685,2025-12-13,1249,Baku,Food,Coffee Beans,4,26.47,0.1,Card
+51686,2025-04-12,1028,Baku,Food,Coffee Beans,3,25.26,0.0,Online
+51687,2025-02-02,1131,Baku,Home,Coffee Mug,3,14.01,0.05,Online
+51688,2025-11-15,1128,Baku,Home,Backpack,4,81.09,0.15,Online
+51689,2025-07-25,1257,Baku,Books,ML Handbook,2,77.93,0.15,Online
+51690,2025-03-16,1368,Ganja,Electronics,Headphones,4,96.21,0.0,Online
+51691,2025-12-02,1078,Baku,Home,Office Chair,4,242.24,0.1,Online
+51692,2025-06-24,1151,Shaki,Books,Notebook,2,6.27,0.15,Online
+51693,2025-04-21,1372,Ganja,Books,Notebook,3,5.73,0.05,Card
+51694,2025-05-03,1257,Shaki,Home,Coffee Mug,4,13.83,0.0,Cash
+51695,2025-09-13,1311,Baku,Electronics,Headphones,1,90.24,0.05,Cash
+51696,2025-04-13,1195,Lankaran,Electronics,Monitor,3,389.37,0.1,Card
+51697,2025-03-15,1053,Sumgait,Books,Statistics 101,2,46.49,0.0,Card
+51698,2025-03-14,1045,Shaki,Books,Python Basics,4,35.89,0.0,Card
+51699,2025-02-11,1278,Baku,Books,Notebook,4,5.48,0.05,Cash
+51700,2025-11-22,1313,Lankaran,Books,Statistics 101,2,41.77,0.0,Card
+51701,2025-05-31,1038,Ganja,Electronics,Monitor,5,426.12,0.0,Online
+51702,2025-01-13,1380,Baku,Electronics,USB Cable,1,11.91,0.1,Card
+51703,2025-09-30,1254,Baku,Electronics,Monitor,5,456.44,0.1,Card
+51704,2025-10-22,1091,Sumgait,Books,Python Basics,4,40.07,0.2,Cash
+51705,2025-04-01,1276,Ganja,Home,Coffee Mug,3,14.92,0.0,Card
+51706,2025-05-06,1096,Ganja,Electronics,USB Cable,2,11.35,0.2,Cash
+51707,2025-10-23,1103,Baku,Electronics,Monitor,5,411.45,0.15,Card
+51708,2025-02-04,1274,Shaki,Electronics,Keyboard,1,59.75,0.2,Online
+51709,2025-05-20,1173,Ganja,Home,Desk Lamp,2,44.15,0.2,Card
+51710,2025-10-12,1362,Baku,Food,Tea Pack,5,9.8,0.0,Online
+51711,2025-11-17,1068,Baku,Food,Coffee Beans,4,28.86,0.1,Card
+51712,2025-05-06,1307,Baku,Food,Chocolate Box,3,19.48,0.0,Cash
+51713,2025-07-01,1367,Sumgait,Electronics,Headphones,1,85.4,0.0,Card
+51714,2025-10-26,1219,Baku,Books,Statistics 101,3,46.98,0.2,Card
+51715,2025-08-20,1129,Ganja,Electronics,Mouse,2,,0.0,Card
+51716,2025-01-11,1106,Baku,Home,Desk Lamp,3,46.37,0.0,Card
+51717,2025-07-10,1040,Sumgait,Home,Desk Lamp,4,48.04,0.1,Cash
+51718,2025-09-17,1339,Sumgait,Electronics,Mouse,4,33.39,0.0,Card
+51719,2025-12-20,1002,Baku,Books,ML Handbook,2,77.39,0.1,Card
+51720,2025-08-21,1105,Ganja,Books,Statistics 101,5,41.43,0.1,Cash
+51721,2025-04-18,1367,Lankaran,Electronics,Headphones,3,85.31,0.2,Online
+51722,2025-01-13,1343,Baku,Home,Office Chair,2,253.28,0.2,Online
+51723,2025-12-02,1210,Baku,Electronics,USB Cable,4,10.96,0.0,Cash
+51724,2025-11-03,1174,Baku,Home,Backpack,5,82.84,0.05,Card
+51725,2025-02-21,1020,Baku,Books,Python Basics,5,35.17,0.0,Online
+51726,2025-07-02,1093,Ganja,Electronics,Monitor,5,412.57,0.05,Card
+51727,2025-06-22,1212,Baku,Electronics,USB Cable,3,10.9,0.15,Cash
+51728,2025-12-21,9007,Baku,Home,Desk Lamp,1,52.15,0.0,Card
+51729,2025-11-06,1311,Ganja,Electronics,Monitor,2,451.91,0.05,Card
+51730,2025-08-13,1261,Baku,Electronics,Headphones,5,92.23,0.0,Card
+51731,2025-03-13,1047,Baku,Food,Tea Pack,5,8.75,0.15,Card
+51732,2025-03-07,1214,Baku,Home,Desk Lamp,4,44.2,0.05,Card
+51733,2025-08-09,1364,Sumgait,Food,Chocolate Box,1,17.05,0.0,Online
+51734,2025-09-16,1190,Baku,Books,Notebook,5,5.54,0.0,Cash
+51735,2025-02-07,1231,Sumgait,Electronics,Monitor,3,398.35,0.0,Online
+51736,2025-12-15,1310,Lankaran,Home,Coffee Mug,1,14.74,0.1,Card
+51737,2025-04-24,1201,Baku,Electronics,Monitor,5,455.88,0.0,Card
+51738,2025-07-03,1236,Baku,Food,Tea Pack,5,9.24,0.2,Online
+51739,2025-03-11,1081,Shaki,Electronics,Mouse,3,35.94,0.0,Card
+51740,2025-08-06,1203,Ganja,Electronics,Monitor,3,417.79,0.1,Online
+51741,2025-05-07,1128,Baku,Electronics,Monitor,3,407.23,0.15,Cash
+51742,2025-08-10,1031,Baku,Books,Python Basics,5,37.81,0.05,Cash
+51743,2025-06-10,1334,Baku,Electronics,Keyboard,2,61.62,0.0,Cash
+51744,2025-04-20,1048,Baku,Food,Chocolate Box,2,19.68,0.15,Card
+51745,2025-03-28,1313,Sumgait,Home,Backpack,5,82.66,0.05,Cash
+51746,2025-01-21,1276,Baku,Electronics,Keyboard,2,63.64,0.0,Online
+51747,2025-11-12,1028,Ganja,Electronics,USB Cable,5,11.16,0.05,Online
+51748,2025-01-29,1102,Ganja,Electronics,Headphones,4,87.12,0.0,Online
+51749,2025-03-10,1248,Baku,Electronics,Monitor,4,413.61,0.05,Card
+51750,2025-10-20,1168,Lankaran,Electronics,Headphones,2,86.41,0.0,Cash
+51751,2025-01-11,1279,Sumgait,Books,Notebook,2,5.91,0.05,Cash
+51752,2025-06-05,1121,Baku,Books,Python Basics,4,37.64,0.2,Online
+51753,2025-11-02,1092,Baku,Electronics,Monitor,5,415.72,0.1,Card
+51754,2025-11-22,1296,Ganja,Electronics,Headphones,3,82.1,0.05,Card
+51755,2025-02-17,1187,Baku,Books,Python Basics,5,34.25,0.0,Card
+51756,2025-02-16,1258,Ganja,Electronics,USB Cable,1,13.04,0.15,Card
+51757,2025-05-18,9001,Baku,Food,Coffee Beans,2,28.19,0.0,Online
+51758,2025-08-16,1015,Shaki,Home,Office Chair,4,237.8,0.0,Online
+51759,2025-01-12,1152,Baku,Electronics,Headphones,3,80.56,0.0,Cash
+51760,2025-07-21,1107,Shaki,Books,Python Basics,2,38.69,0.05,Card
+51761,2025-01-02,1309,Sumgait,Electronics,USB Cable,1,12.3,0.0,Cash
+51762,2025-07-21,1373,Baku,Electronics,Monitor,2,450.82,0.0,Online
+51763,2025-12-02,9008,Baku,Home,Office Chair,3,248.65,0.0,Cash
+51764,2025-09-23,1177,Baku,Books,Python Basics,2,40.75,0.0,Card
+51764,2025-09-23,1177,Baku,Books,Python Basics,2,40.75,0.0,Card
+51765,2025-11-28,1195,Sumgait,Home,Backpack,3,79.56,0.0,Card
+51766,2025-10-13,1085,Baku,Electronics,Mouse,2,32.67,0.2,Online
+51767,2025-07-03,1295,Lankaran,Books,Statistics 101,3,47.7,0.0,Card
+51768,2025-02-05,9010,Baku,Books,Statistics 101,1,41.44,0.05,Cash
+51769,2025-05-18,1213,Ganja,Food,Chocolate Box,4,18.15,0.0,Card
+51770,2025-12-07,9010,Ganja,Food,Chocolate Box,1,18.5,0.0,Card
+51771,2025-06-19,1316,Baku,Home,Coffee Mug,5,12.93,0.05,Online
+51772,2025-03-18,1048,Sumgait,Electronics,Keyboard,2,67.61,0.15,Card
+51773,2025-11-05,1160,Baku,Home,Desk Lamp,3,44.65,0.2,Cash
+51774,2025-09-27,1142,Baku,Electronics,Headphones,4,91.82,0.0,Online
+51775,2025-06-15,1175,Lankaran,Books,Notebook,4,5.43,0.0,Card
+51776,2025-02-25,1032,Ganja,Home,Desk Lamp,2,44.97,0.05,Card
+51777,2025-10-15,9008,Baku,Electronics,Keyboard,2,64.61,0.15,Card
+51778,2025-07-02,1370,Baku,Electronics,Headphones,2,97.17,0.1,Online
+51779,2025-09-05,1073,Ganja,Electronics,Mouse,1,32.79,0.0,Card
+51780,2025-10-02,1314,Shaki,Electronics,Monitor,2,393.38,0.0,Card
+51781,2025-12-28,1344,Sumgait,Books,Statistics 101,3,44.18,0.0,Online
+51782,2025-07-14,1291,Baku,Electronics,Mouse,2,34.44,0.2,Online
+51783,2025-09-16,1357,Sumgait,Books,Statistics 101,5,44.94,0.0,Card
+51784,2025-03-10,1351,Ganja,Home,Desk Lamp,5,49.07,0.1,Cash
+51785,2025-05-21,1259,Baku,Home,Coffee Mug,5,13.59,0.1,Cash
+51786,2025-03-07,1037,Baku,Books,Python Basics,4,38.39,0.15,Cash
+51787,2025-11-30,1082,Baku,Home,Coffee Mug,2,13.26,0.1,Card
+51788,2025-04-25,1383,Baku,Electronics,Keyboard,5,62.38,0.1,Online
+51789,2025-07-05,1348,Baku,Electronics,USB Cable,2,10.83,0.15,Card
+51790,2025-09-14,1028,Baku,Electronics,USB Cable,1,12.47,0.0,Online
+51791,2025-08-17,1066,Baku,Books,Python Basics,3,35.71,0.0,Cash
+51792,2025-06-08,1056,Sumgait,Home,Backpack,3,75.86,0.1,Online
+51793,2025-03-22,1245,SHAKI ,Electronics,Monitor,4,460.06,0.05,Card
+51794,2025-04-24,1010,Shaki,Books,Statistics 101,1,42.66,0.0,Cash
+51795,2025-03-13,1383,Ganja,Food,Chocolate Box,5,18.96,0.2,Cash
+51796,2025-03-12,1109,baku,Home,Office Chair,1,256.62,0.0,Cash
+51797,2025-10-20,1260,Lankaran,Home,Desk Lamp,5,51.75,0.2,Cash
+51798,2025-12-11,1353,Baku,Electronics,Headphones,1,85.75,0.15,Cash
+51799,2025-08-06,1308,Baku,Electronics,Mouse,1,33.75,0.0,Card
+51800,2025-01-15,1031,Baku,Home,Coffee Mug,1,14.78,0.1,Cash
+51801,2025-02-08,1359,Baku,Books,Notebook,5,6.01,0.0,Card
+51802,2025-06-16,1118,Baku,Books,Statistics 101,2,43.92,0.2,Online
+51802,2025-06-16,1118,Baku,Books,Statistics 101,2,43.92,0.2,Online
+51803,2025-03-18,1017,Baku,Home,Desk Lamp,2,43.79,0.0,Card
+51804,2025-11-06,1249,Sumgait,Electronics,USB Cable,5,12.28,0.2,Online
+51805,2025-09-27,1290,Sumgait,Food,Chocolate Box,1,18.2,0.15,Card
+51806,2025-06-02,1160,Baku,Electronics,Mouse,1,31.67,0.0,Online
+51807,2025-11-02,1096,Baku,Books,Statistics 101,2,46.56,0.0,Cash
+51808,2025-07-06,1274,Ganja,Electronics,USB Cable,1,13.05,0.1,Card
+51809,2025-03-11,1314,Lankaran,Home,Backpack,1,78.22,0.0,Card
+51810,2025-08-29,1105,Baku,Electronics,Keyboard,3,69.51,0.2,Online
+51811,2025-03-08,1344,Sumgait,Home,Office Chair,5,237.38,0.0,Online
+51812,2025-05-23,1041,Baku,Electronics,Mouse,4,33.08,0.0,Card
+51813,2025-06-21,1030,Baku,Home,Office Chair,3,265.55,0.0,Card
+51814,2025-10-21,1124,Sumgait,Electronics,USB Cable,2,11.46,0.1,Card
+51815,2025-12-12,1157,Baku,Food,Tea Pack,2,8.79,0.05,Online
+51816,2025-07-12,1168,Baku,Food,Tea Pack,3,9.85,0.0,Card
+51817,2025-06-24,1380,Baku,Food,Coffee Beans,5,27.97,0.0,Online
+51818,2025-05-01,1343,Baku,Books,ML Handbook,2,66.5,0.0,Card
+51818,2025-05-01,1343,Baku,Books,ML Handbook,2,66.5,0.0,Card
+51819,2025-01-13,1330,Baku,Books,Notebook,2,6.54,0.0,Card
+51820,2025-01-23,1054,Ganja,Food,Coffee Beans,3,26.3,0.0,Card
+51821,2025-06-22,1054,Sumgait,Books,ML Handbook,5,71.74,0.1,Card
+51822,2025-07-25,1274,Ganja,Books,Statistics 101,2,41.19,0.15,Online
+51823,2025-11-07,1097,GANJA ,Electronics,Keyboard,5,59.17,0.15,Card
+51824,2025-08-05,1021,Ganja,Books,Statistics 101,3,47.3,0.0,Card
+51825,2025-10-25,1105,Baku,Electronics,USB Cable,5,12.89,0.0,Card
+51826,2025-07-10,1010,Baku,Electronics,Headphones,5,93.95,0.05,Card
+51827,2025-08-20,1171,Baku,Home,Backpack,3,72.61,0.0,Online
+51828,2025-04-23,1259,Baku,Home,Coffee Mug,3,12.96,0.0,Card
+51829,2025-06-04,1108,Sumgait,Home,Coffee Mug,3,13.63,0.0,Online
+51830,2025-03-15,1051,Baku,Books,ML Handbook,5,,0.0,Cash
+51831,2025-11-11,1331,Baku,Home,Office Chair,3,247.61,0.0,Card
+51832,2025-02-08,1049,Ganja,Home,Coffee Mug,4,14.8,0.05,Card
+51833,2025-02-08,1227,Baku,Food,Tea Pack,1,9.72,0.15,Card
+51834,2025-02-09,1338,Baku,Food,Tea Pack,5,8.58,0.1,Online
+51835,2025-12-27,1118,Baku,Food,Tea Pack,2,8.38,0.0,Online
+51836,2025-12-20,1332,Baku,Electronics,Keyboard,5,65.38,0.0,Online
+51837,2025-02-08,1009,Baku,Home,Backpack,2,77.05,0.15,Cash
+51838,2025-06-04,1041,Baku,Home,Office Chair,1,279.29,0.0,Card
+51839,2025-03-09,1269,Baku,Food,Tea Pack,5,8.84,0.15,Online
+51840,2025-04-13,1069,baku,Food,Coffee Beans,2,27.86,0.0,Cash
+51841,2025-06-07,1187,Sumgait,Food,Coffee Beans,5,27.1,0.1,Card
+51842,2025-08-23,1354,Sumgait,Home,Coffee Mug,1,13.91,0.2,Online
+51843,2025-07-22,1246,Ganja,Electronics,Keyboard,1,64.0,0.0,Card
+51844,2025-08-28,1237,Shaki,Electronics,Monitor,1,411.21,0.1,Online
+51845,2025-03-28,1243,Ganja,Books,Statistics 101,5,41.67,0.2,Card
+51846,2025-01-04,9001,Ganja,Food,Coffee Beans,4,27.28,0.2,Online
+51847,2025-04-19,1243,Sumgait,Electronics,Monitor,3,453.0,0.0,Card
+51848,2025-11-08,1113,Baku,Electronics,Keyboard,5,68.27,0.05,Card
+51849,2025-04-21,1338,Baku,Electronics,Keyboard,1,68.11,0.0,Card
+51850,2025-03-25,1060,Ganja,Electronics,Headphones,4,93.64,0.2,Card
+51851,2025-06-30,1105,Baku,Home,Desk Lamp,1,46.4,0.0,Card
+51852,2025-06-26,1381,Baku,Food,Tea Pack,4,9.2,0.0,Online
+51853,2025-12-27,1309,Baku,Books,ML Handbook,4,78.15,0.1,Cash
+51854,2025-11-16,1132,Baku,Home,Coffee Mug,5,13.15,0.0,Online
+51855,2025-08-12,1131,Baku,Books,ML Handbook,5,67.35,0.0,Card
+51856,2025-09-21,1063,Baku,Electronics,Keyboard,2,65.16,0.15,Card
+51857,2025-11-23,1002,Ganja,Electronics,Keyboard,1,61.35,0.0,Card
+51858,2025-02-28,1263,Baku,Electronics,Keyboard,2,59.3,0.0,Card
+51859,2025-08-08,1207,Baku,Electronics,USB Cable,1,10.95,0.15,Card
+51860,2025-02-28,1296,Ganja,Food,Coffee Beans,2,29.59,0.05,Cash
+51861,2025-02-13,1254,Baku,Electronics,Keyboard,2,59.65,0.1,Cash
+51862,2025-09-06,1263,Sumgait,Electronics,Headphones,4,97.76,0.2,Cash
+51863,2025-01-31,1358,Ganja,Electronics,Mouse,2,34.54,0.0,Online
+51864,2025-10-22,1268,Baku,Home,Desk Lamp,3,52.28,0.0,Cash
+51865,2025-07-04,1249,Sumgait,Books,ML Handbook,5,77.41,0.05,Online
+51866,2025-03-03,1276,Ganja,Books,Notebook,3,6.03,0.05,Card
+51867,2025-03-02,1342,Shaki,Electronics,USB Cable,2,11.26,0.0,Card
+51868,2025-07-09,1373,Baku,Books,Python Basics,2,39.18,0.0,Cash
+51869,2025-11-15,1133,Baku,Books,ML Handbook,5,70.49,0.2,Cash
+51870,2025-11-16,1298,Baku,Books,ML Handbook,2,76.94,0.0,Cash
+51871,2025-04-04,9005,Sumgait,Books,Python Basics,3,40.58,0.0,Online
+51872,2025-03-28,1099,Ganja,Books,ML Handbook,1,71.14,0.1,Card
+51873,2025-04-16,1099,Ganja,Home,Backpack,2,77.29,0.0,Card
+51874,2025-04-26,1284,Baku,Home,Desk Lamp,4,48.54,0.1,Card
+51875,2025-06-18,1122,Ganja,Electronics,Mouse,2,32.14,0.2,
+51876,2025-09-02,1316,Shaki,Home,Office Chair,3,260.09,0.05,Card
+51877,2025-03-28,9009,Lankaran,Home,Backpack,4,84.47,0.0,Card
+51878,2025-05-05,1264,Baku,Home,Desk Lamp,4,43.29,0.2,Card
+51879,2025-10-22,1332,Sumgait,Books,Python Basics,2,40.33,0.15,Card
+51880,2025-07-05,1344,Ganja,Books,Python Basics,1,39.67,0.0,Online
+51881,2025-05-22,1301,Baku,Electronics,Monitor,2,398.57,0.2,Card
+51882,2025-04-09,1290,Baku,Books,ML Handbook,2,73.01,0.0,Card
+51883,2025-03-16,1341,Baku,Books,Notebook,1,5.94,0.15,Card
+51884,2025-02-15,1141, Sumgait,Electronics,Monitor,4,389.37,0.15,Card
+51885,2025-06-19,1354,Lankaran,Books,Notebook,2,5.73,0.05,Card
+51886,2025-10-12,1036,Ganja,Electronics,Headphones,2,83.57,0.0,Card
+51887,2025-01-05,1226,Shaki,Books,Statistics 101,3,46.76,0.2,Card
+51888,2025-11-22,1166,Baku,Food,Coffee Beans,5,25.22,0.0,Card
+51889,2025-10-22,1155,Ganja,Electronics,Monitor,4,435.95,0.0,Cash
+51890,2025-01-20,1037,Baku,Books,Notebook,5,5.94,0.2,Card
+51891,2025-05-26,1006,Lankaran,Home,Office Chair,2,285.99,0.0,Cash
+51892,2025-07-25,1218,Shaki,Electronics,Keyboard,2,68.32,0.05,Card
+51893,2025-10-11,1264,Baku,Food,Coffee Beans,5,26.05,0.0,Online
+51894,2025-11-06,1371,Ganja,Books,ML Handbook,3,71.67,0.05,Card
+51895,2025-06-28,1130,Ganja,Food,Chocolate Box,5,18.97,0.2,Card
+51896,2025-03-17,1006,Sumgait,Home,Coffee Mug,1,14.86,0.1,Online
+51897,2025-03-20,1358,Sumgait,Books,Python Basics,5,40.53,0.2,Online
+51898,2025-03-24,1090,Sumgait,Home,Backpack,2,73.58,0.0,Card
+51899,2025-05-17,1192,Sumgait,Food,Chocolate Box,3,17.72,0.2,Cash
+51900,2025-10-20,1325,Baku,Electronics,Keyboard,5,58.81,0.0,Card
+51901,2025-02-27,1104,Shaki,Home,Office Chair,4,281.26,0.2,Cash
+51902,2025-10-22,1124,Shaki,Electronics,Headphones,4,86.82,0.05,Online
+51903,2025-08-23,1088,Sumgait,Home,Desk Lamp,2,48.55,0.0,Card
+51904,2025-03-31,1240,Baku,Books,ML Handbook,2,68.37,0.0,Cash
+51905,2025-04-24,1268,Baku,Home,Office Chair,2,277.3,0.0,Online
+51906,2025-12-17,1156,Lankaran,Food,Chocolate Box,4,17.81,0.1,Online
+51907,2025-07-28,1165,Baku,Home,Backpack,4,76.9,0.0,Online
+51908,2025-04-02,1087,Baku,Home,Desk Lamp,4,48.55,0.2,Cash
+51909,2025-07-09,1289,Sumgait,Home,Office Chair,1,269.91,0.0,Card
+51910,2025-08-01,1245,Lankaran,Books,ML Handbook,4,69.19,0.0,Card
+51911,2025-07-06,1328,Sumgait,Books,Notebook,3,6.38,0.2,Card
+51912,2025-12-09,1312,Baku,Food,Chocolate Box,3,17.29,0.0,Online
+51913,2025-02-15,1157,Baku,Home,Backpack,5,77.05,0.05,Card
+51914,2025-02-25,1368,Sumgait,Electronics,Keyboard,2,63.46,0.05,Cash
+51915,2025-06-19,1299,Ganja,Food,Coffee Beans,3,28.18,0.15,Cash
+51916,2025-07-26,1309,Baku,Books,Python Basics,3,36.26,0.05,Card
+51917,2025-07-28,1198,Baku,Books,Statistics 101,4,43.89,0.0,Online
+51918,2025-01-03,1023,Baku,Electronics,Monitor,1,393.83,0.0,Cash
+51919,2025-12-29,1259,Baku,Food,Coffee Beans,4,28.58,0.0,Card
+51920,2025-07-13,1382,Baku,Food,Coffee Beans,1,29.19,0.1,Online
+51921,2025-04-10,1304,Baku,Electronics,USB Cable,1,12.47,0.0,Online
+51922,2025-06-30,1180,Baku,Books,ML Handbook,2,65.71,0.05,Card
+51923,2025-04-21,1108,Baku,Home,Backpack,1,77.42,0.0,Cash
+51924,2025-12-10,1328,Ganja,Home,Office Chair,2,280.89,0.0,Online
+51925,2025-03-27,1335,Ganja,Food,Tea Pack,2,8.97,0.15,Cash
+51926,2025-04-02,1337,Baku,Food,Tea Pack,4,8.42,0.2,Online
+51927,2025-11-09,1331,Baku,Books,ML Handbook,2,74.14,0.2,Online
+51928,2025-06-12,1117,Baku,Electronics,Mouse,5,34.33,0.15,Online
+51929,2025-06-04,1293,Shaki,Food,Chocolate Box,1,18.45,0.05,Online
+51930,2025-02-07,1254,Ganja,Home,Backpack,2,83.02,0.0,Online
+51931,2025-03-01,1105,Ganja,Home,Coffee Mug,3,13.24,0.05,Card
+51932,2025-10-26,1353,Baku,Books,ML Handbook,3,71.82,0.15,Cash
+51933,2025-02-27,1364,Baku,Electronics,USB Cable,2,11.85,0.0,Online
+51934,2025-01-22,1060,Sumgait,Home,Office Chair,4,280.52,0.05,Online
+51935,2025-03-27,1124,Shaki,Electronics,USB Cable,2,12.09,0.1,Online
+51936,2025-09-23,1074,Baku,Food,Coffee Beans,5,28.39,0.0,Card
+51937,2025-03-27,1314,Baku,Electronics,USB Cable,5,11.44,0.0,Card
+51938,2025-11-17,1045,Sumgait,Electronics,Mouse,4,31.59,0.0,Card
+51939,2025-03-26,1377,Baku,Food,Coffee Beans,4,24.38,0.2,Card
+51940,2025-05-12,1325,Baku,Home,Desk Lamp,5,50.84,0.1,Card
+51941,2025-07-17,1374,Ganja,Books,Python Basics,2,34.27,0.1,Card
+51942,2025-10-27,1372,Baku,Electronics,Mouse,2,35.77,0.1,Card
+51943,2025-01-15,1178,Sumgait,Electronics,Mouse,1,36.46,0.0,Card
+51944,2025-12-13,1320,Baku,Food,Chocolate Box,1,17.69,0.15,Cash
+51945,2025-07-02,1080,Baku,Home,Backpack,3,80.91,0.1,Online
+51946,2025-08-19,1080,Lankaran,Home,Office Chair,3,275.67,0.05,Online
+51947,2025-11-28,1284,Ganja,Books,Notebook,4,6.16,0.0,Card
+51948,2025-03-07,1276,Ganja,Books,Python Basics,4,38.25,0.2,Cash
+51949,2025-06-17,1135,Baku,Electronics,Headphones,3,87.5,0.2,Cash
+51950,2025-06-05,1026,Baku,Food,Coffee Beans,5,26.27,0.15,Cash
+51951,2025-10-02,1260,Ganja,Food,Tea Pack,3,9.78,0.0,Card
+51952,2025-12-27,1318,Baku,Electronics,Keyboard,3,58.95,0.1,Online
+51953,2025-12-03,1378,Baku,Books,Python Basics,2,39.67,0.1,Cash
+51954,2025-07-31,1369,Lankaran,Books,Python Basics,4,36.76,0.2,Cash
+51955,2025-04-30,1071,Shaki,Electronics,Mouse,5,33.13,0.0,Cash
+51956,2025-01-13,1334,Baku,Electronics,Monitor,1,414.05,0.05,Card
+51957,2025-02-13,1238,Baku,Books,Notebook,3,5.86,0.05,Card
+51958,2025-01-05,1124,Shaki,Books,ML Handbook,5,77.22,0.0,Online
+51959,2025-11-18,1038,Shaki,Books,Python Basics,4,35.3,0.15,Online
+51960,2025-06-15,1249,Baku,Electronics,Keyboard,1,71.08,0.0,Card
+51961,2025-01-05,1346,Lankaran,Home,Coffee Mug,5,15.14,0.2,Cash
+51962,2025-12-04,1251,Baku,Electronics,USB Cable,1,11.84,0.15,Cash
+51963,2025-01-30,1194,Ganja,Food,Tea Pack,5,9.37,0.0,Card
+51964,2025-08-23,1304,Baku,Electronics,Keyboard,3,62.84,0.15,Cash
+51965,2025-09-10,1176,Lankaran,Books,Python Basics,4,35.87,0.15,Cash
+51966,2025-03-12,1162,Baku,Electronics,Monitor,4,401.54,0.15,Online
+51967,2025-03-31,1349,Baku,Food,Chocolate Box,5,17.56,0.1,Cash
+51968,2025-01-01,1003,Sumgait,Electronics,Headphones,1,81.6,0.2,Online
+51969,2025-08-25,1164,Baku,Home,Coffee Mug,1,14.19,0.2,Card
+51970,2025-03-20,1317,Baku,Food,Chocolate Box,3,16.65,0.15,Cash
+51971,2025-09-19,1273,Sumgait,Electronics,Keyboard,1,59.08,0.2,Online
+51972,2025-09-12,1357,Sumgait,Electronics,Monitor,2,395.96,0.2,Card
+51973,2025-03-21,1243,Baku,Electronics,Monitor,4,435.55,0.1,Cash
+51974,2025-10-17,1012,Baku,Home,Backpack,5,80.13,0.0,Card
+51975,2025-02-13,1106,Ganja,Electronics,Monitor,2,433.95,0.0,Cash
+51976,2025-04-03,1019,Ganja,Home,Office Chair,4,240.79,0.1,Card
+51977,2025-03-27,1129,Baku,Food,Tea Pack,3,8.16,0.0,Card
+51978,2025-06-14,1187,Baku,Home,Coffee Mug,5,13.92,0.15,Cash
+51979,2025-09-13,1109,Baku,Food,Chocolate Box,2,16.81,0.1,Online
+51980,2025-02-04,9004,Sumgait,Electronics,Monitor,4,452.23,0.0,Card
+51981,2025-03-29,9010,Baku,Home,Backpack,3,85.48,0.05,Card
+51982,2025-06-28,1360,Ganja,Food,Tea Pack,5,9.31,0.1,Card
+51983,2025-11-07,1365,Shaki,Home,Backpack,1,81.3,0.2,Cash
+51984,2025-08-10,1115,Baku,Books,Python Basics,4,34.88,0.0,Card
+51985,2025-07-29,1077,Sumgait,Electronics,Monitor,1,430.73,0.2,Online
+51986,2025-03-21,1255,Baku,Food,Tea Pack,1,8.27,0.15,Card
+51987,2025-02-14,1243,Baku,Food,Coffee Beans,3,29.45,0.2,Online
+51988,2025-12-23,1363,Lankaran,Home,Office Chair,4,237.37,0.2,Cash
+51989,2025-04-16,1035,Baku,Electronics,Mouse,5,31.87,0.0,Card
+51990,2025-08-13,1273,Baku,Home,Coffee Mug,4,14.95,0.05,Card
+51991,2025-09-12,1368,Shaki,Books,Python Basics,1,39.74,0.15,Cash
+51992,2025-02-22,1032,Shaki,Home,Desk Lamp,2,52.6,0.1,Card
+51993,2025-02-23,1192,Baku,Electronics,Keyboard,2,59.47,0.1,Card
+51994,2025-10-11,1129,Baku,Electronics,USB Cable,2,12.38,0.05,Card
+51995,2025-02-21,1113,Ganja,Home,Backpack,1,85.74,0.05,Online
+51996,2025-12-01,1103,Ganja,Home,Desk Lamp,1,45.1,0.2,Cash
+51997,2025-12-05,1285,Lankaran,Home,Office Chair,2,282.17,0.05,Online
+51998,2025-03-25,1105,Sumgait,Home,Backpack,3,86.52,0.15,Card
+51999,2025-12-24,1114,Sumgait,Electronics,Headphones,2,86.5,0.0,Online
+52000,2025-02-22,1072,Baku,Books,ML Handbook,4,78.94,0.0,Online
+52001,2025-08-24,1301,Ganja,Electronics,Monitor,1,417.27,0.1,Card
+52002,2025-11-02,1272,Baku,Electronics,USB Cable,5,12.35,0.2,Cash
+52003,2025-06-08,1348,Ganja,Electronics,Monitor,1,432.78,0.15,Online
+52004,2025-12-03,1030,Sumgait,Electronics,Keyboard,2,70.11,0.2,Cash
+52005,2025-11-01,1173,Ganja,Electronics,Monitor,5,387.36,0.0,Online
+52006,2025-05-08,1323,Ganja,Electronics,Keyboard,2,64.65,0.1,Cash
+52007,2025-08-24,1191,Baku,Electronics,Monitor,5,387.55,0.15,Card
+52008,2025-03-13,1157,Baku,Books,ML Handbook,3,78.52,0.0,Cash
+52009,2025-12-25,1051,Ganja,Home,Desk Lamp,3,50.76,0.2,Online
+52010,2025-05-24,1149,Baku,Home,Office Chair,5,264.35,0.0,Online
+52011,2025-06-26,1034,Sumgait,Food,Chocolate Box,2,19.0,0.0,Online
+52012,2025-10-31,1363,Baku,Electronics,Monitor,3,459.6,0.0,Cash
+52013,2025-08-10,1079,Baku,Electronics,Monitor,5,406.94,0.0,Cash
+52014,2025-03-07,1345,Lankaran,Home,Backpack,4,74.02,0.0,Card
+52015,2025-12-20,1293,Baku,Books,ML Handbook,4,77.44,0.0,Card
+52016,2025-08-12,1022,Sumgait,Home,Backpack,1,79.51,0.0,Online
+52017,2025-05-10,1295,Baku,Books,Python Basics,5,39.83,0.0,Cash
+52018,2025-09-30,1319,Baku,Electronics,Headphones,3,94.11,0.05,Cash
+52019,2025-04-20,1216,Shaki,Home,Coffee Mug,5,13.6,0.15,Card
+52020,2025-11-23,1240,Baku,Food,Chocolate Box,1,17.51,0.1,Online
+52021,2025-01-22,1109,Lankaran,Home,Backpack,3,77.78,0.0,Card
+52022,2025-07-24,1144,Baku,Books,Python Basics,2,40.31,0.15,Card
+52023,2025-10-08,1127,Baku,Electronics,Headphones,5,88.22,0.1,Card
+52024,2025-02-01,1100,Baku,Home,Backpack,4,85.6,0.2,Cash
+52025,2025-09-09,1229,Sumgait,Home,Desk Lamp,3,47.19,0.0,Online
+52026,2025-07-01,1167,Sumgait,Food,Tea Pack,3,9.5,0.05,Online
+52027,2025-08-30,1257,Baku,Books,Notebook,3,6.39,0.0,Cash
+52028,2025-09-05,1254,Baku,Electronics,Headphones,2,90.9,0.0,Cash
+52029,2025-10-18,1228,Baku,Electronics,Monitor,5,400.45,0.2,Online
+52030,2025-02-05,1163,Sumgait,Electronics,Headphones,3,96.88,0.0,Card
+52031,2025-06-26,1231,Baku,Electronics,Mouse,2,34.86,0.2,Online
+52032,2025-02-05,1149,Lankaran,Home,Desk Lamp,3,47.27,0.15,Online
+52033,2025-06-06,1354,Baku,Electronics,Mouse,1,33.8,0.1,Cash
+52034,2025-01-24,1170,Baku,Electronics,Keyboard,3,66.51,0.1,Card
+52035,2025-12-29,1174,Baku,Electronics,Headphones,3,90.74,0.0,Online
+52036,2025-04-11,1171,Ganja,Home,Backpack,5,80.81,0.0,Card
+52037,2025-08-15,1094,Ganja,Books,Python Basics,1,35.35,0.0,Card
+52038,2025-06-10,1274,Baku,Electronics,Mouse,1,33.59,0.1,Online
+52039,2025-12-22,1228,Baku,Food,Coffee Beans,1,29.28,0.1,Card
+52040,2025-10-07,1106,Sumgait,Electronics,Monitor,1,385.13,0.0,Online
+52041,2025-01-08,1222,Sumgait,Home,Desk Lamp,3,47.59,0.15,Online
+52042,2025-03-04,1153,Baku,Books,ML Handbook,5,77.39,0.0,Card
+52043,2025-05-02,1238,Sumgait,Electronics,Headphones,5,81.71,0.0,Card
+52044,2025-08-23,1282,Baku,Electronics,Monitor,4,413.29,0.2,Card
+52045,2025-02-19,1243,Baku,Books,ML Handbook,3,68.01,0.0,Online
+52046,2025-10-26,1252,Baku,Electronics,Mouse,3,36.89,0.0,Card
+52047,2025-01-02,1266,Baku,Electronics,Keyboard,4,64.45,0.15,Card
+52048,2025-03-14,1259,Baku,Electronics,Headphones,5,96.16,0.05,Cash
+52049,2025-10-03,1308,Baku,Electronics,Headphones,1,96.41,0.05,Cash
+52050,2025-10-18,1037,Baku,Electronics,Keyboard,3,64.83,0.0,Card
+52051,2025-07-23,1279,Baku,Home,Backpack,1,82.58,0.0,Card
+52052,2025-04-28,1189,Baku,Electronics,Monitor,5,397.74,0.0,Card
+52053,2025-05-03,1213,Sumgait,Food,Tea Pack,5,8.73,0.15,Online
+52054,2025-09-28,1197,Baku,Food,Tea Pack,4,9.61,0.15,Online
+52055,2025-09-28,1224,Lankaran,Books,Python Basics,3,34.39,0.1,Online
+52056,2025-08-23,1319,Sumgait,Food,Chocolate Box,5,19.3,0.0,Card
+52057,2025-08-28,1360,Baku,Home,Office Chair,3,252.04,0.0,Online
+52058,2025-07-31,9007,Baku,Food,Tea Pack,1,,0.0,Card
+52059,2025-08-09,1319,Baku,Electronics,Keyboard,5,62.56,0.0,Online
+52060,2025-06-11,1313,Baku,Books,Statistics 101,1,47.83,0.0,Card
+52061,2025-10-18,1151,Lankaran,Food,Chocolate Box,3,17.45,0.0,Online
+52062,2025-10-04,1109,Sumgait,Food,Chocolate Box,4,18.75,0.0,Card
+52063,2025-04-28,1233,Lankaran,Home,Office Chair,5,243.26,0.05,Card
+52064,2025-01-04,1292,Baku,Home,Desk Lamp,5,46.96,0.2,Card
+52065,2025-02-12,1040,Baku,Home,Backpack,1,85.18,0.1,Card
+52066,2025-08-29,1378,Sumgait,Electronics,Keyboard,5,69.5,0.2,Cash
+52067,2025-09-27,1344,Sumgait,Food,Coffee Beans,2,29.05,0.15,Card
+52068,2025-12-23,1271,Baku,Electronics,Mouse,3,35.02,0.0,Online
+52069,2025-06-21,1020,Baku,Home,Coffee Mug,4,15.09,0.0,Card
+52070,2025-07-28,1189,Ganja,Home,Desk Lamp,4,50.07,0.15,Card
+52071,2025-07-19,1216,BAKU ,Books,ML Handbook,2,69.38,0.15,Online
+52072,2025-10-08,1047,Baku,Electronics,Keyboard,1,62.67,0.0,Card
+52073,2025-07-23,1227,Shaki,Home,Coffee Mug,5,14.3,0.1,Online
+52074,2025-08-19,1096,Sumgait,Electronics,Keyboard,2,58.82,0.1,Cash
+52075,2025-12-20,1094,Baku,Books,Statistics 101,5,42.36,0.15,Card
+52076,2025-11-30,1211,Baku,Food,Coffee Beans,1,24.65,0.15,Card
+52077,2025-04-28,1108,Ganja,Books,Notebook,2,6.36,0.0,Card
+52078,2025-11-03,1289,Baku,Books,Statistics 101,1,44.29,0.0,Card
+52079,2025-09-25,1198,Ganja,Home,Backpack,2,71.99,0.05,Card
+52080,2025-05-31,1247,Shaki,Home,Office Chair,3,236.41,0.0,Card
+52081,2025-02-22,1376,Shaki,Electronics,Mouse,2,38.13,0.0,Card
+52082,2025-11-02,1367,Ganja,Food,Tea Pack,2,9.54,0.0,Card
+52083,2025-03-13,1059,Baku,Home,Office Chair,5,272.55,0.0,Card
+52084,2025-03-13,1093,Ganja,Books,Statistics 101,1,41.48,0.0,Card
+52084,2025-03-13,1093,Ganja,Books,Statistics 101,1,41.48,0.0,Card
+52085,2025-09-13,1151,Sumgait,Home,Coffee Mug,5,15.1,0.0,Card
+52086,2025-07-25,1082,Baku,Electronics,Headphones,2,94.38,0.1,Cash
+52087,2025-07-26,1184,Baku,Food,Chocolate Box,5,17.0,0.15,Card
+52088,2025-04-30,1314,Baku,Electronics,Keyboard,2,66.21,0.15,Online
+52089,2025-06-13,1060,Ganja,Electronics,Monitor,2,409.14,0.0,Cash
+52090,2025-03-21,9009,Ganja,Home,Office Chair,4,278.7,0.05,Online
+52091,2025-03-27,1095,Ganja,Home,Office Chair,1,248.27,0.1,Card
+52092,2025-10-10,1215,Baku,Books,Statistics 101,1,42.16,0.05,Cash
+52093,2025-06-06,1215,Baku,Books,ML Handbook,4,75.53,0.0,Card
+52094,2025-08-28,1291,Baku,Home,Office Chair,5,260.32,0.2,Online
+52095,2025-04-02,1247,Sumgait,Home,Desk Lamp,1,49.0,0.0,Online
+52096,2025-12-16,1189,Shaki,Electronics,Keyboard,5,69.01,0.2,Cash
+52097,2025-03-28,1298,Baku,Electronics,Keyboard,5,61.63,0.2,Card
+52098,2025-09-17,1079,Baku,Electronics,Mouse,1,32.69,0.0,Online
+52099,2025-07-26,1104,Baku,Books,Statistics 101,3,43.78,0.0,Card
+52100,2025-02-07,9002,Sumgait,Electronics,Headphones,2,81.29,0.0,Cash
+52101,2025-04-11,1073,sumgait,Food,Chocolate Box,4,19.72,0.2,Online
+52102,2025-12-12,1116,Baku,Electronics,Monitor,5,391.88,0.05,Card
+52103,2025-06-18,1161,Sumgait,Home,Backpack,5,82.56,0.0,Cash
+52104,2025-03-10,1206,Baku,Food,Chocolate Box,1,16.48,0.0,Card
+52105,2025-08-04,1320,Baku,Electronics,USB Cable,2,12.41,0.0,Card
+52106,2025-08-21,1041,Ganja,Home,Coffee Mug,2,15.03,0.05,Online
+52107,2025-10-14,1215,Sumgait,Books,Statistics 101,2,44.59,0.0,Card
+52108,2025-08-10,1184,Baku,Home,Office Chair,2,282.14,0.2,Card
+52109,2025-04-24,1229,Baku,Electronics,Keyboard,3,67.38,0.15,Card
+52110,2025-03-26,1377,Ganja,Books,Python Basics,1,35.76,0.0,Cash
+52111,2025-01-27,9002,Baku,Electronics,USB Cable,4,12.04,0.0,Online
+52112,2025-06-05,1106,Baku,Books,Python Basics,3,35.43,0.15,Online
+52113,2025-02-02,1038,Baku,Home,Coffee Mug,5,13.46,0.0,Cash
+52114,2025-11-03,1310,Ganja,Electronics,USB Cable,3,12.92,0.0,Online
+52114,2025-11-03,1310,Ganja,Electronics,USB Cable,3,12.92,0.0,Online
+52115,2025-09-13,1224,Baku,Home,Coffee Mug,3,15.05,0.0,Card
+52116,2025-04-30,1340,Baku,Food,Coffee Beans,4,29.45,0.1,Card
+52117,2025-11-06,1109,Baku,Food,Tea Pack,2,9.6,0.2,Card
+52118,2025-03-23,1138,Ganja,Books,Python Basics,2,35.14,0.1,Card
+52119,2025-11-04,1220,Baku,Food,Coffee Beans,2,28.74,0.2,Card
+52120,2025-04-08,1234,Baku,Food,Chocolate Box,2,16.79,0.1,Cash
+52121,2025-07-27,1096,Baku,Food,Chocolate Box,1,16.73,0.0,Online
+52122,2025-10-18,1144,Baku,Home,Desk Lamp,4,44.55,0.15,Online
+52123,2025-02-15,1004,Ganja,Electronics,Mouse,3,35.3,0.0,Card
+52124,2025-05-24,1039,Sumgait,Books,Notebook,5,5.44,0.0,Online
+52125,2025-12-26,1368,Sumgait,Home,Backpack,4,77.13,0.0,Card
+52126,2025-12-15,1377,Baku,Books,Statistics 101,4,48.97,0.0,Card
+52127,2025-12-04,1136,Baku,Food,Chocolate Box,4,19.53,0.05,Card
+52128,2025-08-29,1054,Baku,Electronics,Mouse,5,32.97,0.15,Online
+52129,2025-08-12,1142,Baku,Electronics,USB Cable,3,12.15,0.1,Online
+52130,2025-10-26,1105,Lankaran,Electronics,Headphones,1,80.87,0.0,Card
+52131,2025-07-20,1159,Ganja,Electronics,Headphones,3,89.44,0.2,Cash
+52132,2025-10-20,1169,Baku,Electronics,USB Cable,1,11.03,0.0,Cash
+52133,2025-01-20,1040,SUMGAIT ,Electronics,Keyboard,2,66.4,0.0,Card
+52134,2025-09-16,1294,Lankaran,Food,Coffee Beans,1,26.54,0.0,Cash
+52135,2025-02-23,1120,Baku,Home,Office Chair,-1,264.86,0.0,Online
+52136,2025-12-30,1335,Sumgait,Books,Python Basics,1,41.25,0.05,Card
+52137,2025-12-25,1034,Ganja,Electronics,Monitor,5,409.48,0.2,Card
+52138,2025-07-28,1051,Baku,Electronics,Keyboard,3,68.26,0.1,Cash
+52139,2025-02-04,1051,Ganja,Books,Python Basics,4,37.54,0.1,Online
+52140,2025-04-15,1067,Shaki,Books,Statistics 101,5,41.36,0.2,Online
+52141,2025-08-04,1206,Baku,Electronics,USB Cable,1,13.04,0.1,Card
+52142,2025-03-25,1154,Sumgait,Books,ML Handbook,3,67.9,0.0,Card
+52143,2025-08-20,1278,Ganja,Home,Coffee Mug,4,14.28,0.0,Cash
+52144,2025-07-29,1247,Baku,Home,Office Chair,5,236.9,0.1,Card
+52145,2025-01-19,1242,Lankaran,Food,Chocolate Box,3,19.16,0.05,Online
+52146,2025-05-13,1141,Baku,Books,ML Handbook,1,78.51,0.2,Online
+52147,2025-06-09,1122,Shaki,Books,Statistics 101,2,45.74,0.0,Card
+52148,2025-03-20,1181,Baku,Electronics,Headphones,4,94.36,0.0,Card
+52149,2025-07-07,1055,Sumgait,Electronics,Monitor,1,378.24,0.05,Cash
+52150,2025-08-23,1307,Baku,Books,ML Handbook,1,69.83,0.0,Cash
+52151,2025-08-17,1086,Ganja,Electronics,Monitor,5,424.77,0.0,Card
+52152,2025-07-09,1373,Ganja,Electronics,USB Cable,2,11.16,0.1,Cash
+52153,2025-12-02,1242,Sumgait,Electronics,Mouse,5,32.92,0.2,Card
+52154,2025-11-22,1081,Baku,Electronics,Keyboard,3,68.14,0.0,Cash
+52155,2025-10-11,1247,Sumgait,Books,Python Basics,3,39.04,0.0,Cash
+52156,2025-11-18,1284,Lankaran,Electronics,Mouse,4,36.54,0.0,Card
+52157,2025-02-19,1015,Baku,Books,Python Basics,3,34.23,0.0,Online
+52158,2025-07-02,1102,Ganja,Electronics,Monitor,4,392.23,0.15,Online
+52159,2025-10-27,1126,Baku,Food,Coffee Beans,2,25.52,0.1,Online
+52160,2025-10-10,1095,Ganja,Home,Coffee Mug,5,15.13,0.0,Card
+52161,2025-04-12,1275,Shaki,Home,Coffee Mug,2,13.53,0.0,Online
+52162,2025-08-20,1111,Baku,Electronics,USB Cable,3,11.2,0.1,Card
+52163,2025-11-01,1290,Ganja,Home,Backpack,1,71.55,0.0,Online
+52164,2025-04-13,9002,Baku,Electronics,Mouse,5,33.29,0.0,Card
+52165,2025-09-06,1174,Sumgait,Electronics,USB Cable,4,12.61,0.2,Online
+52166,2025-08-15,1044,Lankaran,Electronics,Keyboard,1,70.66,0.15,Online
+52167,2025-12-24,1040,Ganja,Home,Office Chair,1,250.02,0.2,Card
+52168,2025-06-01,1262,Sumgait,Food,Tea Pack,3,9.19,0.1,Card
+52169,2025-01-15,1191,Ganja,Home,Office Chair,1,234.92,0.2,Online
+52170,2025-12-12,1109,Baku,Home,Office Chair,2,268.4,0.0,Online
+52171,2025-04-03,1213,Baku,Books,Notebook,3,6.4,0.1,Online
+52172,2025-12-18,1203,Baku,Electronics,USB Cable,1,12.13,0.2,Online
+52173,2025-07-23,1031,Baku,Home,Coffee Mug,2,14.54,0.05,Cash
+52174,2025-01-19,1078,Baku,Books,Statistics 101,4,45.35,0.1,Card
+52175,2025-07-05,1026,Sumgait,Electronics,Mouse,4,33.59,0.0,Online
+52176,2025-07-06,1219,Baku,Books,Statistics 101,2,40.55,0.05,Card
+52177,2025-08-22,1379,Baku,Home,Backpack,5,72.97,0.1,Card
+52178,2025-01-27,1093,Ganja,Home,Desk Lamp,5,46.99,0.05,Cash
+52179,2025-08-09,1086,Baku,Books,Python Basics,4,41.8,0.0,Card
+52180,2025-10-14,1013,Lankaran,Books,Statistics 101,4,48.97,0.0,Card
+52181,2025-07-02,1018,Sumgait,Home,Desk Lamp,1,51.98,0.0,Online
+52182,2025-06-06,1216,Sumgait,Books,Statistics 101,5,47.77,0.1,Card
+52183,2025-05-04,1079,Ganja,Electronics,USB Cable,1,11.58,0.1,Online
+52184,2025-10-11,1175,Baku,Electronics,Mouse,3,31.68,0.15,Online
+52185,2025-06-16,1205,Ganja,Electronics,Monitor,4,429.71,0.0,Card
+52186,2025-09-20,1321,Sumgait,Food,Coffee Beans,1,26.12,0.15,Cash
+52187,2025-10-24,1291,Baku,Electronics,USB Cable,1,13.08,0.2,Cash
+52188,2025-08-08,1003,Baku,Books,Notebook,3,6.51,0.0,
+52189,2025-01-09,9008,Shaki,Electronics,Keyboard,4,61.88,0.0,Online
+52190,2025-12-20,1111,Sumgait,Books,ML Handbook,5,66.09,0.0,Online
+52191,2025-04-07,1349,Baku,Books,ML Handbook,5,74.21,0.2,Card
+52192,2025-01-19,1267,Lankaran,Books,ML Handbook,2,68.14,0.05,Card
+52193,2025-11-20,1382,Ganja,Home,Backpack,2,86.76,0.2,Cash
+52194,2025-01-12,9003,Baku,Home,Desk Lamp,3,51.11,0.05,Cash
+52195,2025-06-29,1036,Shaki,Food,Chocolate Box,5,17.45,0.0,Cash
+52196,2025-09-07,1062,Sumgait,Electronics,Monitor,4,393.06,0.05,Card
+52197,2025-01-17,1055,Baku,Books,Python Basics,4,41.41,0.15,Online
+52198,2025-07-27,1015,Baku,Electronics,USB Cable,1,11.83,0.2,Cash
+52199,2025-07-23,1254,Shaki,Electronics,USB Cable,2,12.76,0.0,Card
+52200,2025-11-25,1127,Sumgait,Electronics,Headphones,1,81.65,0.0,Cash
+52201,2025-01-29,1325,Ganja,Food,Coffee Beans,3,25.2,0.0,Cash
+52202,2025-01-29,1343,Baku,Books,Statistics 101,5,40.52,0.0,Cash
+52203,2025-04-10,1061,Baku,Home,Backpack,5,75.07,0.1,Online
+52204,2025-03-18,1275,Baku,Electronics,Keyboard,1,61.71,0.0,Cash
+52205,2025-09-07,1225,Baku,Electronics,Monitor,2,452.61,0.0,Online
+52206,2025-04-13,1163,Sumgait,Home,Desk Lamp,1,48.65,0.1,Online
+52207,2025-04-14,1317,Ganja,Electronics,Monitor,5,382.44,0.0,Cash
+52208,2025-09-11,1034,Baku,Electronics,Keyboard,4,65.47,0.0,Card
+52209,2025-05-02,1030,Shaki,Food,Coffee Beans,3,25.42,0.0,Online
+52210,2025-04-06,1341,Sumgait,Electronics,Monitor,1,426.63,0.2,Card
+52211,2025-09-20,1383,Baku,Electronics,Headphones,2,88.68,0.1,Cash
+52212,2025-05-05,1114,Baku,Food,Chocolate Box,4,18.58,0.2,Card
+52213,2025-10-01,1041,Shaki,Electronics,Keyboard,5,61.68,0.15,Cash
+52214,2025-05-09,1169, Sumgait,Home,Coffee Mug,3,13.24,0.0,Card
+52215,2025-11-13,1273,Sumgait,Electronics,Mouse,2,32.77,0.2,Online
+52216,2025-08-24,1265,Shaki,Food,Tea Pack,5,9.54,0.0,Cash
+52217,2025-02-22,1363,Sumgait,Books,Notebook,5,5.76,0.0,Card
+52218,2025-03-27,1117,Baku,Food,Chocolate Box,2,16.47,0.0,Card
+52219,2025-01-12,1107,Sumgait,Electronics,USB Cable,5,11.92,0.1,Card
+52220,2025-10-09,1112,Baku,Food,Coffee Beans,4,29.6,0.05,Card
+52221,2025-04-24,1354,Sumgait,Food,Chocolate Box,3,17.73,0.15,Cash
+52222,2025-08-06,1179,Baku,Electronics,Monitor,2,457.65,0.05,Online
+52223,2025-06-27,1012,Baku,Electronics,Headphones,5,88.19,0.05,Card
+52224,2025-06-27,1039,Baku,Home,Backpack,1,72.71,0.1,Card
+52225,2025-05-10,1275,Lankaran,Home,Desk Lamp,2,48.34,0.15,Card
+52226,2025-08-25,1011,Baku,Electronics,Headphones,2,97.45,0.0,Card
+52227,2025-08-03,1121,Baku,Food,Tea Pack,3,8.83,0.0,Online
+52228,2025-06-22,1028,Baku,Home,Coffee Mug,2,14.31,0.0,Card
+52229,2025-08-02,1344,Lankaran,Home,Office Chair,4,261.59,0.15,Online
+52230,2025-01-09,1315,Baku,Food,Tea Pack,3,9.89,0.15,Online
+52231,2025-09-02,1377,Baku,Electronics,USB Cable,5,12.28,0.0,Online
+52232,2025-04-20,1285,Baku,Food,Tea Pack,2,8.15,0.1,Card
+52233,2025-08-20,1162,Sumgait,Electronics,USB Cable,1,11.32,0.2,Card
+52234,2025-07-21,1144,baku,Food,Chocolate Box,2,19.78,0.15,Card
+52235,2025-01-06,1079,Baku,Electronics,Monitor,4,397.29,0.0,Card
+52236,2025-06-27,1236,Sumgait,Books,ML Handbook,3,68.46,0.0,Online
+52237,2025-08-29,1072,Baku,Food,Chocolate Box,3,16.71,0.1,Card
+52238,2025-08-10,1292,Baku,Electronics,Keyboard,5,70.64,0.2,Card
+52239,2025-04-05,1027,Lankaran,Books,Notebook,5,6.22,0.15,Cash
+52240,2025-12-07,1225,Sumgait,Electronics,Headphones,5,88.45,0.2,Card
+52241,2025-07-10,1236,Sumgait,Electronics,Headphones,4,83.22,0.2,Card
+52242,2025-12-28,1066,Baku,Electronics,USB Cable,4,12.18,0.0,Card
+52243,2025-08-07,1118,Baku,Electronics,Mouse,3,33.66,0.05,Online
+52244,2025-07-14,1213,Baku,Books,Statistics 101,5,46.22,0.0,Online
+52245,2025-07-08,1083,Baku,Books,Python Basics,3,39.24,0.1,Cash
+52246,2025-08-22,1227,Baku,Books,ML Handbook,3,72.27,0.1,Online
+52247,2025-11-17,1173,Shaki,Books,ML Handbook,2,68.29,0.2,Online
+52248,2025-11-08,1256,Baku,Electronics,USB Cable,1,13.16,0.1,Online
+52249,2025-02-22,1044,Shaki,Books,Python Basics,1,40.89,0.05,Online
+52250,2025-04-07,1299,Baku,Electronics,Mouse,2,32.0,0.05,Online
+52251,2025-10-05,1278,Baku,Electronics,Keyboard,2,60.81,0.0,Card
+52252,2025-02-01,1205,Sumgait,Home,Office Chair,5,238.16,0.1,Online
+52253,2025-07-27,1376,Baku,Electronics,USB Cable,2,11.22,0.1,Online
+52254,2025-12-24,1083,Baku,Home,Coffee Mug,5,14.44,0.0,Card
+52255,2025-12-15,1370,Ganja,Electronics,Keyboard,1,71.29,0.0,Online
+52255,2025-12-15,1370,Ganja,Electronics,Keyboard,1,71.29,0.0,Online
+52256,2025-06-21,1290,Ganja,Electronics,USB Cable,4,11.91,0.0,Card
+52257,2025-07-09,1135,Baku,Books,ML Handbook,4,74.14,0.0,Card
+52258,2025-02-28,1324,Baku,Books,Notebook,5,5.89,0.1,Online
+52259,2025-01-28,1164,Lankaran,Books,Python Basics,5,38.15,0.15,Card
+52260,2025-12-16,1335,Sumgait,Food,Tea Pack,4,,0.1,Card
+52261,2025-08-28,1278,Ganja,Food,Chocolate Box,1,,0.0,Online
+52262,2025-03-15,1380,Baku,Home,Desk Lamp,4,47.97,0.0,Cash
+52263,2025-02-06,1038,Baku,Electronics,Mouse,5,38.02,0.1,Online
+52264,2025-05-01,1339,Lankaran,Home,Backpack,1,79.01,0.0,Cash
+52265,2025-02-17,1127,Baku,Home,Desk Lamp,2,43.58,0.1,Card
+52266,2025-12-31,1070,Baku,Home,Coffee Mug,2,13.98,0.1,Online
+52267,2025-07-14,1160,Sumgait,Home,Office Chair,2,261.13,0.0,Online
+52268,2025-04-25,1141,Baku,Electronics,USB Cable,5,11.56,0.1,Card
+52269,2025-06-08,1161,Baku,Books,Python Basics,2,39.08,0.0,Online
+52270,2025-08-24,1053,Baku,Home,Office Chair,5,249.66,0.0,Card
+52271,2025-04-06,1131,Lankaran,Food,Tea Pack,1,8.93,0.0,Card
+52272,2025-05-16,1049,Baku,Electronics,Monitor,4,448.92,0.0,Card
+52273,2025-01-09,1029,Baku,Food,Chocolate Box,2,18.3,0.0,Cash
+52274,2025-11-24,1375,Sumgait,Books,ML Handbook,2,72.84,0.0,Card
+52275,2025-01-04,1154,Sumgait,Electronics,Mouse,1,32.58,0.05,Online
+52276,2025-12-13,1197,Ganja,Home,Office Chair,3,258.93,0.0,Card
+52277,2025-06-01,9005,Sumgait,Electronics,Monitor,5,418.44,0.1,Online
+52278,2025-04-30,1142,Baku,Electronics,USB Cable,1,10.85,0.0,Card
+52279,2025-09-16,1358,Baku,Home,Backpack,1,78.37,0.1,Online
+52280,2025-05-19,1307,Lankaran,Books,ML Handbook,2,68.06,0.0,Card
+52281,2025-12-19,1179,Baku,Home,Backpack,1,75.55,0.0,Online
+52282,2025-03-16,1375,Baku,Home,Coffee Mug,3,14.6,0.0,Online
+52283,2025-10-06,1134,Baku,Food,Chocolate Box,3,16.73,0.2,Card
+52284,2025-10-05,1079,Shaki,Electronics,Monitor,4,408.2,0.2,
+52285,2025-08-07,1085,Shaki,Home,Office Chair,5,274.72,0.05,Online
+52286,2025-09-28,1135,Sumgait,Books,Python Basics,2,40.46,0.0,Card
+52287,2025-05-17,1375,Ganja,Food,Coffee Beans,3,27.02,0.2,Card
+52288,2025-01-17,1198,Ganja,Books,Notebook,3,5.53,0.0,Online
+52289,2025-02-20,9005,Baku,Home,Office Chair,2,242.95,0.15,Card
+52290,2025-06-12,1366,Baku,Home,Coffee Mug,4,13.2,0.15,Card
+52291,2025-08-07,1066,Baku,Electronics,Mouse,4,32.35,0.15,Cash
+52292,2025-07-16,1034,Ganja,Books,Python Basics,3,40.67,0.05,Online
+52293,2025-09-04,1191,Baku,Electronics,Headphones,5,81.7,0.0,Card
+52294,2025-07-29,1273,Sumgait,Electronics,USB Cable,1,12.96,0.0,Card
+52295,2025-08-24,1349,Baku,Books,Statistics 101,2,49.36,0.0,Card
+52296,2025-11-23,1150,Baku,Electronics,Mouse,5,33.65,0.2,Card
+52297,2025-07-25,1091,Ganja,Books,Statistics 101,2,49.22,0.15,Online
+52298,2025-03-19,1055,Baku,Electronics,Monitor,3,379.21,0.0,Card
+52299,2025-12-24,1201,Shaki,Electronics,Monitor,3,391.34,0.1,Cash
+52300,2025-01-20,1248,Sumgait,Food,Coffee Beans,4,28.1,0.05,Online
+52301,2025-04-18,1021,Baku,Electronics,Headphones,2,80.81,0.05,Online
+52302,2025-01-05,1044,Shaki,Food,Coffee Beans,5,24.46,0.0,Online
+52303,2025-11-03,1200,Lankaran,Home,Coffee Mug,4,13.42,0.1,Card
+52304,2025-05-17,1237,Baku,Books,Statistics 101,2,48.11,0.05,Card
+52305,2025-10-01,1051,Baku,Electronics,Monitor,5,387.14,0.1,Online
+52306,2025-01-10,1081,Baku,Electronics,Keyboard,5,62.96,0.0,Cash
+52307,2025-04-11,1326,Ganja,Books,Python Basics,4,38.93,0.2,Online
+52308,2025-06-18,1031,Ganja,Home,Desk Lamp,4,43.26,0.1,Card
+52309,2025-03-18,1044,Baku,Books,ML Handbook,4,67.08,0.0,Card
+52310,2025-07-24,1033,Shaki,Electronics,USB Cable,3,12.74,0.0,Card
+52311,2025-12-05,1144,Baku,Books,Python Basics,1,39.07,0.1,Card
+52312,2025-04-16,1321,Shaki,Home,Backpack,5,75.76,0.1,Online
+52313,2025-11-11,1035,Sumgait,Books,Notebook,1,5.65,0.0,Cash
+52314,2025-02-01,1295,Baku,Books,Python Basics,5,38.08,0.0,Card
+52315,2025-07-10,1257,Baku,Home,Coffee Mug,4,15.27,0.05,Online
+52316,2025-05-15,1379,Lankaran,Electronics,Keyboard,3,69.12,0.15,Online
+52317,2025-03-09,1108,Ganja,Books,Statistics 101,3,46.1,0.0,Card
+52318,2025-12-15,1025,Baku,Home,Backpack,2,82.55,0.1,Online
+52319,2025-02-02,1060,Lankaran,Books,Python Basics,5,35.54,0.0,Card
+52320,2025-12-08,1315,Baku,Home,Desk Lamp,2,44.17,0.2,Card
+52321,2025-05-08,1134,Baku,Books,ML Handbook,3,72.59,0.1,Card
+52322,2025-06-18,1237,Baku,Books,Notebook,3,5.58,0.2,Card
+52323,2025-02-23,1148,BAKU ,Home,Coffee Mug,1,13.7,0.1,Card
+52324,2025-06-07,1257,Baku,Home,Coffee Mug,5,15.05,0.1,Card
+52325,2025-04-14,1259,baku,Books,Notebook,3,6.53,0.0,Online
+52326,2025-11-05,1345,Sumgait,Food,Chocolate Box,5,18.53,0.0,Cash
+52327,2025-12-02,1231,Baku,Electronics,USB Cable,2,12.35,0.2,Cash
+52328,2025-07-08,1124,Ganja,Electronics,Mouse,2,35.73,0.0,Card
+52329,2025-12-10,1183,Lankaran,Books,Statistics 101,4,47.33,0.2,Card
+52330,2025-12-04,1042,Baku,Electronics,Monitor,5,435.59,0.2,Card
+52331,2025-08-06,1369,SHAKI ,Food,Coffee Beans,3,26.96,0.0,Online
+52332,2025-06-08,1241,Baku,Home,Backpack,3,80.76,0.0,Card
+52333,2025-08-31,1205,Ganja,Electronics,USB Cable,3,10.87,0.0,Online
+52334,2025-08-24,1235,Baku,Electronics,Mouse,3,35.63,0.15,Cash
+52335,2025-04-07,1173,Baku,Books,ML Handbook,1,71.31,0.05,Card
+52336,2025-09-22,1352,Lankaran,Electronics,USB Cable,1,12.3,0.1,Cash
+52337,2025-08-02,1368,Shaki,Books,Python Basics,5,38.52,0.15,Online
+52338,2025-11-16,1194,Lankaran,Home,Desk Lamp,1,49.55,0.1,Online
+52339,2025-05-12,1359,Baku,Home,Office Chair,2,271.05,0.05,Card
+52340,2025-08-26,1175,Ganja,Home,Coffee Mug,2,12.97,0.0,Online
+52341,2025-12-13,1201,Baku,Books,Notebook,4,6.45,0.0,Card
+52342,2025-04-20,1186,Sumgait,Books,Notebook,4,5.6,0.1,Card
+52343,2025-05-19,1161,Sumgait,Electronics,Keyboard,4,59.19,0.05,Cash
+52344,2025-05-24,1001,Sumgait,Home,Backpack,2,71.48,0.15,Online
+52345,2025-08-17,1036,Baku,Food,Chocolate Box,2,17.91,0.2,Card
+52346,2025-01-22,1241,Shaki,Books,Statistics 101,4,46.58,0.0,Online
+52347,2025-07-17,1023,Ganja,Home,Office Chair,2,249.98,0.0,Cash
+52348,2025-01-14,1298,Baku,Electronics,USB Cable,4,12.08,0.2,Cash
+52349,2025-12-29,1035,Sumgait,Food,Tea Pack,5,8.69,0.0,Card
+52350,2025-01-28,1059,Sumgait,Electronics,Mouse,4,38.48,0.0,Card
+52351,2025-07-06,1005,Baku,Electronics,USB Cable,3,11.44,0.2,Card
+52352,2025-11-23,1361,Sumgait,Books,Notebook,3,5.96,0.05,Card
+52353,2025-11-25,1298,Baku,Home,Office Chair,1,241.23,0.0,Card
+52354,2025-03-02,1213,Sumgait,Electronics,Headphones,4,93.22,0.05,Online
+52355,2025-09-14,1107,Baku,Food,Chocolate Box,3,19.42,0.0,Card
+52356,2025-07-13,1014,Ganja,Electronics,Headphones,4,94.1,0.0,Online
+52357,2025-06-08,1340,Ganja,Electronics,Mouse,3,38.34,0.0,Online
+52358,2025-11-29,1130,Baku,Home,Coffee Mug,2,13.11,0.0,Online
+52359,2025-07-05,1336,Ganja,Food,Chocolate Box,5,16.79,0.0,Card
+52360,2025-03-05,1186,Ganja,Home,Desk Lamp,5,46.2,0.05,Cash
+52361,2025-05-14,1153,Baku,Home,Backpack,3,79.6,0.0,Online
+52362,2025-11-22,1160,Shaki,Food,Tea Pack,1,8.37,0.2,Online
+52363,2025-09-05,1376,Sumgait,Food,Tea Pack,2,8.38,0.0,Card
+52364,2025-06-27,1089,Baku,Books,ML Handbook,1,72.97,0.0,Card
+52365,2025-09-13,1263,Ganja,Electronics,Monitor,5,379.67,0.0,Online
+52366,2025-03-15,1194,Ganja,Home,Coffee Mug,3,12.95,0.0,Online
+52367,2025-05-15,1076,Sumgait,Books,Python Basics,4,39.05,0.05,Card
+52368,2025-03-02,1322,Ganja,Electronics,USB Cable,5,12.79,0.05,Online
+52369,2025-12-07,1263,Baku,Books,Python Basics,2,34.47,0.1,Card
+52370,2025-02-15,1284,Lankaran,Home,Coffee Mug,1,13.34,0.0,Online
+52371,2025-06-20,1019,Ganja,Home,Coffee Mug,2,13.58,0.05,Online
+52372,2025-02-23,1268,Sumgait,Food,Tea Pack,1,8.92,0.2,Card
+52373,2025-04-02,1276,Shaki,Electronics,Monitor,5,450.6,0.0,
+52374,2025-07-06,1377,Ganja,Electronics,Headphones,2,85.22,0.1,Card
+52375,2025-05-31,1366,Baku,Home,Office Chair,4,285.1,0.05,Card
+52376,2025-07-27,1097,Baku,Home,Backpack,5,75.78,0.0,Card
+52377,2025-08-25,9008,Baku,Electronics,Keyboard,3,62.12,0.0,Card
+52378,2025-01-26,1374,Sumgait,Books,Notebook,4,5.66,0.0,Card
+52379,2025-08-21,1370,Lankaran,Books,Notebook,3,5.99,0.0,Card
+52380,2025-09-06,1077,Lankaran,Books,ML Handbook,1,75.15,0.2,Online
+52381,2025-10-18,1124,Baku,Home,Desk Lamp,3,52.49,0.2,Card
+52382,2025-11-10,1305,Baku,Home,Desk Lamp,5,48.03,0.15,Card
+52383,2025-06-17,1231,Baku,Books,Notebook,2,5.48,0.15,Online
+52384,2025-10-28,1231,Baku,Electronics,Mouse,3,38.25,0.1,Card
+52385,2025-03-23,1233,shaki,Electronics,Monitor,2,457.65,0.0,Card
+52386,2025-05-20,1225,Shaki,Home,Office Chair,1,242.52,0.2,Card
+52387,2025-01-05,1364,Ganja,Electronics,USB Cable,1,12.22,0.0,Card
+52388,2025-01-19,1042,Baku,Food,Chocolate Box,3,18.7,0.15,Online
+52389,2025-04-19,1094,Baku,Books,Notebook,5,5.5,0.2,Cash
+52390,2025-12-30,1002,Baku,Books,Statistics 101,3,48.76,0.05,Cash
+52391,2025-01-04,1251,Baku,Home,Backpack,1,82.44,0.0,Online
+52392,2025-03-25,1043,Baku,Electronics,Monitor,4,436.04,0.05,Card
+52393,2025-10-23,1148,Baku,Electronics,Monitor,3,440.48,0.1,Online
+52394,2025-09-23,1163,Sumgait,Electronics,Monitor,2,384.36,0.1,Cash
+52395,2025-09-22,1384,Baku,Electronics,Mouse,2,36.01,0.0,Cash
+52396,2025-04-22,1243,Lankaran,Electronics,USB Cable,1,12.17,0.05,Card
+52397,2025-01-17,1351,Baku,Food,Tea Pack,2,8.38,0.1,Card
+52398,2025-11-23,1162,Lankaran,Food,Tea Pack,1,9.41,0.0,Online
+52399,2025-12-19,1375,Baku,Books,Notebook,3,5.78,0.05,Online
+52400,2025-06-08,1301,Baku,Electronics,Keyboard,4,61.63,0.05,Online
+52401,2025-05-27,1160,Baku,Electronics,Keyboard,3,68.83,0.2,Card
+52402,2025-11-05,1263,Baku,Food,Tea Pack,4,8.23,0.1,Cash
+52403,2025-01-25,1004,Baku,Electronics,Monitor,2,387.43,0.1,Cash
+52404,2025-04-27,1279,Baku,Home,Backpack,1,76.75,0.0,Cash
+52405,2025-01-03,9008,Baku,Food,Chocolate Box,1,17.88,0.1,Card
+52406,2025-05-06,1097,Ganja,Electronics,USB Cable,4,11.56,0.0,Cash
+52407,2025-10-21,1221,Baku,Home,Desk Lamp,2,50.67,0.0,Online
+52408,2025-06-21,1190,Ganja,Electronics,Headphones,3,82.32,0.05,Online
+52409,2025-12-11,1134,Baku,Books,ML Handbook,1,78.21,0.0,Online
+52410,2025-11-25,1232,Ganja,Electronics,Headphones,1,92.17,0.0,Cash
+52411,2025-09-10,1077,Shaki,Home,Office Chair,250,234.54,0.0,Online
+52412,2025-05-26,1102,Baku,Books,Statistics 101,2,42.88,0.15,Cash
+52413,2025-02-02,1348,Lankaran,Books,Statistics 101,5,49.14,0.0,Online
+52414,2025-09-15,1317,Baku,Food,Tea Pack,1,9.74,0.0,Online
+52415,2025-02-12,1084,Baku,Home,Coffee Mug,4,12.65,0.2,Online
+52416,2025-02-08,1294,Baku,Food,Chocolate Box,2,19.24,0.2,Card
+52417,2025-04-14,1149,Baku,Electronics,Mouse,3,37.38,0.0,Card
+52418,2025-12-03,1117,Ganja,Home,Desk Lamp,4,44.63,0.0,Card
+52419,2025-03-11,1231,Baku,Electronics,Mouse,5,36.09,0.0,Card
+52420,2025-01-01,1191,Baku,Electronics,USB Cable,2,12.08,0.0,Cash
+52421,2025-11-27,1232,Baku,Food,Tea Pack,2,,0.1,Online
+52422,2025-03-16,1379,Sumgait,Electronics,Mouse,1,31.82,0.05,Card
+52423,2025-09-14,1109,BAKU ,Home,Backpack,2,82.93,0.05,Card
+52424,2025-09-24,1326,Sumgait,Books,ML Handbook,5,75.41,0.0,Online
+52425,2025-11-12,1368,Sumgait,Books,Statistics 101,5,40.92,0.0,Online
+52426,2025-08-08,1295,Baku,Home,Desk Lamp,5,46.54,0.1,Card
+52427,2025-07-29,1357, Baku,Books,ML Handbook,3,76.35,0.15,Card
+52428,2025-10-06,1015,Baku,Home,Office Chair,3,248.98,0.0,Card
+52429,2025-08-26,1368,Sumgait,Electronics,Monitor,5,458.3,0.15,Card
+52430,2025-08-29,1011,Baku,Electronics,Mouse,3,36.97,0.0,Cash
+52431,2025-04-01,1252,Baku,Books,Python Basics,4,40.96,0.0,Online
+52432,2025-01-08,1138,Baku,Books,Python Basics,3,35.59,0.15,Card
+52433,2025-12-30,1111,Sumgait,Electronics,Headphones,3,87.71,0.05,Card
+52434,2025-01-21,1290,Ganja,Food,Chocolate Box,2,18.73,0.15,Card
+52435,2025-05-11,1114,Ganja,Electronics,USB Cable,2,11.59,0.0,Card
+52436,2025-01-23,1223,Lankaran,Food,Chocolate Box,2,18.85,0.05,Cash
+52437,2025-12-30,1320,Baku,Electronics,Mouse,5,33.12,0.2,Cash
+52438,2025-02-22,1239,Sumgait,Books,ML Handbook,2,67.86,0.2,Card
+52439,2025-08-11,1245,Baku,Home,Backpack,4,82.85,0.1,Cash
+52440,2025-08-10,1222,Baku,Books,ML Handbook,3,67.1,0.0,Online
+52441,2025-04-04,1215,Baku,Electronics,Monitor,5,440.97,0.05,Online
+52442,2025-10-12,1094,Baku,Home,Office Chair,1,247.61,0.0,Online
+52443,2025-01-24,1097,Baku,Electronics,USB Cable,4,11.06,0.2,Cash
+52444,2025-08-24,1102,Baku,Electronics,USB Cable,4,12.69,0.15,Online
+52445,2025-06-03,1233,Baku,Electronics,Headphones,1,84.86,0.1,Cash
+52446,2025-05-17,1330,Baku,Electronics,Keyboard,5,64.99,0.15,Card
+52447,2025-09-01,1160,Shaki,Food,Coffee Beans,4,26.57,0.2,Card
+52448,2025-10-03,1076,Baku,Home,Desk Lamp,1,44.6,0.0,Online
+52449,2025-07-31,1213,Sumgait,Electronics,Monitor,5,393.0,0.2,Card
+52450,2025-08-17,1082,Baku,Electronics,Keyboard,1,68.65,0.05,Card
+52451,2025-06-14,1054,Baku,Books,ML Handbook,5,66.41,0.0,Card
+52452,2025-11-20,1277,Ganja,Food,Coffee Beans,1,24.81,0.1,Online
+52453,2025-01-19,1243,Baku,Home,Backpack,4,78.99,0.0,Card
+52454,2025-06-21,1049,Ganja,Home,Backpack,1,83.67,0.15,Cash
+52455,2025-11-01,1005,Ganja,Home,Coffee Mug,2,13.14,0.0,Online
+52456,2025-05-03,1172,Shaki,Books,Python Basics,1,40.71,0.15,Cash
+52457,2025-07-26,1283,Baku,Electronics,Headphones,1,90.02,0.0,Online
+52458,2025-01-19,1328,Baku,Electronics,USB Cable,5,11.94,0.2,Card
+52459,2025-02-23,1045,Baku,Electronics,Mouse,3,37.39,0.05,Card
+52460,2025-05-31,1161,Baku,Home,Coffee Mug,1,13.31,0.0,Card
+52461,2025-01-20,1363,Baku,Home,Coffee Mug,4,13.17,0.2,Card
+52462,2025-10-25,1242,Shaki,Electronics,Keyboard,4,67.73,0.1,Online
+52463,2025-03-30,1313,Ganja,Food,Coffee Beans,5,25.27,0.15,Online
+52464,2025-08-31,1254,Baku,Food,Tea Pack,1,9.83,0.0,Online
+52465,2025-04-03,1199,Lankaran,Food,Chocolate Box,4,16.86,0.0,Cash
+52466,2025-06-07,1366,Baku,Electronics,Headphones,4,92.93,0.05,Online
+52467,2025-06-15,1291,Ganja,Electronics,Headphones,3,84.86,0.0,Card
+52468,2025-03-15,1234,Sumgait,Books,ML Handbook,1,67.86,0.15,Card
+52469,2025-04-06,1203,Ganja,Books,Python Basics,3,37.86,0.1,Card
+52470,2025-09-17,1209,Sumgait,Electronics,USB Cable,2,12.21,0.15,Cash
+52471,2025-05-09,1167,Baku,Food,Coffee Beans,1,27.57,0.2,Card
+52472,2025-03-31,1187,Baku,Electronics,Mouse,5,31.54,0.0,Online
+52473,2025-10-10,1194,Lankaran,Books,Python Basics,1,40.24,0.0,Online
+52474,2025-10-10,1354,Baku,Books,Python Basics,5,34.33,0.0,Card
+52475,2025-02-20,1088,Sumgait,Books,Notebook,3,6.54,0.15,Card
+52476,2025-07-06,1106,Ganja,Food,Chocolate Box,4,17.96,0.0,Card
+52477,2025-09-07,1278,Baku,Books,ML Handbook,5,69.17,0.1,Card
+52478,2025-03-20,1099,Shaki,Home,Office Chair,5,257.82,0.05,Card
+52479,2025-06-10,1065,Shaki,Home,Office Chair,3,240.37,0.2,Cash
+52480,2025-07-17,1122,Sumgait,Books,Python Basics,1,35.47,0.05,Card
+52481,2025-07-08,1365,Sumgait,Home,Backpack,3,77.46,0.05,Card
+52482,2025-12-12,1060,Baku,Electronics,Mouse,2,36.95,0.05,Online
+52483,2025-01-15,1013,ganja,Electronics,Keyboard,1,70.63,0.05,Card
+52484,2025-05-01,1072,Ganja,Electronics,Mouse,2,33.42,0.1,Online
+52485,2025-07-14,1258,Baku,Books,ML Handbook,5,68.68,0.15,Cash
+52486,2025-01-25,1182,Baku,Electronics,Headphones,2,95.99,0.15,Online
+52487,2025-09-13,1088,Baku,Books,Statistics 101,4,48.0,0.0,Card
+52488,2025-01-17,1214,Baku,Food,Coffee Beans,2,28.0,0.1,Online
+52489,2025-12-05,1017,SUMGAIT ,Books,ML Handbook,2,76.72,0.1,Card
+52490,2025-03-04,1193,Baku,Home,Office Chair,5,277.15,0.0,Online
+52491,2025-07-04,1347,Baku,Food,Tea Pack,4,9.6,0.05,Cash
+52492,2025-03-28,1349,Baku,Home,Office Chair,3,268.6,0.2,Card
+52493,2025-02-19,1216,Lankaran,Home,Desk Lamp,2,47.42,0.0,Cash
+52494,2025-09-07,1025,Baku,Books,ML Handbook,1,66.8,0.0,Online
+52495,2025-07-30,1181,Baku,Electronics,Monitor,3,384.28,0.15,Card
+52496,2025-07-14,9001,Baku,Home,Office Chair,4,281.84,0.05,Card
+52497,2025-10-14,1186,Ganja,Books,Python Basics,4,35.92,0.0,Online
+52498,2025-09-23,1094,Baku,Electronics,Headphones,4,92.76,0.0,Online
+52499,2025-01-23,1214,Lankaran,Electronics,USB Cable,5,11.5,0.1,Card
+52500,2025-10-09,1059,Lankaran,Home,Coffee Mug,5,,0.1,Card
+52501,2025-02-06,1029,Lankaran,Electronics,Monitor,3,,0.0,Card
+52502,2025-07-16,1123,Baku,Electronics,USB Cable,1,11.95,0.05,Online
+52503,2025-01-03,1149,Baku,Home,Backpack,3,86.32,0.0,Card
+52504,2025-12-11,9001,Baku,Electronics,Mouse,5,36.89,0.0,Card
+52505,2025-05-19,1383,Baku,Books,Statistics 101,4,40.55,0.15,Cash
+52506,2025-10-03,1229,Sumgait,Home,Office Chair,5,272.07,0.15,Online
+52506,2025-10-03,1229,Sumgait,Home,Office Chair,5,272.07,0.15,Online
+52507,2025-01-01,1165,Baku,Books,Statistics 101,2,45.84,0.0,Card
+52508,2025-12-05,1305,Baku,Electronics,Headphones,5,97.23,0.2,Card
+52509,2025-01-25,1251,Sumgait,Food,Coffee Beans,1,26.5,0.0,Card
+52510,2025-03-25,1316,Baku,Food,Coffee Beans,3,27.79,0.1,Online
+52511,2025-03-25,1052,Baku,Books,Statistics 101,3,47.02,0.0,Online
+52512,2025-07-15,1050,Lankaran,Electronics,Headphones,2,97.28,0.15,Card
+52513,2025-08-14,9007,Baku,Books,Notebook,2,6.53,0.1,Online
+52514,2025-07-04,1116,Baku,Home,Desk Lamp,5,51.85,0.2,Online
+52515,2025-05-02,1218,Baku,Food,Coffee Beans,3,28.67,0.0,Cash
+52516,2025-11-17,1331,Lankaran,Electronics,Mouse,5,35.71,0.1,Online
+52517,2025-08-28,9003,Baku,Electronics,USB Cable,5,12.62,0.2,Cash
+52518,2025-01-10,1339,Ganja,Electronics,Keyboard,2,69.72,0.2,Card
+52519,2025-01-20,1113,Baku,Home,Desk Lamp,2,49.32,0.0,Cash
+52520,2025-04-25,1200, Sumgait,Food,Coffee Beans,1,29.64,0.15,Online
+52521,2025-07-03,1361,Baku,Home,Office Chair,2,240.15,0.0,Online
+52522,2025-06-16,1027,Baku,Food,Tea Pack,1,9.18,0.05,Card
+52523,2025-11-06,1215,Lankaran,Home,Backpack,3,74.25,0.15,Cash
+52524,2025-12-06,1229,Baku,Home,Desk Lamp,3,48.56,0.0,Card
+52525,2025-06-26,1091,Lankaran,Food,Coffee Beans,3,24.3,0.0,Cash
+52526,2025-11-14,1257,Baku,Home,Office Chair,3,282.19,0.1,Card
+52527,2025-06-18,1048,Baku,Food,Coffee Beans,5,27.67,0.05,Cash
+52528,2025-04-06,1095,Baku,Food,Chocolate Box,5,16.63,0.0,Card
+52529,2025-07-21,1342,Sumgait,Books,Python Basics,1,34.26,0.15,Online
+52530,2025-09-25,1247,Baku,Books,Python Basics,4,38.12,0.15,Card
+52531,2025-09-01,1379,Baku,Home,Backpack,1,78.25,0.0,Online
+52532,2025-06-27,1353,Shaki,Books,Notebook,2,6.47,0.15,Online
+52533,2025-01-29,1379,Baku,Home,Coffee Mug,2,15.08,0.0,Card
+52534,2025-10-03,1102,Baku,Books,Notebook,4,5.88,0.0,Card
+52535,2025-02-03,1213,Sumgait,Electronics,Mouse,1,34.18,0.0,Cash
+52536,2025-05-19,1229,Ganja,Electronics,Keyboard,2,59.96,0.1,Cash
+52537,2025-07-11,1287,Shaki,Home,Office Chair,3,252.16,0.1,Card
+52538,2025-04-12,1039,Baku,Electronics,Mouse,1,36.42,0.15,Card
+52539,2025-01-01,1086,Baku,Books,ML Handbook,4,69.14,0.05,Card
+52540,2025-07-16,1186,Baku,Food,Tea Pack,3,8.43,0.0,Online
+52541,2025-05-13,1120,Shaki,Electronics,Keyboard,4,,0.05,Cash
+52542,2025-12-16,1125,Sumgait,Books,Python Basics,1,36.32,0.0,Online
+52543,2025-04-24,1343,Sumgait,Home,Backpack,5,71.92,0.0,Card
+52544,2025-04-21,1030,Sumgait,Books,Notebook,4,6.57,0.0,Online
+52545,2025-06-29,9006,Sumgait,Home,Office Chair,2,234.79,0.0,Online
+52546,2025-10-24,1006,Sumgait,Home,Office Chair,4,273.08,0.1,Online
+52547,2025-06-09,1013,Baku,Books,Notebook,4,6.4,0.05,Online
+52547,2025-06-09,1013,Baku,Books,Notebook,4,6.4,0.05,Online
+52548,2025-04-21,1372,Sumgait,Books,Notebook,3,6.16,0.05,Card
+52549,2025-01-17,1213,Sumgait,Books,Python Basics,5,34.96,0.2,Card
+52550,2025-04-19,1046,Baku,Books,Statistics 101,3,41.09,0.2,Card
+52551,2025-07-30,1122,Baku,Home,Backpack,5,71.31,0.0,Card
+52552,2025-12-02,1192,Baku,Home,Backpack,1,73.61,0.05,Card
+52553,2025-06-18,1352,Lankaran,Electronics,Monitor,2,391.78,0.1,Card
+52554,2025-09-03,1333,Baku,Electronics,USB Cable,4,12.96,0.0,Online
+52555,2025-10-20,1143,Baku,Electronics,Mouse,1,32.06,0.15,Card
+52556,2025-10-01,1186,Ganja,Home,Coffee Mug,4,14.42,0.1,Card
+52557,2025-06-27,1175,Baku,Electronics,Monitor,2,416.98,0.05,Card
+52558,2025-09-15,1052,Lankaran,Home,Desk Lamp,3,45.96,0.1,Card
+52559,2025-09-09,1082,Lankaran,Books,Statistics 101,1,44.92,0.0,Cash
+52560,2025-09-27,1226,Sumgait,Electronics,Keyboard,4,66.38,0.05,Card
+52561,2025-10-10,1149,Baku,Home,Office Chair,2,269.34,0.0,Card
+52562,2025-02-22,1160,Baku,Food,Tea Pack,2,8.62,0.0,Online
+52563,2025-07-01,1105,Baku,Electronics,Keyboard,3,70.74,0.0,Card
+52564,2025-06-18,1163,Sumgait,Home,Desk Lamp,3,43.46,0.15,Card
+52565,2025-03-28,1359,Baku,Books,Notebook,3,6.52,0.2,Card
+52566,2025-10-24,1038,Sumgait,Electronics,Headphones,1,82.4,0.0,Cash
+52567,2025-10-11,1293,Ganja,Home,Desk Lamp,2,47.19,0.0,Card
+52568,2025-04-28,1069,Baku,Electronics,Headphones,3,80.86,0.05,Card
+52569,2025-10-09,1139,Baku,Food,Chocolate Box,1,18.36,0.2,Online
+52570,2025-05-10,1228,Baku,Books,Statistics 101,4,45.51,0.1,Card
+52571,2025-12-19,1309,Baku,Electronics,Keyboard,2,61.88,0.2,Card
+52572,2025-09-11,1384,Baku,Electronics,Headphones,5,86.63,0.0,Card
+52573,2025-06-02,1290,baku,Books,ML Handbook,4,75.39,0.1,Card
+52574,2025-05-29,1183,Ganja,Electronics,Headphones,4,88.1,0.2,Card
+52575,2025-12-26,1095,Baku,Electronics,Keyboard,2,66.34,0.0,Cash
+52576,2025-08-05,1207,Baku,Electronics,Mouse,1,38.43,0.0,Card
+52577,2025-02-24,1266,Baku,Electronics,Mouse,2,34.48,0.2,Card
+52578,2025-09-04,1278,Lankaran,Books,Statistics 101,3,48.62,0.1,Card
+52579,2025-01-26,1241,Ganja,Electronics,Headphones,3,97.03,0.0,Card
+52580,2025-10-31,1030,Baku,Home,Coffee Mug,1,13.2,0.0,Card
+52580,2025-10-31,1030,Baku,Home,Coffee Mug,1,13.2,0.0,Card
+52581,2025-04-02,1189,Baku,Home,Backpack,2,78.07,0.2,Online
+52582,2025-02-07,1377,Baku,Books,Python Basics,1,39.69,0.2,Card
+52583,2025-04-08,1247,Sumgait,Electronics,Keyboard,2,71.3,0.1,Card
+52584,2025-07-02,1106,Ganja,Electronics,Headphones,2,94.22,0.0,Online
+52585,2025-04-26,1272,Baku,Electronics,Headphones,1,81.84,0.1,Online
+52586,2025-07-09,1142,Ganja,Food,Coffee Beans,3,27.43,0.0,Cash
+52587,2025-12-21,1242,Baku,Food,Coffee Beans,5,25.47,0.2,Card
+52588,2025-03-19,9006,Ganja,Food,Tea Pack,1,9.59,0.0,Card
+52589,2025-06-03,1170,Baku,Electronics,Headphones,2,96.67,0.0,Cash
+52590,2025-11-27,1322,Sumgait,Home,Backpack,5,75.95,0.05,Cash
+52591,2025-07-30,1153,Baku,Electronics,USB Cable,1,12.68,0.05,Card
+52592,2025-02-01,1227,Baku,Electronics,Keyboard,5,64.24,0.0,Online
+52593,2025-04-02,1250,Baku,Books,Notebook,4,6.08,0.2,Online
+52594,2025-08-21,1115,Baku,Electronics,Mouse,2,36.28,0.2,Card
+52595,2025-08-24,1087,Ganja,Food,Chocolate Box,1,17.24,0.0,Online
+52596,2025-12-01,1237,Ganja,Electronics,Headphones,2,81.73,0.1,Online
+52597,2025-04-22,1144,Sumgait,Books,ML Handbook,4,66.49,0.1,Cash
+52598,2025-10-02,1110,Baku,Home,Backpack,2,86.27,0.0,Cash
+52599,2025-07-17,1091,Baku,Food,Coffee Beans,5,28.15,0.15,Online
+52600,2025-04-25,1273,Baku,Home,Coffee Mug,2,15.19,0.15,Cash
+52601,2025-04-30,1054,Baku,Books,Python Basics,1,34.44,0.1,Online
+52602,2025-01-31,1216,Baku,Food,Tea Pack,5,8.22,0.0,Online
+52603,2025-01-10,1095,Sumgait,Home,Office Chair,2,272.63,0.1,Cash
+52604,2025-08-23,1315,Sumgait,Home,Desk Lamp,1,46.31,0.0,Cash
+52605,2025-07-04,1064,Ganja,Electronics,Monitor,1,448.41,0.15,Cash
+52606,2025-04-26,1115,Baku,Electronics,Keyboard,4,68.02,0.2,Card
+52607,2025-10-23,1238,Ganja,Home,Office Chair,5,276.18,0.0,Card
+52608,2025-08-12,1157,Ganja,Home,Office Chair,3,263.9,0.1,Cash
+52609,2025-08-09,1360,Baku,Electronics,Mouse,2,36.9,0.0,Card
+52610,2025-06-03,1160,Baku,Food,Tea Pack,2,8.18,0.1,Card
+52611,2025-05-02,1123,Baku,Electronics,Headphones,5,81.22,0.0,Card
+52612,2025-04-26,1294,Baku,Electronics,Headphones,1,96.52,0.05,Card
+52613,2025-04-08,1194,Baku,Home,Office Chair,5,271.2,0.15,Online
+52614,2025-08-02,1114,Baku,Food,Chocolate Box,4,19.4,0.0,Card
+52615,2025-04-28,1232,Baku,Electronics,Mouse,2,32.81,0.15,Online
+52616,2025-08-03,1271,Baku,Electronics,Monitor,2,414.4,0.2,Card
+52617,2025-11-19,1090,Sumgait,Home,Desk Lamp,1,43.52,0.1,Online
+52618,2025-10-18,1197,Ganja,Home,Coffee Mug,5,15.38,0.0,Card
+52619,2025-09-10,1117,Ganja,Home,Desk Lamp,2,46.4,0.0,Online
+52620,2025-03-10,1004,Sumgait,Electronics,Headphones,4,94.91,0.0,Online
+52621,2025-09-13,1326,Baku,Home,Desk Lamp,1,48.24,0.0,Cash
+52622,2025-07-16,1027,Baku,Electronics,Keyboard,4,65.01,0.2,Online
+52623,2025-01-16,1218,Shaki,Books,Statistics 101,1,43.02,0.1,Cash
+52624,2025-01-09,1032,Baku,Food,Chocolate Box,4,19.14,0.2,Online
+52625,2025-12-26,1007,Baku,Home,Coffee Mug,4,13.25,0.2,Card
+52626,2025-07-03,1054,Baku,Home,Backpack,1,76.26,0.0,Card
+52627,2025-08-04,1319,Baku,Books,ML Handbook,2,70.09,0.1,Card
+52628,2025-09-11,1355,Baku,Books,Python Basics,5,34.99,0.1,Cash
+52629,2025-05-28,1352,Sumgait,Electronics,Mouse,3,34.65,0.05,Card
+52630,2025-08-06,1163,Baku,Books,ML Handbook,5,67.07,0.0,Card
+52631,2025-05-12,1314,Sumgait,Food,Tea Pack,4,8.27,0.15,Online
+52632,2025-03-24,1176,Ganja,Home,Backpack,3,85.28,0.0,Online
+52633,2025-11-01,1365,Baku,Food,Tea Pack,3,9.34,0.0,Card
+52634,2025-10-06,1221,Baku,Electronics,Monitor,1,457.6,0.2,Online
+52635,2025-07-28,1137,Baku,Books,Statistics 101,2,43.53,0.0,Online
+52636,2025-01-09,1365,Ganja,Food,Tea Pack,1,8.97,0.0,Card
+52637,2025-02-13,1208,Baku,Electronics,Keyboard,3,62.41,0.15,Card
+52638,2025-03-19,1030,Ganja,Books,Statistics 101,5,48.33,0.05,Card
+52639,2025-12-05,1216,Ganja,Electronics,Mouse,2,32.52,0.0,Card
+52640,2025-04-27,1182,Shaki,Electronics,Monitor,3,392.94,0.1,Card
+52641,2025-05-29,1275,Baku,Electronics,Headphones,1,95.33,0.2,Card
+52642,2025-08-18,1116,Baku,Food,Chocolate Box,5,19.79,0.15,Card
+52643,2025-12-13,1147,Baku,Food,Tea Pack,3,8.37,0.0,Card
+52644,2025-07-17,1361,Baku,Books,Python Basics,5,40.59,0.2,Online
+52645,2025-04-14,1357,Baku,Home,Coffee Mug,4,15.15,0.1,Online
+52646,2025-08-13,1282,Baku,Electronics,Headphones,4,91.36,0.0,Cash
+52647,2025-09-08,1218,Ganja,Electronics,USB Cable,5,12.43,0.0,Card
+52648,2025-10-16,1223,Baku,Food,Coffee Beans,5,25.36,0.1,Card
+52649,2025-05-03,1021,Baku,Books,ML Handbook,1,70.84,0.1,Card
+52650,2025-04-21,1153,Lankaran,Electronics,Headphones,3,96.08,0.0,Card
+52651,2025-12-10,1183,Ganja,Electronics,USB Cable,3,12.69,0.1,Card
+52652,2025-12-17,1321,Sumgait,Books,Notebook,2,6.25,0.0,Online
+52653,2025-04-10,1308,Baku,Food,Tea Pack,2,9.33,0.0,Card
+52654,2025-05-27,1164,Sumgait,Electronics,USB Cable,1,12.1,0.0,Cash
+52655,2025-03-21,1028,Baku,Electronics,Headphones,4,86.13,0.05,Cash
+52656,2025-08-03,1303,Sumgait,Books,Notebook,2,6.1,0.1,Cash
+52657,2025-07-11,1027,Ganja,Home,Desk Lamp,2,44.3,0.15,Online
+52658,2025-09-27,1240,Shaki,Books,Statistics 101,5,45.76,0.0,Card
+52659,2025-12-25,1337,Baku,Electronics,Monitor,2,382.25,0.15,Card
+52660,2025-07-12,1034,Baku,Electronics,Headphones,1,97.66,0.0,Online
+52661,2025-03-25,1145,Ganja,Electronics,Monitor,4,414.45,0.0,Online
+52662,2025-11-27,1270,Baku,Electronics,Mouse,1,32.87,0.1,Cash
+52663,2025-02-20,1145,Lankaran,Home,Backpack,1,80.58,0.1,Online
+52664,2025-09-06,1381,Lankaran,Home,Office Chair,1,247.57,0.05,Card
+52665,2025-04-30,1125,Ganja,Electronics,USB Cable,2,12.79,0.0,Cash
+52666,2025-07-16,1160,Lankaran,Electronics,Headphones,4,87.13,0.0,Card
+52667,2025-01-25,1309,Baku,Home,Backpack,1,81.96,0.0,Card
+52668,2025-02-27,1022,Baku,Electronics,Headphones,4,88.72,0.0,Online
+52669,2025-10-21,1209,Baku,Books,Notebook,5,5.57,0.05,Card
+52670,2025-08-10,1003,Baku,Electronics,Keyboard,1,69.77,0.15,Online
+52671,2025-06-24,1229,Baku,Books,Python Basics,1,40.41,0.0,Card
+52672,2025-05-06,1349,Baku,Electronics,USB Cable,3,12.11,0.05,Cash
+52673,2025-12-24,1164,Lankaran,Home,Coffee Mug,1,13.88,0.05,Cash
+52674,2025-01-05,1239,Shaki,Home,Desk Lamp,5,45.9,0.0,Online
+52675,2025-11-05,1232,Baku,Food,Coffee Beans,4,24.8,0.1,Cash
+52676,2025-08-22,1261,Baku,Books,Statistics 101,1,46.06,0.15,Card
+52677,2025-04-02,1339,Baku,Electronics,Keyboard,2,65.19,0.1,Online
+52678,2025-02-04,1330,Baku,Books,Notebook,1,6.4,0.0,Online
+52679,2025-05-05,1326,Shaki,Home,Coffee Mug,5,13.31,0.1,Card
+52680,2025-10-09,1337,Baku,Books,Statistics 101,3,46.98,0.0,Card
+52681,2025-06-07,1228,Baku,Home,Office Chair,2,263.73,0.0,Card
+52682,2025-08-11,1016,Baku,Electronics,USB Cable,4,12.09,0.1,Card
+52683,2025-11-21,1126,Baku,Electronics,Mouse,1,34.78,0.15,Online
+52684,2025-09-13,1099,Sumgait,Books,ML Handbook,3,77.59,0.2,Card
+52685,2025-01-16,1369,Shaki,Food,Coffee Beans,4,24.32,0.0,Card
+52686,2025-01-27,1363,Ganja,Home,Backpack,2,74.46,0.0,Card
+52687,2025-05-25,1138,Ganja,Home,Coffee Mug,3,13.43,0.05,Card
+52688,2025-07-20,1331,Sumgait,Home,Coffee Mug,1,13.11,0.0,Card
+52689,2025-11-21,1013,Baku,Books,Statistics 101,1,44.23,0.0,Cash
+52690,2025-01-24,1267,Ganja,Home,Coffee Mug,1,14.09,0.05,Card
+52691,2025-01-09,1143,Ganja,Electronics,USB Cable,3,11.04,0.05,Card
+52692,2025-04-19,1105,Baku,Home,Backpack,4,76.07,0.1,Online
+52693,2025-10-09,1051,Sumgait,Electronics,Keyboard,2,62.15,0.0,Card
+52694,2025-05-31,1244,Sumgait,Home,Backpack,5,79.49,0.2,Online
+52695,2025-06-06,1331,Baku,Food,Tea Pack,5,9.37,0.1,Online
+52696,2025-10-15,9005,Lankaran,Electronics,Headphones,4,92.44,0.1,Card
+52697,2025-09-27,1144,Sumgait,Electronics,USB Cable,4,12.33,0.0,Online
+52698,2025-09-02,1216,Baku,Food,Chocolate Box,4,18.0,0.0,Online
+52699,2025-10-09,1043,Ganja,Electronics,Mouse,4,37.4,0.05,Card
+52700,2025-07-05,1126,Sumgait,Home,Coffee Mug,4,13.35,0.1,Online
+52701,2025-01-31,1276,Baku,Electronics,Keyboard,5,61.4,0.15,Cash
+52702,2025-03-16,1151,Lankaran,Books,Python Basics,3,39.37,0.0,Online
+52703,2025-08-03,1223,Shaki,Home,Backpack,5,77.46,0.05,Online
+52704,2025-06-24,1264,Ganja,Food,Tea Pack,1,9.43,0.2,Online
+52705,2025-07-24,1120,Ganja,Books,Statistics 101,4,47.58,0.0,Card
+52706,2025-04-22,1206,Sumgait,Home,Backpack,5,74.91,0.0,Card
+52707,2025-01-20,1360,Lankaran,Books,Notebook,4,6.57,0.1,Card
+52708,2025-01-11,1355,Ganja,Electronics,USB Cable,2,11.53,0.05,Card
+52709,2025-08-01,1296,Baku,Books,ML Handbook,5,75.79,0.15,Cash
+52710,2025-12-15,1077,Ganja,Food,Chocolate Box,1,17.05,0.2,Cash
+52711,2025-08-20,1332,Sumgait,Home,Office Chair,3,265.15,0.15,Card
+52712,2025-07-13,1355,Baku,Electronics,Headphones,4,87.74,0.0,Cash
+52713,2025-07-28,1080,Baku,Books,Statistics 101,3,45.15,0.0,Online
+52714,2025-07-06,1342,Ganja,Electronics,Mouse,3,33.8,0.0,Online
+52715,2025-11-10,1174,Ganja,Food,Tea Pack,5,8.18,0.0,Card
+52716,2025-03-24,1203,Baku,Home,Backpack,1,71.46,0.1,Cash
+52717,2025-08-24,1181,Baku,Books,Statistics 101,5,43.11,0.15,Card
+52718,2025-09-09,1147,Baku,Food,Coffee Beans,3,25.04,0.0,Online
+52719,2025-04-01,1019,Baku,Books,Python Basics,5,36.2,0.0,Cash
+52720,2025-11-19,1199,Lankaran,Books,Statistics 101,4,48.27,0.2,Online
+52721,2025-02-27,1083,Baku,Electronics,USB Cable,2,12.43,0.1,Card
+52722,2025-10-13,1201,Baku,Home,Desk Lamp,4,44.68,0.15,Card
+52723,2025-08-26,1123,BAKU ,Home,Coffee Mug,4,14.23,0.05,Card
+52724,2025-01-03,1011,Baku,Food,Coffee Beans,5,25.47,0.0,Online
+52725,2025-02-18,1287,Baku,Home,Backpack,2,73.55,0.15,Online
+52726,2025-11-10,1224,Ganja,Food,Tea Pack,4,9.04,0.0,Online
+52727,2025-04-14,1172,Sumgait,Home,Office Chair,1,276.28,0.0,Online
+52728,2025-01-14,1354,Baku,Electronics,Monitor,4,461.67,0.0,Card
+52729,2025-10-14,1310,Ganja,Electronics,Headphones,4,97.23,0.15,Cash
+52730,2025-02-03,9005,Baku,Electronics,Keyboard,5,70.12,0.15,Cash
+52731,2025-06-30,1376,Sumgait,Home,Backpack,1,77.98,0.1,Card
+52732,2025-12-12,1243,Sumgait,Books,Notebook,4,5.44,0.2,Card
+52733,2025-03-03,1016,Lankaran,Home,Backpack,4,78.33,0.1,Card
+52734,2025-04-21,1187,Baku,Electronics,Keyboard,1,64.4,0.1,Online
+52735,2025-01-09,1036,lankaran,Books,Statistics 101,2,46.4,0.0,Online
+52736,2025-07-16,1065,Sumgait,Home,Backpack,3,,0.15,Cash
+52737,2025-08-21,1318,Baku,Food,Tea Pack,1,9.03,0.05,Card
+52738,2025-06-23,1372,Baku,Home,Desk Lamp,2,51.42,0.0,Online
+52739,2025-07-22,1377,Baku,Food,Chocolate Box,2,19.08,0.0,Cash
+52739,2025-07-22,1377,Baku,Food,Chocolate Box,2,19.08,0.0,Cash
+52740,2025-12-23,1100,Lankaran,Books,ML Handbook,2,73.33,0.0,Online
+52741,2025-07-28,1254,Ganja,Home,Desk Lamp,1,45.26,0.0,Card
+52742,2025-05-03,1364,Baku,Electronics,USB Cable,3,12.14,0.2,Card
+52743,2025-02-24,9007,Sumgait,Food,Tea Pack,3,9.41,0.0,Card
+52744,2025-11-23,1168,Lankaran,Books,Statistics 101,2,46.88,0.0,Card
+52745,2025-02-07,1181,Baku,Home,Office Chair,2,284.28,0.0,Card
+52746,2025-09-06,1037,Baku,Food,Tea Pack,2,9.5,0.1,Card
+52747,2025-04-20,1340,Ganja,Electronics,Mouse,2,33.22,0.05,Card
+52748,2025-01-30,1230,Lankaran,Home,Backpack,5,76.12,0.15,Cash
+52749,2025-07-19,1056,Lankaran,Home,Backpack,4,83.79,0.05,Card
+52750,2025-12-19,1262,Baku,Electronics,USB Cable,3,12.81,0.1,Online
+52751,2025-02-12,1029,Ganja,Food,Tea Pack,4,9.78,0.2,Cash
+52752,2025-08-09,1357,Ganja,Home,Desk Lamp,2,46.4,0.2,Card
+52753,2025-10-14,1095,Baku,Food,Coffee Beans,5,25.14,0.0,Online
+52754,2025-03-13,1215,Baku,Books,Notebook,5,5.98,0.15,Online
+52755,2025-08-09,1280,Ganja,Electronics,USB Cable,1,11.44,0.1,Online
+52756,2025-09-22,1060,Lankaran,Books,Python Basics,5,40.15,0.0,Card
+52757,2025-11-11,1014,Sumgait,Books,Statistics 101,2,45.57,0.15,Card
+52758,2025-08-06,1215,Ganja,Food,Coffee Beans,3,24.75,0.15,Card
+52759,2025-08-02,1067,Baku,Books,ML Handbook,3,65.01,0.0,Online
+52760,2025-01-12,1113,Sumgait,Home,Coffee Mug,1,12.62,0.0,Card
+52761,2025-02-02,9010,Baku,Books,Statistics 101,1,48.29,0.2,Online
+52762,2025-11-09,1101,Lankaran,Home,Backpack,3,72.86,0.0,Cash
+52763,2025-10-09,1116,Baku,Electronics,Monitor,2,394.66,0.0,Card
+52764,2025-08-07,1233,Baku,Electronics,Keyboard,1,62.62,0.1,Card
+52765,2025-12-10,1119,Baku,Food,Coffee Beans,5,28.91,0.05,Card
+52766,2025-07-26,1082,Baku,Electronics,USB Cable,3,13.16,0.0,Cash
+52767,2025-09-14,1224,Shaki,Electronics,USB Cable,3,11.32,0.2,Card
+52768,2025-10-27,1004,Baku,Electronics,Mouse,3,33.77,0.0,Online
+52769,2025-03-24,1097,Sumgait,Books,Statistics 101,5,46.94,0.1,Online
+52770,2025-01-01,1019,Sumgait,Electronics,Mouse,1,38.04,0.0,Online
+52771,2025-07-05,9002,Baku,Home,Office Chair,2,273.79,0.0,Online
+52772,2025-11-12,1081,Ganja,Home,Desk Lamp,2,45.73,0.05,Card
+52773,2025-05-10,1015,Ganja,Electronics,Mouse,2,33.7,0.2,Card
+52774,2025-05-31,1364,Ganja,Electronics,Headphones,2,96.27,0.0,Cash
+52775,2025-08-28,1061,Baku,Home,Coffee Mug,2,13.83,0.0,Online
+52776,2025-06-16,1187,Baku,Books,Notebook,2,6.52,0.05,Online
+52777,2025-03-24,1051,Baku,Electronics,Keyboard,3,61.35,0.2,Online
+52777,2025-03-24,1051,Baku,Electronics,Keyboard,3,61.35,0.2,Online
+52778,2025-08-12,1177,Ganja,Electronics,Monitor,3,402.05,0.05,Online
+52779,2025-04-17,1084,Baku,Books,Python Basics,5,37.81,0.0,Card
+52780,2025-06-12,1113,Lankaran,Electronics,USB Cable,4,12.49,0.0,Online
+52781,2025-06-27,1265,Baku,Electronics,Mouse,3,35.87,0.0,Card
+52782,2025-08-21,1218,Baku,Home,Coffee Mug,1,14.32,0.2,Online
+52783,2025-07-10,1331,Baku,Electronics,Monitor,3,429.24,0.0,Card
+52784,2025-04-05,1258,Lankaran,Electronics,Monitor,-1,458.78,0.0,Card
+52785,2025-06-13,1126,Baku,Home,Office Chair,3,263.76,0.0,Cash
+52786,2025-01-09,1117,Ganja,Electronics,USB Cable,4,11.33,0.1,Online
+52787,2025-03-13,1236,Ganja,Home,Office Chair,4,251.67,0.2,Card
+52788,2025-10-20,1264,Baku,Books,Notebook,1,5.67,0.0,Cash
+52789,2025-01-06,1110,Sumgait,Books,ML Handbook,3,75.44,0.0,Card
+52790,2025-05-31,1071,Baku,Food,Chocolate Box,4,17.11,0.0,Cash
+52791,2025-10-06,1223,Ganja,Home,Coffee Mug,1,13.79,0.2,Online
+52792,2025-04-30,1160,Baku,Books,ML Handbook,4,67.28,0.0,Cash
+52793,2025-02-22,1005,Baku,Home,Desk Lamp,5,46.02,0.0,Card
+52794,2025-11-06,1169,Baku,Electronics,Keyboard,4,61.92,0.0,Card
+52795,2025-10-29,1358,Sumgait,Books,Python Basics,3,35.22,0.05,Cash
+52796,2025-01-29,1039,Baku,Food,Chocolate Box,5,18.72,0.0,Cash
+52797,2025-04-04,1214,Ganja,Electronics,Headphones,2,92.25,0.1,Card
+52798,2025-02-26,1219,Baku,Home,Coffee Mug,4,13.94,0.15,Online
+52799,2025-09-23,1035,Sumgait,Home,Office Chair,5,248.88,0.0,Card
+52800,2025-12-11,1042,Baku,Home,Backpack,5,72.05,0.05,Card
+52801,2025-02-27,9002,Baku,Books,Notebook,2,6.44,0.0,Cash
+52802,2025-08-19,1310,Sumgait,Food,Chocolate Box,2,18.93,0.2,Card
+52803,2025-09-29,1128,Baku,Books,Notebook,4,6.57,0.2,Cash
+52804,2025-05-10,1272,Ganja,Food,Chocolate Box,5,18.78,0.05,Cash
+52805,2025-03-04,1155,Sumgait,Food,Chocolate Box,4,16.92,0.0,Online
+52806,2025-11-26,1359,Baku,Home,Coffee Mug,2,14.02,0.1,Online
+52807,2025-10-22,1194,Lankaran,Food,Chocolate Box,2,19.52,0.0,Cash
+52808,2025-08-01,1070,Baku,Books,Statistics 101,4,41.42,0.0,Online
+52809,2025-04-08,1057,Ganja,Home,Coffee Mug,4,13.45,0.0,Card
+52810,2025-04-28,1210,Baku,Books,Python Basics,1,39.12,0.15,Card
+52811,2025-08-16,1298,Sumgait,Books,Statistics 101,2,46.9,0.05,Online
+52812,2025-07-12,1243,Baku,Home,Backpack,1,76.15,0.0,Online
+52813,2025-10-07,1214,Shaki,Electronics,Keyboard,3,61.22,0.1,Online
+52814,2025-01-18,9004,Baku,Electronics,Headphones,3,94.68,0.1,Online
+52815,2025-04-20,1368,Baku,Electronics,Keyboard,5,59.46,0.2,Online
+52816,2025-08-05,1069,Ganja,Home,Office Chair,1,266.13,0.05,Cash
+52817,2025-08-14,9009,baku,Food,Coffee Beans,1,25.02,0.0,Online
+52818,2025-06-09,1171,Baku,Food,Tea Pack,1,8.79,0.0,Cash
+52819,2025-07-06,1134,Baku,Electronics,USB Cable,4,12.41,0.1,Card
+52820,2025-11-26,9003,Ganja,Electronics,Mouse,5,34.89,0.0,Online
+52821,2025-07-11,1029,Baku,Food,Chocolate Box,1,19.32,0.0,Cash
+52822,2025-12-22,1292,Baku,Electronics,Headphones,5,91.62,0.15,Card
+52823,2025-11-02,1088,Lankaran,Home,Coffee Mug,5,15.13,0.15,Online
+52824,2025-05-12,1063,Baku,Electronics,Monitor,4,437.64,0.0,Card
+52825,2025-09-04,1272,Baku,Books,Statistics 101,3,44.44,0.1,Online
+52826,2025-07-29,1226,Baku,Home,Office Chair,3,236.65,0.2,Card
+52827,2025-06-27,1321,Baku,Food,Chocolate Box,5,18.61,0.15,Card
+52828,2025-12-30,9008,Baku,Home,Desk Lamp,1,48.94,0.05,Cash
+52829,2025-03-22,1312,Baku,Books,Statistics 101,3,48.24,0.05,Card
+52830,2025-01-08,1002,Baku,Books,Python Basics,2,37.23,0.0,Cash
+52831,2025-05-15,1338,Baku,Food,Chocolate Box,2,19.28,0.0,Card
+52832,2025-02-27,9008,Baku,Electronics,Headphones,4,83.25,0.2,Online
+52833,2025-09-07,1286,Baku,Electronics,Mouse,2,34.02,0.0,Card
+52834,2025-11-17,1135,Shaki,Electronics,Headphones,1,82.01,0.15,Cash
+52835,2025-11-23,1057,Baku,Home,Office Chair,5,249.22,0.1,Cash
+52836,2025-01-29,1112,Baku,Home,Coffee Mug,5,15.12,0.05,Cash
+52837,2025-07-10,1325,Baku,Food,Chocolate Box,4,16.27,0.0,Card
+52838,2025-06-25,1199,Baku,Home,Office Chair,4,236.21,0.15,Online
+52839,2025-06-23,1129,Baku,Electronics,Keyboard,5,61.5,0.2,Cash
+52840,2025-01-25,1136,Ganja,Electronics,Monitor,4,435.13,0.0,Online
+52841,2025-10-16,1383,Baku,Books,Python Basics,2,36.75,0.0,Online
+52842,2025-06-27,1004,Baku,Home,Office Chair,1,236.61,0.0,Card
+52843,2025-01-12,1140,Baku,Electronics,USB Cable,5,11.56,0.2,Online
+52844,2025-07-26,9005,Ganja,Home,Desk Lamp,3,49.79,0.2,Online
+52845,2025-08-01,1140,Baku,Books,Python Basics,2,,0.1,Card
+52846,2025-06-02,1142,Lankaran,Electronics,USB Cable,1,11.6,0.05,Cash
+52847,2025-11-14,1375,Baku,Home,Backpack,1,71.74,0.05,Card
+52848,2025-09-07,1247,Baku,Books,Notebook,5,6.3,0.0,Card
+52849,2025-11-04,1232,Baku,Electronics,Keyboard,5,58.59,0.0,Cash
+52850,2025-01-26,1335,Ganja,Home,Backpack,4,78.67,0.1,Online
+52851,2025-03-29,1158,Lankaran,Books,Python Basics,4,39.73,0.15,Online
+52852,2025-10-05,1155,Lankaran,Electronics,Headphones,2,86.69,0.0,Card
+52853,2025-06-04,1198,Sumgait,Home,Desk Lamp,3,44.9,0.0,Cash
+52854,2025-09-06,1348,Ganja,Books,ML Handbook,5,70.81,0.15,Online
+52855,2025-09-03,1318,Baku,Home,Coffee Mug,2,12.99,0.15,Online
+52856,2025-11-25,1103,Sumgait,Food,Chocolate Box,1,16.6,0.15,Cash
+52857,2025-02-02,1135,Ganja,Books,Statistics 101,4,45.75,0.1,Cash
+52858,2025-05-28,1023,Baku,Home,Coffee Mug,1,14.63,0.05,Card
+52859,2025-01-06,1342,Ganja,Food,Tea Pack,5,9.84,0.15,Cash
+52860,2025-08-22,9003,Ganja,Electronics,Monitor,5,380.2,0.1,Online
+52861,2025-10-27,9006,Sumgait,Books,Notebook,2,6.53,0.15,Card
+52862,2025-05-22,1068,Lankaran,Home,Backpack,5,84.19,0.0,Online
+52863,2025-03-20,1161,Baku,Electronics,Monitor,4,432.26,0.15,Cash
+52864,2025-08-13,9008,Shaki,Electronics,USB Cable,3,12.87,0.0,Online
+52865,2025-07-19,1041,Ganja,Electronics,Mouse,1,31.87,0.15,Card
+52866,2025-01-23,1243,Baku,Books,Notebook,3,6.51,0.0,Card
+52867,2025-05-21,1049,Sumgait,Electronics,Keyboard,3,61.08,0.05,Online
+52868,2025-02-11,1113,Sumgait,Home,Desk Lamp,2,49.85,0.0,Card
+52869,2025-02-02,1031,Baku,Home,Backpack,3,82.33,0.15,Card
+52870,2025-10-12,1061,Baku,Electronics,Keyboard,1,60.89,0.1,Online
+52871,2025-01-26,1212,Ganja,Electronics,Headphones,4,91.37,0.0,Card
+52872,2025-10-19,9001,Baku,Home,Backpack,4,84.1,0.0,Card
+52873,2025-09-16,1027,Baku,Electronics,Monitor,3,455.91,0.0,Online
+52874,2025-12-11,1199,Baku,Electronics,Keyboard,4,70.91,0.05,Cash
+52875,2025-12-28,1097,Lankaran,Electronics,Monitor,4,380.71,0.0,Card
+52876,2025-05-20,1209,Baku,Books,ML Handbook,5,77.6,0.1,Cash
+52877,2025-11-10,1108,Lankaran,Electronics,Mouse,3,34.63,0.15,Online
+52878,2025-02-10,1210,Sumgait,Home,Desk Lamp,4,50.96,0.2,Card
+52879,2025-04-13,1100,Baku,Books,Python Basics,1,38.06,0.1,Card
+52880,2025-01-23,1239,Sumgait,Books,ML Handbook,2,77.62,0.15,Online
+52881,2025-10-18,1240,shaki,Food,Tea Pack,2,8.22,0.0,Online
+52882,2025-05-07,1363,Baku,Books,Statistics 101,1,41.32,0.2,Online
+52883,2025-09-23,1323,Baku,Electronics,Headphones,4,96.23,0.0,Card
+52884,2025-10-29,1126,Baku,Electronics,Monitor,1,459.14,0.0,Cash
+52885,2025-02-27,1087,Baku,Electronics,Mouse,4,33.55,0.1,Online
+52886,2025-07-21,1329,Ganja,Home,Desk Lamp,3,50.22,0.2,Online
+52887,2025-09-28,1370,Shaki,Books,Python Basics,4,37.12,0.0,Cash
+52888,2025-10-28,1135,Ganja,Books,Python Basics,1,41.36,0.1,Card
+52889,2025-07-24,1049,Baku,Food,Chocolate Box,3,18.38,0.0,Card
+52890,2025-04-20,1006,Ganja,Electronics,Mouse,5,36.46,0.2,Card
+52891,2025-03-22,1043,Baku,Electronics,Monitor,1,398.9,0.2,Cash
+52892,2025-11-27,1156,Shaki,Home,Desk Lamp,2,49.04,0.15,Online
+52893,2025-11-05,1321,Ganja,Electronics,Mouse,5,37.49,0.15,Cash
+52894,2025-04-19,1337,Ganja,Electronics,Monitor,5,452.76,0.1,Cash
+52895,2025-02-06,1302,Baku,Food,Coffee Beans,3,29.05,0.0,Online
+52896,2025-07-19,1305,Baku,Books,Python Basics,2,35.44,0.0,Online
+52897,2025-04-04,1322,Baku,Books,Python Basics,4,36.95,0.0,Card
+52898,2025-11-29,1097,Sumgait,Home,Backpack,4,84.72,0.0,Cash
+52899,2025-08-07,1165,Baku,Home,Backpack,4,82.5,0.1,Card
+52900,2025-01-20,1217,Shaki,Food,Chocolate Box,4,17.31,0.05,Online
+52901,2025-12-08,1377,Ganja,Home,Backpack,2,,0.05,Card
+52902,2025-01-31,1348,SUMGAIT ,Electronics,Monitor,2,457.42,0.1,Card
+52903,2025-12-03,1228,Baku,Books,Notebook,2,5.84,0.1,Online
+52904,2025-11-01,1331,Sumgait,Electronics,Headphones,5,83.92,0.05,Online
+52905,2025-04-07,1047,Shaki,Electronics,Keyboard,3,68.2,0.15,Card
+52906,2025-11-03,1121,Baku,Books,Statistics 101,2,40.6,0.15,Card
+52907,2025-06-16,1112,Baku,Food,Coffee Beans,3,29.51,0.2,Cash
+52908,2025-03-01,1232,Baku,Food,Chocolate Box,3,17.92,0.2,Online
+52909,2025-07-04,1154,Shaki,Electronics,Monitor,1,402.88,0.1,Card
+52910,2025-06-13,1311,Baku,Electronics,Monitor,3,417.02,0.2,Card
+52911,2025-01-14,1147,Lankaran,Electronics,Mouse,4,32.27,0.15,Card
+52912,2025-06-25,1240,Shaki,Home,Desk Lamp,4,44.13,0.0,Cash
+52913,2025-12-11,1066,Ganja,Books,ML Handbook,2,75.47,0.0,Cash
+52914,2025-12-27,1081,Baku,Electronics,Headphones,5,97.73,0.05,Card
+52915,2025-03-09,1230,Ganja,Books,Notebook,2,5.99,0.2,Card
+52916,2025-10-15,1315,Baku,Books,Notebook,2,5.76,0.05,Card
+52917,2025-06-02,1053,Baku,Books,ML Handbook,1,66.37,0.0,Cash
+52918,2025-02-26,1348,Baku,Electronics,Keyboard,3,58.93,0.0,Card
+52919,2025-05-05,9008,Baku,Books,Statistics 101,4,48.77,0.1,Card
+52920,2025-07-20,1070,Shaki,Home,Coffee Mug,4,12.6,0.2,Card
+52921,2025-11-19,1178,Baku,Home,Backpack,5,86.03,0.0,Cash
+52922,2025-04-17,1052,Baku,Food,Tea Pack,2,8.52,0.0,Online
+52923,2025-01-01,1196, Baku,Food,Coffee Beans,2,27.61,0.1,Cash
+52924,2025-01-10,9003,Shaki,Books,ML Handbook,1,75.55,0.0,Card
+52925,2025-05-12,1128,Lankaran,Books,Notebook,4,6.23,0.0,Card
+52926,2025-02-26,1321,Sumgait,Electronics,USB Cable,3,13.2,0.0,Cash
+52927,2025-04-13,1026,Sumgait,Home,Coffee Mug,3,14.08,0.15,Card
+52928,2025-05-15,1251,Ganja,Electronics,Keyboard,5,65.13,0.0,Online
+52929,2025-12-02,1038,Ganja,Electronics,Mouse,5,33.78,0.0,Card
+52930,2025-12-03,1360,Shaki,Electronics,Headphones,5,97.27,0.15,Card
+52931,2025-03-30,1007,Shaki,Home,Office Chair,5,261.64,0.0,Cash
+52932,2025-08-24,1182,Baku,Food,Chocolate Box,3,18.33,0.0,Cash
+52933,2025-09-13,1028,Baku,Home,Coffee Mug,1,13.51,0.2,Cash
+52934,2025-12-08,1345,Baku,Books,Notebook,1,6.43,0.0,Cash
+52935,2025-03-01,1163,Shaki,Books,ML Handbook,4,78.18,0.1,Online
+52936,2025-08-11,1238,Sumgait,Books,Notebook,4,6.19,0.15,Online
+52937,2025-07-24,1344,Baku,Home,Desk Lamp,1,49.81,0.05,Online
+52938,2025-05-29,9002,Shaki,Electronics,Keyboard,4,58.65,0.1,Card
+52939,2025-05-05,1011,Baku,Electronics,Keyboard,5,63.91,0.1,Card
+52940,2025-06-24,1241,Baku,Food,Tea Pack,4,9.59,0.15,Card
+52941,2025-04-03,1270,Baku,Home,Backpack,2,75.95,0.15,Card
+52942,2025-03-07,9002,Baku,Food,Coffee Beans,1,29.69,0.0,Card
+52943,2025-12-17,1301,Baku,Home,Desk Lamp,4,43.57,0.2,Cash
+52944,2025-04-28,1270,Ganja,Home,Office Chair,5,246.81,0.0,Card
+52945,2025-02-23,1099,Lankaran,Food,Tea Pack,5,9.87,0.0,Online
+52946,2025-02-01,1352,Baku,Electronics,Keyboard,5,61.91,0.15,Online
+52947,2025-01-29,1352,Ganja,Home,Backpack,3,76.54,0.15,Online
+52948,2025-07-29,1043,Baku,Home,Desk Lamp,5,49.14,0.0,Card
+52949,2025-02-28,9002,Baku,Electronics,Mouse,2,35.47,0.1,Online
+52950,2025-01-30,1182,Sumgait,Home,Desk Lamp,2,44.75,0.0,Card
+52951,2025-08-08,9009,Lankaran,Electronics,Mouse,4,32.91,0.15,Online
+52952,2025-12-19,1126,BAKU ,Home,Desk Lamp,1,49.7,0.2,Card
+52953,2025-01-29,1233,Shaki,Electronics,USB Cable,3,13.02,0.15,Cash
+52954,2025-07-05,1235,Sumgait,Food,Coffee Beans,1,27.55,0.05,Card
+52955,2025-12-29,1325,Baku,Home,Office Chair,4,253.23,0.2,Card
+52956,2025-06-30,1239,Sumgait,Electronics,Monitor,1,444.79,0.0,Online
+52957,2025-01-10,1177,Baku,Food,Coffee Beans,4,27.85,0.0,Card
+52958,2025-09-01,1312,Baku,Home,Coffee Mug,4,13.4,0.0,Online
+52959,2025-07-21,1255,Ganja,Home,Office Chair,1,236.06,0.05,Card
+52960,2025-01-24,1365,Sumgait,Electronics,Monitor,2,387.67,0.2,Card
+52961,2025-12-07,1080,Baku,Electronics,Headphones,1,97.83,0.0,Card
+52962,2025-06-30,1271,Ganja,Electronics,Keyboard,2,63.71,0.1,Online
+52963,2025-12-24,1086,Baku,Home,Backpack,5,83.71,0.0,Card
+52964,2025-04-28,1333,Baku,Home,Office Chair,3,252.97,0.0,Cash
+52965,2025-10-08,1018,Lankaran,Electronics,Monitor,1,429.97,0.05,Card
+52966,2025-08-17,1188,Baku,Home,Backpack,1,79.03,0.15,Online
+52967,2025-05-29,1022,Sumgait,Electronics,Headphones,4,84.38,0.2,Cash
+52968,2025-09-21,1036,Sumgait,Electronics,Monitor,3,411.01,0.0,Online
+52969,2025-08-04,1074,Baku,Electronics,Keyboard,3,58.57,0.1,Cash
+52970,2025-08-18,1144,Baku,Books,Python Basics,5,38.41,0.15,Card
+52971,2025-06-04,1350,Sumgait,Home,Office Chair,4,258.34,0.2,Cash
+52972,2025-12-23,1304,Baku,Electronics,USB Cable,3,12.73,0.15,Online
+52973,2025-08-16,1347,Baku,Home,Coffee Mug,5,14.72,0.05,Card
+52974,2025-12-26,1106,Shaki,Electronics,USB Cable,5,10.95,0.2,Online
+52975,2025-10-16,1179,Baku,Electronics,Keyboard,3,65.23,0.2,Card
+52976,2025-02-11,1030,Ganja,Books,ML Handbook,4,73.45,0.2,Card
+52977,2025-06-24,1375,Baku,Electronics,Mouse,5,34.13,0.05,Online
+52978,2025-02-04,1064,Baku,Home,Coffee Mug,4,14.82,0.2,Online
+52979,2025-06-05,1199,Baku,Food,Chocolate Box,2,18.9,0.1,Card
+52980,2025-02-11,1171,Lankaran,Books,Notebook,2,5.57,0.0,Card
+52981,2025-11-22,1360,Sumgait,Home,Backpack,5,75.23,0.15,Card
+52982,2025-10-11,1189,Sumgait,Home,Backpack,4,74.76,0.0,Online
+52983,2025-12-10,1299,Ganja,Books,Statistics 101,2,48.32,0.2,Card
+52984,2025-04-20,1028,Lankaran,Food,Coffee Beans,3,26.05,0.0,Cash
+52985,2025-09-13,1052,Sumgait,Food,Tea Pack,3,8.84,0.05,Online
+52986,2025-10-19,1276,Shaki,Books,Python Basics,4,40.36,0.0,Online
+52987,2025-09-21,1036,ganja,Home,Desk Lamp,1,45.09,0.15,Card
+52988,2025-05-31,1322,Baku,Books,ML Handbook,5,75.91,0.0,Card
+52989,2025-09-10,1061,Baku,Books,Notebook,3,5.67,0.05,Online
+52990,2025-01-21,1204,Lankaran,Home,Office Chair,2,248.43,0.05,Card
+52991,2025-12-05,1178,Baku,Food,Chocolate Box,5,17.51,0.05,Online
+52992,2025-03-01,1370,Ganja,Electronics,USB Cable,1,12.94,0.0,Online
+52993,2025-01-08,1031,Baku,Home,Desk Lamp,4,44.3,0.0,Online
+52994,2025-05-30,1318,Baku,Books,Notebook,4,6.45,0.0,Card
+52995,2025-10-28,1103,Shaki,Books,ML Handbook,5,77.71,0.05,Online
+52996,2025-09-24,1061,Baku,Books,Notebook,3,6.54,0.0,Online
+52997,2025-10-30,1042,Baku,Home,Office Chair,3,242.83,0.0,Online
+52998,2025-12-19,1156,Baku,Electronics,Monitor,3,403.15,0.15,Cash
+52999,2025-03-29,1247,Ganja,Electronics,Headphones,1,88.32,0.0,Card
+53000,2025-10-08,1097,Baku,Electronics,Monitor,1,422.61,0.05,Online
